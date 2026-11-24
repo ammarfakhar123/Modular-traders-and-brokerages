@@ -198,7 +198,7 @@ export const siteConfig = {
       whatsapp: "https://wa.me/923144447656",
       instagram: "https://www.instagram.com/modularagro/?hl=en",
       facebook: "https://www.facebook.com/profile.php?id=61596730791384",
-      linkedin: "https://www.linkedin.com/company/modular-traders-and-brokerage",
+      linkedin: "https://www.linkedin.com/company/modular-traders-brokerage/",
     },
   },
 };
