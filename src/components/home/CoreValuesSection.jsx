@@ -12,30 +12,30 @@ export default function CoreValuesSection() {
   const scrollContainerRef = useRef(null);
   const [activeIdx, setActiveIdx] = useState(0);
 
-  // Exact 4 Core Values from Modular Traders & Brokerage client specification
+  // Exact 4 USP / Value Points (concise for clean 4-card layout)
   const coreValues = [
     {
       number: '01',
       title: 'Integrity',
-      desc: 'We say what we ship and ship what we say. Specifications, prices and timelines are honest.',
+      desc: 'Moisture content, broken percentage, and processing form are verified against the contract before loading.',
       icon: ShieldCheck,
     },
     {
       number: '02',
-      title: 'Quality',
-      desc: 'Grain quality is non-negotiable. Every lot is tested against the contract.',
+      title: 'Competitive Pricing',
+      desc: 'Direct mill sourcing across Punjab and Sindh delivers FOB Karachi and CIF pricing that competes globally.',
       icon: Award,
     },
     {
       number: '03',
-      title: 'Reliability',
-      desc: 'On-time loading, accurate documents and prompt answers, shipment after shipment.',
+      title: 'Full Documentation',
+      desc: 'Every shipment includes Phytosanitary Certificate, Certificate of Origin, Quality Certificate, Bill of Lading, and Packing List.',
       icon: Clock,
     },
     {
       number: '04',
-      title: 'Partnership',
-      desc: 'Mills, buyers and staff succeed together; we invest in long-term relationships.',
+      title: 'Responsive Trade Desk',
+      desc: 'Our Karachi trading desk responds within 24 hours with live price indications, container availability, and timelines.',
       icon: HeartHandshake,
     },
   ];
@@ -79,7 +79,7 @@ export default function CoreValuesSection() {
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18] mb-2.5 sm:mb-3">
-              Our values
+              Why International Buyers Choose Modular Traders
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
@@ -137,9 +137,9 @@ export default function CoreValuesSection() {
                       </span>
                     </div>
 
-                    <h3 className="font-sans text-base font-bold text-[#072B1F] mb-1.5">
+                    <div className="font-sans text-base font-bold text-[#072B1F] mb-1.5">
                       {val.title}
-                    </h3>
+                    </div>
 
                     <p className="text-xs text-slate-600 leading-relaxed font-normal">
                       {val.desc}
@@ -186,9 +186,9 @@ export default function CoreValuesSection() {
                     </span>
                   </div>
 
-                  <h3 className="font-sans text-base font-bold text-[#072B1F] mb-2">
+                  <div className="font-sans text-base font-bold text-[#072B1F] mb-2">
                     {val.title}
-                  </h3>
+                  </div>
 
                   <p className="text-xs text-slate-600 leading-relaxed font-normal">
                     {val.desc}

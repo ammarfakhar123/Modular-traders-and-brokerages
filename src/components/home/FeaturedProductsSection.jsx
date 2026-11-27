@@ -25,6 +25,21 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
     ? riceProducts
     : riceProducts.filter((p) => p.category === selectedCategory);
 
+  const getProductAlt = (product) => {
+    const slug = (product.slug || '').toLowerCase();
+    const name = (product.name || '').toLowerCase();
+    if (slug.includes('1121') || name.includes('1121')) {
+      return '1121 Basmati rice exporter Pakistan — extra long grain 8.35mm';
+    }
+    if (slug.includes('super-kernel') || name.includes('super kernel')) {
+      return 'Super Kernel Basmati rice Pakistan — 7.2mm slender grain exporter';
+    }
+    if (slug.includes('irri-6') || name.includes('irri-6')) {
+      return 'IRRI-6 long grain white rice Pakistan exporter — bulk supply to Africa and UAE';
+    }
+    return 'Modular Traders Pakistan rice varieties — Basmati and non-Basmati export grades';
+  };
+
   const handleScroll = () => {
     if (!scrollRef.current) return;
     const { scrollLeft, clientWidth } = scrollRef.current;
@@ -53,12 +68,12 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.15]">
-              Pakistani Rice Varieties &amp; <br />
-              <span className="text-[#155437]">Agricultural Brokerage</span>
+              Pakistani Rice Varieties for <br />
+              <span className="text-[#155437]">International Export</span>
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed mt-2.5 sm:mt-3 font-normal">
-              Signature Pakistani Basmati and Non-Basmati export grades &mdash; each offered across <strong>White (Raw), Parboiled (Sella), and Steamed</strong> processing &mdash; paired with verified pesticide residue washing and Karachi port export dispatch.
+              12 verified export varieties — 8 aromatic Basmati grades (1121, Super Kernel) and 4 non-Basmati long grain grades (IRRI-6) — offered in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms from PSQCA-compliant millers.
             </p>
           </div>
 
@@ -66,7 +81,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
             to="/products"
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#072B1F] hover:text-[#155437] transition shrink-0"
           >
-            <span>Explore Complete Catalog</span>
+            <span>Explore all 12 rice varieties</span>
             <ArrowRight className="w-4 h-4 text-[#B8860B]" />
           </Link>
         </div>
@@ -129,7 +144,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                   <div className="relative h-48 overflow-hidden bg-slate-100">
                     <img
                       src={product.image || '/images/products/super-kernel.jpg'}
-                      alt={product.name}
+                      alt={getProductAlt(product)}
                       loading={idx < 3 ? "eager" : "lazy"}
                       fetchpriority={idx === 0 ? "high" : "auto"}
                       decoding="async"
@@ -153,9 +168,9 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                     <span className="text-[10px] font-mono text-[#B8860B] font-bold block mb-1">
                       Grain: {product.grainLength}
                     </span>
-                    <h3 className="font-sans text-base font-bold text-[#072B1F] mb-1.5 leading-snug hover:text-[#155437] transition-colors">
+                    <div className="font-sans text-base font-bold text-[#072B1F] mb-1.5 leading-snug hover:text-[#155437] transition-colors">
                       {product.name}
-                    </h3>
+                    </div>
                     <p className="text-xs text-slate-600 leading-relaxed mb-2.5 line-clamp-2">
                       {product.shortDescription}
                     </p>
@@ -222,7 +237,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                 <div className="relative h-52 overflow-hidden bg-slate-100">
                   <img
                     src={product.image || '/images/products/super-kernel.jpg'}
-                    alt={product.name}
+                    alt={getProductAlt(product)}
                     loading={idx < 4 ? "eager" : "lazy"}
                     fetchpriority={idx < 2 ? "high" : "auto"}
                     decoding="async"
@@ -248,9 +263,9 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                     Grain: {product.grainLength}
                   </span>
 
-                  <h3 className="font-sans text-xl font-bold text-[#072B1F] mb-2 group-hover:text-[#155437] transition-colors leading-snug">
+                  <div className="font-sans text-xl font-bold text-[#072B1F] mb-2 group-hover:text-[#155437] transition-colors leading-snug">
                     {product.name}
-                  </h3>
+                  </div>
 
                   <p className="text-xs text-slate-600 leading-relaxed mb-3 line-clamp-2">
                     {product.shortDescription}
@@ -303,57 +318,6 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
             </div>
           ))}
         </div>
-
-        {/* Global Cross-Border Sourcing & Brokerage Feature Banner */}
-        {brokerageService && (
-          <div className="bg-[#072B1F] rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-12 text-white border border-[#155437] shadow-lg flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6 sm:gap-8">
-            <div className="max-w-2xl space-y-3">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#CFA744]">
-                <Compass className="w-4 h-4" />
-                <span>Agricultural Commodity Brokerage</span>
-              </div>
-
-              <h3 className="font-sans text-xl xs:text-2xl sm:text-3xl font-extrabold text-white">
-                Global Cross-Border Sourcing &amp; Brokerage
-              </h3>
-
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                Modular Traders bridges local Pakistani agricultural producers and rice millers with international buyers, wholesalers, and food distributors — ensuring transparent negotiations and quality-focused grain sourcing.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-2 text-xs text-slate-300">
-                <div className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#CFA744]" />
-                  <span>Direct Miller Connections</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#CFA744]" />
-                  <span>Transparent Brokerage Terms</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#CFA744]" />
-                  <span>Quality Grain Matching</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0 pt-2 sm:pt-0">
-              <button
-                onClick={() => onOpenQuoteWithProduct(brokerageService)}
-                className="w-full sm:w-auto bg-[#CFA744] hover:bg-[#b89336] text-[#072B1F] font-bold px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition text-center shadow-sm cursor-pointer"
-              >
-                Discuss Brokerage Requirements
-              </button>
-
-              <Link
-                to={`/products/${brokerageService.slug}`}
-                className="w-full sm:w-auto bg-white/10 hover:bg-white/15 text-white border border-white/20 px-6 py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider transition text-center"
-              >
-                Brokerage Overview
-              </Link>
-            </div>
-          </div>
-        )}
       </div>
     </section>
   );

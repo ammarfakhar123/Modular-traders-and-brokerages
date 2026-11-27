@@ -1,6 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { MessageSquare, MapPin, ShieldCheck } from 'lucide-react';
-import { siteConfig } from '@/config/site';
 
 export default function CtaBandSection({ onOpenQuote }) {
   return (
@@ -14,11 +14,11 @@ export default function CtaBandSection({ onOpenQuote }) {
             </span>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.02em] text-white leading-tight">
-              Source Premium Pakistani Rice With Confidence
+              Request a Rice Export Quote — FOB Karachi or CIF Your Port
             </h2>
 
             <p className="text-slate-300 text-xs sm:text-base font-normal leading-relaxed">
-              Connect directly with our Karachi export trade desk today for live FOB &amp; CIF container rates, custom private-label packing, and verified crop specifications tailored to your target international market.
+              Contact our Karachi export desk for FOB and CIF price indications from one 20-foot container upward. Share your variety, processing form, and destination port — we respond within 24 hours.
             </p>
 
             <div className="pt-1 sm:pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 text-xs text-slate-300">
@@ -35,22 +35,20 @@ export default function CtaBandSection({ onOpenQuote }) {
 
           {/* Right Action Buttons */}
           <div className="flex flex-col sm:flex-row lg:flex-col gap-3 w-full sm:w-auto shrink-0 pt-2 sm:pt-0">
-            <button
-              onClick={onOpenQuote}
-              className="w-full sm:w-auto bg-[#CFA744] hover:bg-[#b89336] text-[#072B1F] font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-sm uppercase tracking-wider transition shadow-sm text-center cursor-pointer"
+            <Link
+              to="/contact"
+              className="w-full sm:w-auto bg-[#CFA744] hover:bg-[#b89336] text-[#072B1F] font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-sm uppercase tracking-wider transition shadow-sm text-center"
             >
-              Request a Commercial Quote
-            </button>
+              Submit a quote request
+            </Link>
 
-            <a
-              href={siteConfig.contact.socials.whatsapp}
-              target="_blank"
-              rel="noreferrer"
+            <Link
+              to="/about"
               className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition text-center"
             >
               <MessageSquare className="w-4 h-4 text-emerald-400" />
-              <span>Chat on WhatsApp</span>
-            </a>
+              <span>Learn about our company</span>
+            </Link>
           </div>
         </div>
       </div>

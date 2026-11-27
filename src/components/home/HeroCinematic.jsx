@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, CheckCircle2, Sparkles, ShieldCheck } from 'lucide-react';
@@ -10,11 +11,10 @@ export default function HeroCinematic({ onOpenQuote }) {
          ======================================================== */}
       <div className="hidden md:flex relative rounded-3xl sm:rounded-[2.25rem] overflow-hidden min-h-[440px] sm:min-h-[490px] lg:min-h-[520px] flex-col justify-between text-slate-800 border border-[#D5E5DC] bg-[#FAF8F3] shadow-[0_20px_50px_rgba(7,43,31,0.08)]">
         {/* Full-Bleed Rice Crop Field & Harvest Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-right sm:bg-center pointer-events-none"
-          style={{
-            backgroundImage: `url('/images/hero-banner.jpg')`,
-          }}
+        <img
+          src="/images/hero-banner.jpg"
+          alt="Pakistan rice exporter loading containers at Karachi port"
+          className="absolute inset-0 w-full h-full object-cover object-right sm:object-center pointer-events-none"
         />
 
         {/* Smooth Left Gradient Wash for 100% Text Readability */}
@@ -26,17 +26,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2.5">
             <span className="w-6 h-[2px] bg-[#B8860B]" />
             <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-              Modular Traders and Brokerage &bull; Karachi, Pakistan
+              Pakistan Rice Exporter | Basmati &amp; IRRI-6 | Modular Traders
             </span>
           </div>
 
-          <h1 className="font-sans text-2xl sm:text-3xl lg:text-[2.55rem] font-extrabold tracking-normal text-[#072B1F] leading-[1.24] space-y-1">
-            <span className="block">PAKISTAN&apos;S FINEST RICE</span>
-            <span className="block text-[#155437]">GROWN WITH INTEGRITY</span>
+          <h1 className="font-sans text-2xl sm:text-3xl lg:text-[2.35rem] font-extrabold tracking-normal text-[#072B1F] leading-[1.22]">
+            Pakistan Rice Exporter — Premium Basmati &amp; IRRI-6 Supply from Karachi
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-lg font-normal leading-relaxed">
-            Sourcing authentic Pakistani Basmati and Non-Basmati rice directly from trusted mills in Punjab and Sindh — delivering natural aroma, pure grain quality, and dependable global brokerage.
+            Modular Traders and Brokerage is a Karachi-based Pakistan rice exporter supplying 1121 Basmati, Super Kernel, and IRRI-6 rice to East Africa, the UAE, Saudi Arabia, and global markets from KPT &amp; Port Qasim on FOB and CIF terms.
           </p>
 
           {/* Clean Action Buttons */}
@@ -45,7 +44,7 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/products"
               className="bg-[#072B1F] hover:bg-[#155437] text-white px-6 py-3 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-md flex items-center gap-2"
             >
-              <span>Explore Our Rice</span>
+              <span>See our export rice catalog</span>
               <ArrowRight className="w-4 h-4 text-[#CFA744]" />
             </Link>
 
@@ -133,17 +132,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2">
             <span className="w-5 h-[2px] bg-[#B8860B]" />
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#072B1F]">
-              Modular Traders &bull; Karachi HQ
+              Pakistan Rice Exporter | Basmati & IRRI-6 | Modular Traders
             </span>
           </div>
 
-          <h1 className="font-sans text-[1.65rem] font-extrabold text-[#072B1F] leading-[1.2]">
-            <span className="block">PAKISTAN&apos;S FINEST RICE</span>
-            <span className="block text-[#155437]">GROWN WITH INTEGRITY</span>
-          </h1>
+          <div className="font-sans text-xl font-extrabold text-[#072B1F] leading-[1.22]">
+            Pakistan Rice Exporter — Premium Basmati &amp; IRRI-6 Supply from Karachi
+          </div>
 
           <p className="text-xs text-slate-700 leading-relaxed font-normal">
-            Sourcing authentic Pakistani Basmati and Non-Basmati export rice directly from trusted mills in Punjab and Sindh.
+            Modular Traders and Brokerage is a Karachi-based Pakistan rice exporter supplying premium Basmati and non-Basmati rice to international buyers across East Africa, the UAE, Southeast Asia and beyond.
           </p>
 
           {/* Mobile Action Buttons (Full-Width Clean Tap Targets) */}
@@ -152,7 +150,7 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/products"
               className="w-full bg-[#072B1F] active:bg-[#155437] text-white py-3 px-4 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-xs text-center"
             >
-              <span>Explore Our Rice</span>
+              <span>See our export rice catalog</span>
               <ArrowRight className="w-4 h-4 text-[#CFA744]" />
             </Link>
 

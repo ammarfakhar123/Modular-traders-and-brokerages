@@ -3,6 +3,7 @@ import HeroCinematic from '@/components/home/HeroCinematic';
 import IntroSection from '@/components/home/IntroSection';
 import CoreValuesSection from '@/components/home/CoreValuesSection';
 import FeaturedProductsSection from '@/components/home/FeaturedProductsSection';
+import FaqSection from '@/components/home/FaqSection';
 import CtaBandSection from '@/components/home/CtaBandSection';
 
 export default function HomePage({ onOpenQuote, onOpenQuoteWithProduct }) {
@@ -20,7 +21,10 @@ export default function HomePage({ onOpenQuote, onOpenQuoteWithProduct }) {
       {/* 4. Featured Products Grid */}
       <FeaturedProductsSection onOpenQuote={onOpenQuote} onOpenQuoteWithProduct={onOpenQuoteWithProduct} />
 
-      {/* 5. Strong CTA Band */}
+      {/* 5. Frequently Asked Questions */}
+      <FaqSection />
+
+      {/* 6. Strong CTA Band */}
       <CtaBandSection onOpenQuote={onOpenQuote} />
     </main>
   );
