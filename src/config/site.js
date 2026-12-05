@@ -15,7 +15,7 @@ export const siteConfig = {
   location: "Karachi, Pakistan",
   
   description:
-    "Karachi-based agricultural commodity trading and brokerage company specializing in premium Pakistani rice sourcing, agricultural trading, and international rice exports. Connecting local producers and millers with international buyers.",
+    "Karachi-based rice trading and brokerage firm connecting international importers with Pakistan's licensed Basmati and IRRI-6 mills. Specialising in transparent brokerage, pre-shipment quality testing, and dependable FOB Karachi logistics.",
   
   mission:
     "To streamline global access to Pakistan's exceptional agricultural yield through transparent brokerage, seamless trade coordination, and trusted long-term partnerships.",

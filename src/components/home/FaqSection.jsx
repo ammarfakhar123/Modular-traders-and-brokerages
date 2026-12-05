@@ -3,8 +3,8 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'What types of rice does Modular Traders export from Pakistan?',
-    a: 'Modular Traders exports 12 rice varieties including 8 Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, Basmati 1718, and Basmati 1509) and 4 non-Basmati long grain varieties (IRRI-6, IRRI-9/C9, PK-386, and KS-282). All varieties are available in White (Raw), Parboiled (Sella), and Steamed processing forms.',
+    q: 'What types of rice does Modular Traders source and supply from Pakistan?',
+    a: 'Modular Traders sources and brokers 12 Pakistani rice varieties — 8 Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, Basmati 1718, and Basmati 1509) and 4 non-Basmati long grain varieties (IRRI-6, IRRI-9/C9, PK-386, and KS-282). All varieties are available in White (Raw), Parboiled (Sella), and Steamed forms. Each lot is pre-shipment tested and ships FOB Karachi or CIF to your destination port.',
   },
   {
     q: 'What is the minimum order quantity for Pakistani rice export?',

@@ -69,11 +69,11 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.15]">
               Pakistani Rice Varieties for <br />
-              <span className="text-[#155437]">International Export</span>
+              <span className="text-[#155437]">International Buyers</span>
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed mt-2.5 sm:mt-3 font-normal">
-              12 verified export varieties — 8 aromatic Basmati grades (1121, Super Kernel) and 4 non-Basmati long grain grades (IRRI-6) — offered in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms from PSQCA-compliant millers.
+              12 verified Pakistani rice varieties — 8 aromatic Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, 1718, 1509) and 4 non-Basmati long grain grades (IRRI-6, IRRI-9, PK-386, KS-282) — available in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms. All lots pre-shipment lab tested, Sortex-cleaned, and shipped FOB Karachi or CIF to your port.
             </p>
           </div>
 

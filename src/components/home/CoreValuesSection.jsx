@@ -35,7 +35,7 @@ export default function CoreValuesSection() {
     {
       number: '04',
       title: 'Responsive Trade Desk',
-      desc: 'Our Karachi trading desk responds within 24 hours with live price indications, container availability, and timelines.',
+      desc: 'Our Karachi trading desk responds within one business hour with live FOB and CIF price indications, container availability, and loading timelines.',
       icon: HeartHandshake,
     },
   ];
@@ -83,7 +83,7 @@ export default function CoreValuesSection() {
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              Four principles that guide how Modular Traders selects Pakistani rice millers, verifies grain quality, and serves international buyers.
+              Four principles that guide how Modular Traders selects Pakistani rice millers, verifies grain quality, and builds long-term supply relationships with importers across the Middle East, East Africa, and Southeast Asia.
             </p>
           </div>
 

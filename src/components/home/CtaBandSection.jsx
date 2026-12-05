@@ -14,11 +14,11 @@ export default function CtaBandSection({ onOpenQuote }) {
             </span>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.02em] text-white leading-tight">
-              Request a Rice Export Quote — FOB Karachi or CIF Your Port
+              Request a Rice Sourcing Quote — FOB Karachi or CIF Your Port
             </h2>
 
             <p className="text-slate-300 text-xs sm:text-base font-normal leading-relaxed">
-              Contact our Karachi export desk for FOB and CIF price indications from one 20-foot container upward. Share your variety, processing form, and destination port — we respond within 24 hours.
+              Contact our Karachi trade desk for FOB Karachi and CIF price indications from one 20-foot container upward. Share your rice variety, processing form, packaging, and destination port — we respond within one business hour.
             </p>
 
             <div className="pt-1 sm:pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 text-xs text-slate-300">

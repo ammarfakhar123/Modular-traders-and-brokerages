@@ -26,16 +26,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2.5">
             <span className="w-6 h-[2px] bg-[#B8860B]" />
             <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-              Pakistan Rice Exporter | Basmati &amp; IRRI-6 | Modular Traders
+              Pakistan Rice Supplier | Basmati &amp; IRRI-6 | Modular Traders, Karachi
             </span>
           </div>
 
           <h1 className="font-sans text-2xl sm:text-3xl lg:text-[2.35rem] font-extrabold tracking-normal text-[#072B1F] leading-[1.22]">
-            Pakistan Rice Exporter — Premium Basmati &amp; IRRI-6 Supply from Karachi
+            Pakistan Rice Supplier — Basmati &amp; IRRI-6 Sourced Direct from Punjab and Sindh Mills
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-lg font-normal leading-relaxed">
-            Modular Traders and Brokerage is a Karachi-based Pakistan rice exporter supplying 1121 Basmati, Super Kernel, and IRRI-6 rice to East Africa, the UAE, Saudi Arabia, and global markets from KPT &amp; Port Qasim on FOB and CIF terms.
+            Modular Traders and Brokerage is a Karachi-based rice trading desk connecting international importers and distributors with Pakistan&apos;s licensed Basmati and IRRI-6 rice mills. We source directly from Punjab&apos;s Basmati heartland (Gujranwala, Hafizabad, Sheikhupura, Sialkot) and Sindh&apos;s Indus River plains — cutting out middlemen to deliver competitive FOB Karachi and CIF prices on every shipment.
           </p>
 
           {/* Clean Action Buttons */}
@@ -132,16 +132,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2">
             <span className="w-5 h-[2px] bg-[#B8860B]" />
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#072B1F]">
-              Pakistan Rice Exporter | Basmati & IRRI-6 | Modular Traders
+              Pakistan Rice Supplier | Basmati &amp; IRRI-6 | Modular Traders, Karachi
             </span>
           </div>
 
           <div className="font-sans text-xl font-extrabold text-[#072B1F] leading-[1.22]">
-            Pakistan Rice Exporter — Premium Basmati &amp; IRRI-6 Supply from Karachi
+            Pakistan Rice Supplier — Basmati &amp; IRRI-6 Sourced Direct from Punjab and Sindh Mills
           </div>
 
           <p className="text-xs text-slate-700 leading-relaxed font-normal">
-            Modular Traders and Brokerage is a Karachi-based Pakistan rice exporter supplying premium Basmati and non-Basmati rice to international buyers across East Africa, the UAE, Southeast Asia and beyond.
+            Modular Traders and Brokerage is a Karachi-based rice trading desk connecting international importers and distributors with Pakistan&apos;s licensed Basmati and IRRI-6 rice mills. We source directly from Punjab&apos;s Basmati heartland (Gujranwala, Hafizabad, Sheikhupura, Sialkot) and Sindh&apos;s Indus River plains — cutting out middlemen to deliver competitive FOB Karachi and CIF prices on every shipment.
           </p>
 
           {/* Mobile Action Buttons (Full-Width Clean Tap Targets) */}
