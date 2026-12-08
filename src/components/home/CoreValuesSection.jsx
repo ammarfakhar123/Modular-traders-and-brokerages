@@ -16,26 +16,26 @@ export default function CoreValuesSection() {
   const coreValues = [
     {
       number: '01',
-      title: 'Specification Clarity',
-      desc: 'Variety, origin, processing form, moisture, and broken percentage are communicated clearly in writing against the supplying lot.',
+      title: 'Integrity',
+      desc: 'We believe successful trade begins with honesty and transparency. From product specifications and pricing to commercial terms and delivery schedules, we prioritize clear communication between buyers and suppliers, supporting informed decisions throughout the sourcing process.',
       icon: ShieldCheck,
     },
     {
       number: '02',
-      title: 'Comparable Mill Quotes',
-      desc: 'Coordinating offers across established Punjab and Sindh mills on matching specifications, quantities, and delivery terms.',
+      title: 'Quality',
+      desc: 'Quality remains central to our sourcing approach. We coordinate with established rice mills to align product specifications, grain characteristics, processing standards, and quality requirements with buyer expectations, while facilitating sampling and inspection arrangements where required.',
       icon: Award,
     },
     {
       number: '03',
-      title: 'Document Coordination',
-      desc: 'Facilitating communication around commercial invoices, packing lists, Bills of Lading, Certificates of Origin, and Phytosanitary records.',
+      title: 'Reliability',
+      desc: 'We value consistent communication, timely responses, and dependable trade coordination. From initial enquiries and mill quotations to documentation and shipment follow-ups, our brokerage desk supports an organized and efficient sourcing process.',
       icon: Clock,
     },
     {
       number: '04',
-      title: 'Responsive Trade Desk',
-      desc: 'Our Karachi brokerage desk coordinates FOB Karachi, CFR, and CIF enquiries across Middle East, East Africa, Southeast Asia, and Europe.',
+      title: 'Partnership',
+      desc: 'We believe sustainable business is built on mutual trust, shared growth, and long-term relationships. By connecting buyers, rice mills, and exporters, we aim to create lasting commercial partnerships that deliver value to all parties involved.',
       icon: HeartHandshake,
     },
   ];
@@ -79,11 +79,11 @@ export default function CoreValuesSection() {
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18] mb-2.5 sm:mb-3">
-              Why International Buyers Work with Our Brokerage Desk
+              Our Values &mdash; The Foundation of Every Trade
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              Four principles guiding how Modular Traders connects international importers with established Pakistani rice mills and coordinates transparent sourcing discussions.
+              At Modular Traders and Brokerage, our approach to rice sourcing is built on integrity, quality, reliability, and partnership. These core values guide how we connect buyers with established Pakistani rice mills, coordinate commercial discussions, and build lasting business relationships through transparent and professional trade practices.
             </p>
           </div>
 
