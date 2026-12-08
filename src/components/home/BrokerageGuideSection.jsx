@@ -90,11 +90,11 @@ export default function BrokerageGuideSection() {
           </div>
 
           <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18]">
-            Rice Brokerage in Pakistan: A Guide for International Buyers
+            Rice Brokerage in Pakistan: A Guide for Buyers
           </h2>
 
           <p className="text-xs sm:text-base text-slate-600 leading-relaxed">
-            International buyers sourcing rice from Pakistan may work directly with a mill, an exporter, or a trading and brokerage desk. A rice mill processes the product, an exporter or seller enters into the relevant sales arrangement, and a brokerage desk connects buyers with suitable market participants and helps coordinate the sourcing process.
+            Buyers sourcing rice from Pakistan may work directly with a mill, an exporter, or a trading and brokerage desk. A rice mill processes the product, an exporter or seller enters into the relevant sales arrangement, and a brokerage desk connects buyers with suitable market participants and helps coordinate the sourcing process.
           </p>
         </div>
 
