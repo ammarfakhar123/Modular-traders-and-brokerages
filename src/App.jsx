@@ -17,6 +17,8 @@ import ProductsPage from '@/pages/ProductsPage';
 import ProductDetailPage from '@/pages/ProductDetailPage';
 import ProcessingPage from '@/pages/ProcessingPage';
 import TeamPage from '@/pages/TeamPage';
+import BlogPage from '@/pages/BlogPage';
+import BlogPostPage from '@/pages/BlogPostPage';
 import AdminPage from '@/pages/AdminPage';
 
 // Class Error Boundary to prevent blank screens
@@ -185,6 +187,11 @@ export function AppContent() {
                   element={<TeamPage onOpenQuote={() => handleOpenQuote(null)} />}
                 />
                 <Route path="/contact" element={<ContactPage />} />
+                <Route path="/blog" element={<BlogPage onOpenQuote={() => handleOpenQuote(null)} />} />
+                <Route
+                  path="/blog/:slug"
+                  element={<BlogPostPage onOpenQuote={() => handleOpenQuote(null)} />}
+                />
                 <Route
                   path="/products"
                   element={

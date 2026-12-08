@@ -26,6 +26,7 @@ export default function Navbar({ onOpenQuote }) {
     { name: 'About', href: '/about' },
     { name: 'Rice Varieties', href: '/products' },
     { name: 'Processing Range', href: '/processing' },
+    { name: 'Blog', href: '/blog' },
     { name: 'Our Team', href: '/team' },
     { name: 'Contact', href: '/contact' },
   ];
@@ -57,7 +58,9 @@ export default function Navbar({ onOpenQuote }) {
                 const isActive =
                   link.href === '/'
                     ? location.pathname === '/' && !location.hash
-                    : location.pathname === link.href || (link.href.includes('#') && location.hash === link.href.split('#')[1]);
+                    : location.pathname === link.href ||
+                      (link.href === '/blog' && location.pathname.startsWith('/blog')) ||
+                      (link.href.includes('#') && location.hash === link.href.split('#')[1]);
 
                 return (
                   <Link

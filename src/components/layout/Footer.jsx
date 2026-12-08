@@ -127,6 +127,11 @@ export default function Footer({ onOpenQuote }) {
                 </Link>
               </li>
               <li>
+                <Link to="/blog" className="text-slate-600 hover:text-[#072B1F] transition">
+                  Trade Blog &amp; Guides
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact" className="text-slate-600 hover:text-[#072B1F] transition">
                   Contact Desk
                 </Link>

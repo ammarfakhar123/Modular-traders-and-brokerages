@@ -25,16 +25,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2.5">
             <span className="w-6 h-[2px] bg-[#B8860B]" />
             <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-              Rice Brokers in Pakistan | Basmati &amp; IRRI-6 | Modular Traders, Karachi
+              Pakistani Rice Brokerage | Basmati &amp; Non-Basmati Exporters | Modular Traders
             </span>
           </div>
 
           <h1 className="font-sans text-2xl sm:text-3xl lg:text-[2.35rem] font-extrabold tracking-normal text-[#072B1F] leading-[1.22]">
-            Rice Brokerage in Pakistan — Connecting International Buyers with Established Rice Mills
+            Pakistani Rice Brokerage &mdash; Basmati and Non-Basmati Rice from Pakistan
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-lg font-normal leading-relaxed">
-            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills across Punjab and Sindh — coordinating specifications, comparable mill quotations, and FOB Karachi, CFR, and CIF enquiries.
+            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills and exporters across Punjab and Sindh &mdash; coordinating specifications, comparable quotations, and FOB Karachi, CFR, and CIF shipments.
           </p>
 
           {/* Clean Action Buttons */}
@@ -131,16 +131,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2">
             <span className="w-5 h-[2px] bg-[#B8860B]" />
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#072B1F]">
-              Rice Brokers in Pakistan | Basmati &amp; IRRI-6 | Modular Traders, Karachi
+              Pakistani Rice Brokerage | Basmati &amp; Non-Basmati Exporters | Modular Traders
             </span>
           </div>
 
           <div className="font-sans text-xl font-extrabold text-[#072B1F] leading-[1.22]">
-            Rice Brokerage in Pakistan — Connecting International Buyers with Established Rice Mills
+            Pakistani Rice Brokerage &mdash; Basmati and Non-Basmati Rice from Pakistan
           </div>
 
           <p className="text-xs text-slate-700 leading-relaxed font-normal">
-            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills across Punjab and Sindh — coordinating specifications, comparable mill quotations, and FOB Karachi, CFR, and CIF enquiries.
+            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills and exporters across Punjab and Sindh &mdash; coordinating specifications, comparable quotations, and FOB Karachi, CFR, and CIF shipments.
           </p>
 
           {/* Mobile Action Buttons (Full-Width Clean Tap Targets) */}

@@ -3,6 +3,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { AppContent } from './App';
 import { initialProducts } from './data/products';
+import { blogPosts } from './data/blogs';
 
 /**
  * Render the React application to an HTML string for a given URL path.
@@ -59,6 +60,13 @@ export function getPrerenderRoutes() {
       canonical: 'https://www.modularagro.com/team',
     },
     {
+      path: '/blog',
+      title: 'Rice Brokerage & Sourcing Guides | Modular Traders Blog',
+      description:
+        'Read practical buyer guides on rice brokerage in Pakistan, specification checks, quality testing, and FOB Karachi, CFR, and CIF delivery terms.',
+      canonical: 'https://www.modularagro.com/blog',
+    },
+    {
       path: '/contact',
       title: 'Contact Modular Traders | Rice Sourcing Enquiry in Pakistan',
       description:
@@ -66,6 +74,13 @@ export function getPrerenderRoutes() {
       canonical: 'https://www.modularagro.com/contact',
     },
   ];
+
+  const blogRoutes = blogPosts.map((post) => ({
+    path: post.url,
+    title: post.metaTitle,
+    description: post.metaDescription,
+    canonical: `https://www.modularagro.com${post.url}`,
+  }));
 
   const productRoutes = initialProducts
     .filter((p) => !p.isService && p.active !== false && p.slug)
@@ -76,5 +91,5 @@ export function getPrerenderRoutes() {
       canonical: `https://www.modularagro.com/products/${p.slug}`,
     }));
 
-  return [...staticRoutes, ...productRoutes];
+  return [...staticRoutes, ...blogRoutes, ...productRoutes];
 }

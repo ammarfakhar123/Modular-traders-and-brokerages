@@ -5,7 +5,7 @@ import CoreValuesSection from '@/components/home/CoreValuesSection';
 import FeaturedProductsSection from '@/components/home/FeaturedProductsSection';
 import FaqSection from '@/components/home/FaqSection';
 import CtaBandSection from '@/components/home/CtaBandSection';
-import BrokerageGuideSection from '@/components/home/BrokerageGuideSection';
+import BlogCarouselSection from '@/components/home/BlogCarouselSection';
 
 export default function HomePage({ onOpenQuote, onOpenQuoteWithProduct }) {
   return (
@@ -28,8 +28,8 @@ export default function HomePage({ onOpenQuote, onOpenQuoteWithProduct }) {
       {/* 6. Strong CTA Band */}
       <CtaBandSection onOpenQuote={onOpenQuote} />
 
-      {/* 7. International Buyer Guide (PDF Reference Content) */}
-      <BrokerageGuideSection />
+      {/* 7. Trade Insights / Blog Carousel */}
+      <BlogCarouselSection />
     </main>
   );
 }

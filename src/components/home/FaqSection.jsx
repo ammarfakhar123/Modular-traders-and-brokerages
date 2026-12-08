@@ -3,24 +3,28 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'What is the difference between a rice supplier and a rice broker?',
-    a: "A rice supplier or seller offers goods for sale and may be a mill, exporter or trading company. A rice broker connects buyers and sellers and may coordinate sourcing and trade communication. The legal seller and broker's role should be clear in the contract.",
+    q: 'What types of rice does Modular Traders source and supply from Pakistan?',
+    a: 'Modular Traders sources and brokers 12 Pakistani rice varieties — 8 Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, Basmati 1718, and Basmati 1509) and 4 non-Basmati long grain varieties (IRRI-6, IRRI-9/C9, PK-386, and KS-282). All varieties are available in White (Raw), Parboiled (Sella), and Steamed forms. Each lot is pre-shipment tested and ships FOB Karachi or CIF to your destination port.',
   },
   {
-    q: 'Does Modular Traders own a rice mill?',
-    a: 'Modular Traders describes itself as a Karachi-based trading and brokerage desk that connects buyers with established mills. It should not be represented as a rice manufacturer or mill.',
+    q: 'What is the minimum order quantity for Pakistani rice export?',
+    a: 'Modular Traders accepts orders from a single 20-foot container (approximately 24-26 metric tonnes for bagged rice). Larger orders of 40-foot containers or multi-container lots are welcomed and may qualify for more competitive FOB pricing.',
   },
   {
-    q: 'Which rice varieties can buyers enquire about through Modular Traders?',
-    a: 'The stated portfolio includes Super Kernel Basmati, IRRI-6, IRRI-9, PK-348, Sindh Basmati / D-98, Parboiled (Sella) and custom sourcing enquiries, subject to confirmation of availability and specifications.',
+    q: 'Which countries does Modular Traders supply rice to?',
+    a: 'We supply international buyers in East Africa (Kenya, Tanzania, Mozambique, Somalia), the UAE, Saudi Arabia, the United Kingdom, European Union markets, the Philippines, Malaysia, and Haiti. Our export dispatch is through Karachi Port Trust (KPT) and Port Qasim on both FOB and CIF terms.',
   },
   {
-    q: 'Can Modular Traders coordinate FOB Karachi or CIF quotations?',
-    a: 'The business information describes FOB Karachi and CFR/CIF quotation coordination. The applicable named port, included costs, insurance, freight and contractual seller must be confirmed for each enquiry.',
+    q: 'What is the difference between IRRI-6 and Basmati rice from Pakistan?',
+    a: "IRRI-6 is Pakistan's most exported non-Basmati long grain rice — a sturdy, high-yield variety with a 6.0 mm average grain length, valued for its competitive pricing and transit durability, particularly across African markets. Basmati rice varieties, such as 1121 and Super Kernel, are aromatic long grain rice with finer flavour profiles, longer grains (7.2-8.4 mm), and higher price points, primarily supplying Gulf, UK, and EU retail markets.",
   },
   {
-    q: 'What should an international buyer send in an enquiry?',
-    a: 'Share the required variety, processing form, quality specification, quantity, packaging, destination port, shipment window and preferred delivery basis. These details help the desk coordinate a relevant sourcing enquiry.',
+    q: 'How do I get a rice export price quote from Pakistan?',
+    a: 'Contact our trade desk at info@modularagro.com or via WhatsApp at +92 3144447656. Provide your required variety, processing form (White/Sella/Steamed), quantity, and destination port — we will respond within 24 hours with a formal FOB or CIF price indication.',
+  },
+  {
+    q: 'Does Modular Traders provide phytosanitary and halal certificates?',
+    a: "Yes. Every shipment from Modular Traders includes a Phytosanitary Certificate issued by Pakistan's Department of Plant Protection, a Certificate of Origin from the Trade Development Authority, and a Quality Certificate. Halal certification can be arranged upon buyer request.",
   },
 ];
 
@@ -38,7 +42,7 @@ export default function FaqSection() {
           <div className="inline-flex items-center gap-2.5 mb-2.5">
             <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
             <span className="text-[10px] xs:text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#072B1F]">
-              Rice Brokerage Desk &bull; Buyer FAQ
+              Export Trade Desk &bull; Buyer Guide
             </span>
             <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
           </div>

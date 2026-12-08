@@ -17,7 +17,7 @@ export default function CoreValuesSection() {
     {
       number: '01',
       title: 'Integrity',
-      desc: 'We believe successful trade begins with honesty and transparency. From product specifications and pricing to commercial terms and delivery schedules, we prioritize clear communication between buyers and suppliers, supporting informed decisions throughout the sourcing process.',
+      desc: 'We believe successful trade begins with honesty and transparency. From product specifications and pricing to commercial terms and delivery schedules, we prioritize clear communication between buyers and exporters, supporting informed decisions throughout the sourcing process.',
       icon: ShieldCheck,
     },
     {
@@ -83,7 +83,7 @@ export default function CoreValuesSection() {
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              At Modular Traders and Brokerage, our approach to rice sourcing is built on integrity, quality, reliability, and partnership. These core values guide how we connect buyers with established Pakistani rice mills, coordinate commercial discussions, and build lasting business relationships through transparent and professional trade practices.
+              Built on integrity, quality, reliability, and partnership for transparent rice trade coordination.
             </p>
           </div>
 
