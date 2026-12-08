@@ -14,16 +14,16 @@ export default function CtaBandSection({ onOpenQuote }) {
             </span>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.02em] text-white leading-tight">
-              Request a Rice Sourcing Quote — FOB Karachi or CIF Your Port
+              Speak with Modular Traders About Rice Sourcing from Pakistan
             </h2>
 
             <p className="text-slate-300 text-xs sm:text-base font-normal leading-relaxed">
-              Contact our Karachi trade desk for FOB Karachi and CIF price indications from one 20-foot container upward. Share your rice variety, processing form, packaging, and destination port — we respond within one business hour.
+              Looking for a rice brokerage desk in Pakistan? Share your required variety, processing form, specification, quantity, and destination port to start a sourcing discussion with our Karachi team.
             </p>
 
             <div className="pt-1 sm:pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 text-xs text-slate-300">
               <span className="flex items-center gap-1.5 font-medium">
-                <MapPin className="w-4 h-4 text-[#CFA744]" /> DHA Phase 6, Karachi HQ
+                <MapPin className="w-4 h-4 text-[#CFA744]" /> Karachi, Pakistan &bull; info@modularagro.com &bull; +92 314 4447656
               </span>
               <span className="text-slate-500">&bull;</span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#CFA744]/20 border border-[#CFA744]/60 text-[#FBBF24] font-extrabold text-xs shadow-xs tracking-wider">

@@ -210,8 +210,7 @@ export const productRepository = {
  */
 export function useProducts(activeOnly = true) {
   const [products, setProducts] = useState(() => {
-    const stored = getStoredProducts();
-    const sorted = [...stored].sort((a, b) => (a.order || 0) - (b.order || 0));
+    const sorted = [...initialProducts].sort((a, b) => (a.order || 0) - (b.order || 0));
     return activeOnly ? sorted.filter((p) => p.active !== false) : sorted;
   });
   // Instant load: never block the initial render with a loading spinner
@@ -231,6 +230,9 @@ export function useProducts(activeOnly = true) {
   }, [activeOnly]);
 
   useEffect(() => {
+    const stored = getStoredProducts();
+    const sorted = [...stored].sort((a, b) => (a.order || 0) - (b.order || 0));
+    setProducts(activeOnly ? sorted.filter((p) => p.active !== false) : sorted);
     fetchProducts();
 
     const handleUpdate = () => {
@@ -251,13 +253,17 @@ export function useProducts(activeOnly = true) {
  */
 export function useProductBySlug(slug) {
   const [product, setProduct] = useState(() => {
-    const stored = getStoredProducts();
-    return stored.find((p) => p.slug === slug || p.id === slug) || null;
+    return initialProducts.find((p) => p.slug === slug || p.id === slug) || null;
   });
   const [loading, setLoading] = useState(() => !product);
 
   useEffect(() => {
     let isMounted = true;
+    const stored = getStoredProducts();
+    const localMatch = stored.find((p) => p.slug === slug || p.id === slug);
+    if (localMatch) {
+      setProduct(localMatch);
+    }
     async function load() {
       try {
         const item = await productRepository.getBySlug(slug);

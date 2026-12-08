@@ -69,11 +69,11 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.15]">
               Pakistani Rice Varieties for <br />
-              <span className="text-[#155437]">International Buyers</span>
+              <span className="text-[#155437]">International Enquiries</span>
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed mt-2.5 sm:mt-3 font-normal">
-              12 verified Pakistani rice varieties — 8 aromatic Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, 1718, 1509) and 4 non-Basmati long grain grades (IRRI-6, IRRI-9, PK-386, KS-282) — available in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms. All lots pre-shipment lab tested, Sortex-cleaned, and shipped FOB Karachi or CIF to your port.
+              Explore 12 Pakistani rice varieties — 8 Basmati grades (including 1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, 1718, and 1509) and 4 non-Basmati long-grain grades (IRRI-6, IRRI-9, PK-386, and KS-282) — available in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms, subject to mill availability and written lot specification.
             </p>
           </div>
 
@@ -146,7 +146,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                       src={product.image || '/images/products/super-kernel.jpg'}
                       alt={getProductAlt(product)}
                       loading={idx < 3 ? "eager" : "lazy"}
-                      fetchpriority={idx === 0 ? "high" : "auto"}
+                      fetchPriority={idx === 0 ? "high" : "auto"}
                       decoding="async"
                       className="w-full h-full object-cover"
                     />
@@ -184,6 +184,14 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                       <span className="px-1.5 py-0.5 rounded bg-[#FAF0D9] text-[#8B6508] border border-[#EADBBD]">
                         Steamed
                       </span>
+                    </div>
+                    <div className="space-y-1 pt-2 border-t border-slate-100 text-[11px] text-slate-700">
+                      {(product.characteristics || []).slice(0, 2).map((char, cIdx) => (
+                        <div key={cIdx} className="flex items-start gap-1.5">
+                          <CheckCircle2 className="w-3 h-3 text-[#155437] mt-0.5 shrink-0" />
+                          <span className="line-clamp-1">{char}</span>
+                        </div>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -239,7 +247,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
                     src={product.image || '/images/products/super-kernel.jpg'}
                     alt={getProductAlt(product)}
                     loading={idx < 4 ? "eager" : "lazy"}
-                    fetchpriority={idx < 2 ? "high" : "auto"}
+                    fetchPriority={idx < 2 ? "high" : "auto"}
                     decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />

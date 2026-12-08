@@ -188,7 +188,7 @@ export default function Footer({ onOpenQuote }) {
               <MapPin className="w-4 h-4 text-[#155437] mt-0.5 flex-shrink-0" />
               <div className="text-center md:text-left">
                 <span className="text-[#072B1F] font-bold block">Headquarters:</span>
-                <span>{siteConfig.contact.headquarters.displayAddress}</span>
+                <span>{siteConfig.contact.headquarters.fullAddress}</span>
               </div>
             </div>
 

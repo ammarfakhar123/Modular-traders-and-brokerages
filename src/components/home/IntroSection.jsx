@@ -8,27 +8,27 @@ export default function IntroSection({ onOpenQuote }) {
   const riceBelts = [
     {
       id: 'punjab-basmati',
-      name: 'Punjab Basmati Bowl (Kalar Belt)',
+      name: 'Punjab: Basmati Sourcing',
       region: 'Gujranwala, Hafizabad, Sheikhupura & Sialkot',
-      variety: 'Super Kernel Basmati & PK-348 Long Grain Rice',
-      terroir: 'Fertile alluvial plains nourished by cool Himalayan glacial waters from the Chenab & Ravi rivers.',
-      characteristics: 'Extra-long slender grains, natural floral fragrance, and clean, fluffy separation after cooking.',
+      variety: 'Super Kernel Basmati and other available Basmati grades',
+      terroir: 'Punjab is an important sourcing region for aromatic Basmati rice. Modular Traders\' sourcing network focuses on mill connections across these Kalar-belt districts.',
+      characteristics: 'For each offer, request the exact variety, grade, origin, processing form, grain measurements, moisture level, broken percentage, and any ageing or crop details required by the contract.',
     },
     {
       id: 'sindh-irri',
-      name: 'Sindh Rice Delta (Indus Basin)',
-      region: 'Larkana, Jacobabad, Dadu & Thatta',
-      variety: 'IRRI-6 Long Grain White, IRRI-9 Slender & Sindh Basmati / D-98',
-      terroir: 'Nutrient-dense Indus River delta soil combined with warm sunshine for robust grain growth.',
-      characteristics: 'Firm kernel structure, low breakage, rich regional taste, and reliable cooking consistency.',
+      name: 'Sindh: Non-Basmati & Other Options',
+      region: 'Indus Basin Rice Belt',
+      variety: 'IRRI-6, IRRI-9, PK-348, Sindh Basmati & D-98 (subject to availability)',
+      terroir: 'Sindh is an important sourcing region for commercial long-grain rice and regional varieties suited to diverse destination markets.',
+      characteristics: 'The suitable variety depends on the destination market, intended use, buyer specification, processing form, broken percentage, and commercial requirements.',
     },
     {
       id: 'karachi-milling',
-      name: 'Traditional Aging & Precision Milling',
-      region: 'Verified Milling & Cleaning Partners',
-      variety: 'Parboiled (Sella), Raw White & Aged Aromatic Grades',
-      terroir: 'Carefully controlled natural maturation paired with modern optical color sorting and polishing.',
-      characteristics: 'Consistent grain length, clean visual appearance, and preserved nutritional aroma.',
+      name: 'Processing & Pre-Shipment Verification',
+      region: 'Karachi Port (KPT) & Port Qasim',
+      variety: 'White (Raw), Parboiled (Sella) & Steamed Rice',
+      terroir: 'Modular Traders coordinates enquiries with established mills and clarifies whether pre-shipment sampling or independent lab analysis (such as SGS or Cotecna) applies.',
+      characteristics: 'Availability, inspection scope, provider, acceptance limits, and costs are confirmed for the specific lot and contract rather than assumed.',
     },
   ];
 
@@ -48,17 +48,17 @@ export default function IntroSection({ onOpenQuote }) {
             <div className="flex items-center gap-2.5">
               <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
               <span className="text-[10px] xs:text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#072B1F]">
-                Pakistani Rice Heritage &bull; Growing Regions
+                Rice Sourcing Regions in Pakistan
               </span>
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18]">
-              Sourcing Directly from <br />
+              Coordinating Sourcing Across <br />
               <span className="text-[#155437]">Punjab and Sindh Mills</span>
             </h2>
 
             <p className="text-slate-700 text-xs sm:text-base leading-relaxed max-w-xl font-normal">
-              As a direct-sourcing rice brokerage, Modular Traders works with established millers across Punjab&apos;s Basmati heartland (Gujranwala, Hafizabad, Sheikhupura, Sialkot) and Sindh&apos;s Indus River plains — eliminating middlemen for competitive FOB Karachi and CIF prices.
+              Modular Traders and Brokerage connects international buyers with established rice mills across Punjab&apos;s Basmati regions (Gujranwala, Hafizabad, Sheikhupura, Sialkot) and Sindh&apos;s commercial long-grain sourcing belts — confirming specifications against the actual mill and lot being offered.
             </p>
 
             {/* Interactive Rice Basin Info Card (Clean & Concise) */}
@@ -77,13 +77,13 @@ export default function IntroSection({ onOpenQuote }) {
 
               <div className="space-y-1.5 sm:space-y-2 text-xs text-slate-700 leading-relaxed">
                 <div>
-                  <strong className="text-[#072B1F]">Primary Varieties:</strong> {activeBelt.variety}
+                  <strong className="text-[#072B1F]">Examples to Enquire:</strong> {activeBelt.variety}
                 </div>
                 <div>
-                  <strong className="text-[#072B1F]">Soil &amp; Water:</strong> {activeBelt.terroir}
+                  <strong className="text-[#072B1F]">Regional Context:</strong> {activeBelt.terroir}
                 </div>
                 <div>
-                  <strong className="text-[#072B1F]">Grain Character:</strong> {activeBelt.characteristics}
+                  <strong className="text-[#072B1F]">Buyer Checks:</strong> {activeBelt.characteristics}
                 </div>
               </div>
 

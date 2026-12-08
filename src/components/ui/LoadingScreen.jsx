@@ -2,11 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function LoadingScreen() {
-  const [loading, setLoading] = useState(() => {
-    if (typeof window === 'undefined') return false;
-    // If user already loaded the app in this session, skip loader for instant 0ms speed
-    return !sessionStorage.getItem('modular_splash_shown');
-  });
+  // Keep initial SSR & client hydration identical so initial HTML is never blocked or mismatched
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!loading) return;
@@ -48,14 +45,14 @@ export default function LoadingScreen() {
               />
             </div>
 
-            <motion.h1
+            <motion.p
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15, duration: 0.5 }}
               className="font-serif text-2xl md:text-3xl font-bold tracking-[0.2em] text-forest-950 uppercase text-center"
             >
               MODULAR
-            </motion.h1>
+            </motion.p>
 
             <motion.p
               initial={{ opacity: 0 }}

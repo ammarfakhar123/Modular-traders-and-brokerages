@@ -16,26 +16,26 @@ export default function CoreValuesSection() {
   const coreValues = [
     {
       number: '01',
-      title: 'Integrity',
-      desc: 'Moisture content, broken percentage, and processing form are verified against the contract before loading.',
+      title: 'Specification Clarity',
+      desc: 'Variety, origin, processing form, moisture, and broken percentage are communicated clearly in writing against the supplying lot.',
       icon: ShieldCheck,
     },
     {
       number: '02',
-      title: 'Competitive Pricing',
-      desc: 'Direct mill sourcing across Punjab and Sindh delivers FOB Karachi and CIF pricing that competes globally.',
+      title: 'Comparable Mill Quotes',
+      desc: 'Coordinating offers across established Punjab and Sindh mills on matching specifications, quantities, and delivery terms.',
       icon: Award,
     },
     {
       number: '03',
-      title: 'Full Documentation',
-      desc: 'Every shipment includes Phytosanitary Certificate, Certificate of Origin, Quality Certificate, Bill of Lading, and Packing List.',
+      title: 'Document Coordination',
+      desc: 'Facilitating communication around commercial invoices, packing lists, Bills of Lading, Certificates of Origin, and Phytosanitary records.',
       icon: Clock,
     },
     {
       number: '04',
       title: 'Responsive Trade Desk',
-      desc: 'Our Karachi trading desk responds within one business hour with live FOB and CIF price indications, container availability, and loading timelines.',
+      desc: 'Our Karachi brokerage desk coordinates FOB Karachi, CFR, and CIF enquiries across Middle East, East Africa, Southeast Asia, and Europe.',
       icon: HeartHandshake,
     },
   ];
@@ -79,11 +79,11 @@ export default function CoreValuesSection() {
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18] mb-2.5 sm:mb-3">
-              Why International Buyers Choose Modular Traders
+              Why International Buyers Work with Our Brokerage Desk
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              Four principles that guide how Modular Traders selects Pakistani rice millers, verifies grain quality, and builds long-term supply relationships with importers across the Middle East, East Africa, and Southeast Asia.
+              Four principles guiding how Modular Traders connects international importers with established Pakistani rice mills and coordinates transparent sourcing discussions.
             </p>
           </div>
 

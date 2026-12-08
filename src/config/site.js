@@ -10,12 +10,12 @@ export const siteConfig = {
   name: "Modular Traders and Brokerage",
   legalName: "Modular Traders and Brokerage",
   tagline: "Cultivating Trust",
-  category: "Agricultural Commodity Trading & Global Rice Export",
+  category: "Agricultural Commodity Trading & Rice Brokerage Desk",
   establishedYear: 2026,
   location: "Karachi, Pakistan",
   
   description:
-    "Karachi-based rice trading and brokerage firm connecting international importers with Pakistan's licensed Basmati and IRRI-6 mills. Specialising in transparent brokerage, pre-shipment quality testing, and dependable FOB Karachi logistics.",
+    "Karachi-based rice trading and brokerage desk connecting international buyers with established rice mills across Pakistan for Basmati and non-Basmati rice sourcing, specification clarity, and FOB/CFR/CIF trade coordination.",
   
   mission:
     "To streamline global access to Pakistan's exceptional agricultural yield through transparent brokerage, seamless trade coordination, and trusted long-term partnerships.",

@@ -54,7 +54,7 @@ function serverlessDevPlugin() {
 }
 
 // https://vitejs.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
   plugins: [react(), serverlessDevPlugin()],
   resolve: {
@@ -69,13 +69,15 @@ export default defineConfig({
   },
   build: {
     chunkSizeWarningLimit: 1000,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'vendor-react': ['react', 'react-dom', 'react-router-dom'],
-          'vendor-motion': ['framer-motion', 'lucide-react'],
+    rollupOptions: isSsrBuild
+      ? {}
+      : {
+          output: {
+            manualChunks: {
+              'vendor-react': ['react', 'react-dom', 'react-router-dom'],
+              'vendor-motion': ['framer-motion', 'lucide-react'],
+            },
+          },
         },
-      },
-    },
   },
-});
+}));

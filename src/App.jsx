@@ -117,7 +117,7 @@ function MainLayout({ children, onOpenQuote }) {
   );
 }
 
-export default function App() {
+export function AppContent() {
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
 
@@ -136,8 +136,7 @@ export default function App() {
 
   return (
     <ErrorBoundary>
-      <BrowserRouter>
-        <SmoothScroll>
+      <SmoothScroll>
           <ScrollToTop />
           <CustomCursor />
           <LoadingScreen />
@@ -226,7 +225,14 @@ export default function App() {
             </>
           )}
         </SmoothScroll>
-      </BrowserRouter>
     </ErrorBoundary>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
   );
 }
