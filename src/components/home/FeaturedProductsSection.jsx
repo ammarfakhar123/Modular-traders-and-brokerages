@@ -57,14 +57,15 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
   return (
     <section id="products-section" className="py-12 sm:py-20 lg:py-28 bg-[#FAF8F3] border-b border-[#D5E5DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-12 lg:mb-16">
-          <div className="max-w-2xl">
-            <div className="flex items-center gap-2.5 mb-2.5 sm:mb-3">
+        {/* Section Header (Centered on Phone & Desktop) */}
+        <div className="flex flex-col items-center text-center gap-4 mb-8 sm:mb-10 lg:mb-12">
+          <div className="max-w-2xl mx-auto">
+            <div className="inline-flex items-center justify-center gap-2.5 mb-2.5 sm:mb-3">
               <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
               <span className="text-[10px] xs:text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#072B1F]">
                 Verified Rice Collection
               </span>
+              <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.15]">
@@ -72,14 +73,14 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
               <span className="text-[#155437]">International Enquiries</span>
             </h2>
 
-            <p className="text-slate-600 text-xs sm:text-base leading-relaxed mt-2.5 sm:mt-3 font-normal">
+            <p className="text-slate-600 text-xs sm:text-base leading-relaxed mt-2.5 sm:mt-3 font-normal mx-auto">
               Explore 12 Pakistani rice varieties — 8 Basmati grades (including 1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, 1718, and 1509) and 4 non-Basmati long-grain grades (IRRI-6, IRRI-9, PK-386, and KS-282) — available in <strong>White (Raw), Parboiled (Sella), and Steamed</strong> forms, subject to mill availability and written lot specification.
             </p>
           </div>
 
           <Link
             to="/products"
-            className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#072B1F] hover:text-[#155437] transition shrink-0"
+            className="inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-wider text-[#072B1F] hover:text-[#155437] transition shrink-0"
           >
             <span>Explore all 12 rice varieties</span>
             <ArrowRight className="w-4 h-4 text-[#B8860B]" />
@@ -87,7 +88,7 @@ export default function FeaturedProductsSection({ onOpenQuote, onOpenQuoteWithPr
         </div>
 
         {/* Category Tabs */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-6 sm:mb-8 scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
+        <div className="flex items-center justify-center gap-2 overflow-x-auto pb-4 mb-6 sm:mb-8 scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
           {categories.map((cat) => (
             <button
               key={cat}
