@@ -13,16 +13,16 @@ export default function BlogPage({ onOpenQuote }) {
             <div className="inline-flex items-center gap-2.5">
               <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
               <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-                Modular Traders and Brokerage &bull; Trade Insights
+                Modular Traders and Brokerage &bull; Official Blog
               </span>
             </div>
 
             <h1 className="font-sans text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.16]">
-              Pakistani Rice Sourcing &amp; Brokerage Guides
+              The Modular Blog: Rice Trade &amp; Brokerage Insights
             </h1>
 
             <p className="text-xs sm:text-base text-slate-600 leading-relaxed">
-              Practical buyer guides on rice brokerage in Pakistan, mill verification, written quality specifications, Incoterms (FOB Karachi, CFR, CIF), and export documentation.
+              Articles, industry notes, and buyer stories from our Karachi brokerage desk &mdash; exploring Pakistani Basmati and non-Basmati rice sourcing, quality practices, and international trade updates.
             </p>
           </div>
         </div>

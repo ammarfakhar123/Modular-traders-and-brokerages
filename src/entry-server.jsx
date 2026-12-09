@@ -61,9 +61,9 @@ export function getPrerenderRoutes() {
     },
     {
       path: '/blog',
-      title: 'Rice Brokerage & Sourcing Guides | Modular Traders Blog',
+      title: 'The Modular Blog: Rice Trade & Brokerage Insights | Modular Traders',
       description:
-        'Read practical buyer guides on rice brokerage in Pakistan, specification checks, quality testing, and FOB Karachi, CFR, and CIF delivery terms.',
+        'Articles, industry notes, and buyer guides from our Karachi brokerage desk on Pakistani Basmati and non-Basmati rice sourcing and international trade.',
       canonical: 'https://www.modularagro.com/blog',
     },
     {
