@@ -34,7 +34,7 @@ export default function HeroCinematic({ onOpenQuote }) {
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-lg font-normal leading-relaxed">
-            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills and exporters across Punjab and Sindh &mdash; coordinating specifications, comparable quotations, and FOB Karachi, CFR, and CIF shipments.
+            Karachi-based rice brokerage connecting international buyers with Punjab and Sindh mills and exporters on FOB, CFR, and CIF terms.
           </p>
 
           {/* Clean Action Buttons */}
@@ -140,7 +140,7 @@ export default function HeroCinematic({ onOpenQuote }) {
           </div>
 
           <p className="text-xs text-slate-700 leading-relaxed font-normal">
-            Modular Traders and Brokerage is a Karachi-based rice trading and brokerage desk connecting international importers, wholesalers, and distributors with established Basmati and non-Basmati rice mills and exporters across Punjab and Sindh &mdash; coordinating specifications, comparable quotations, and FOB Karachi, CFR, and CIF shipments.
+            Karachi-based rice brokerage connecting international buyers with Punjab and Sindh mills and exporters on FOB, CFR, and CIF terms.
           </p>
 
           {/* Mobile Action Buttons (Full-Width Clean Tap Targets) */}
