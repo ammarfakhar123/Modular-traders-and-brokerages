@@ -10,14 +10,6 @@ export default function BlogPage({ onOpenQuote }) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-14">
         <div className="rounded-3xl bg-[#FAF8F3] border border-[#D5E5DC] p-6 sm:p-10 lg:p-12 shadow-xs text-center">
           <div className="max-w-2xl mx-auto space-y-3 sm:space-y-4">
-            <div className="inline-flex items-center justify-center gap-2.5">
-              <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
-              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-                Modular Traders and Brokerage &bull; Trade Insights
-              </span>
-              <span className="w-5 sm:w-6 h-[2px] bg-[#B8860B]" />
-            </div>
-
             <h1 className="font-sans text-3xl xs:text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.16]">
               Blogs
             </h1>
