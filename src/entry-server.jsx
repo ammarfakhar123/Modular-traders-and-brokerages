@@ -61,9 +61,9 @@ export function getPrerenderRoutes() {
     },
     {
       path: '/blog',
-      title: 'The Modular Blog: Rice Trade & Brokerage Insights | Modular Traders',
+      title: 'Blogs | Modular Traders and Brokerage',
       description:
-        'Articles, industry notes, and buyer guides from our Karachi brokerage desk on Pakistani Basmati and non-Basmati rice sourcing and international trade.',
+        'Articles, industry notes, and buyer stories from our Karachi brokerage desk exploring Pakistani Basmati and non-Basmati rice sourcing and international trade.',
       canonical: 'https://www.modularagro.com/blog',
     },
     {
