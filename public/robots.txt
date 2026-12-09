@@ -20,6 +20,8 @@ User-agent: Applebot-Extended
 Allow: /
 Allow: /products
 Allow: /products/*
+Allow: /blog
+Allow: /blog/*
 Allow: /about
 Allow: /contact
 Allow: /images/
@@ -50,5 +52,5 @@ User-agent: Scrapy
 Disallow: /
 
 # Canonical Sitemaps
+Sitemap: https://www.modularagro.com/sitemap.xml
 Sitemap: https://modularagro.com/sitemap.xml
-Sitemap: https://modulartraders.com/sitemap.xml

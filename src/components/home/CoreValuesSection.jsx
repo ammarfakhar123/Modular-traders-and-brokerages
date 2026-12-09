@@ -16,26 +16,26 @@ export default function CoreValuesSection() {
   const coreValues = [
     {
       number: '01',
-      title: 'Integrity',
-      desc: 'We believe successful trade begins with honesty and transparency. From product specifications and pricing to commercial terms and delivery schedules, we prioritize clear communication between buyers and exporters, supporting informed decisions throughout the sourcing process.',
+      title: 'Verified Quality',
+      desc: 'Moisture, broken percentage, grain length and processing form are checked against your contract before loading. Lots are pre-shipment lab tested and Sortex-cleaned.',
       icon: ShieldCheck,
     },
     {
       number: '02',
-      title: 'Quality',
-      desc: 'Quality remains central to our sourcing approach. We coordinate with established rice mills to align product specifications, grain characteristics, processing standards, and quality requirements with buyer expectations, while facilitating sampling and inspection arrangements where required.',
+      title: 'Direct Mill Pricing',
+      desc: 'Sourcing directly from licensed mills in Punjab and Sindh removes trading layers, so FOB and CIF indications reflect real mill pricing.',
       icon: Award,
     },
     {
       number: '03',
-      title: 'Reliability',
-      desc: 'We value consistent communication, timely responses, and dependable trade coordination. From initial enquiries and mill quotations to documentation and shipment follow-ups, our brokerage desk supports an organized and efficient sourcing process.',
+      title: 'Full Export Documentation',
+      desc: 'Every shipment includes Phytosanitary Certificate, Certificate of Origin, Quality Certificate, Bill of Lading and Packing List, ready for customs clearance at destination.',
       icon: Clock,
     },
     {
       number: '04',
-      title: 'Partnership',
-      desc: 'We believe sustainable business is built on mutual trust, shared growth, and long-term relationships. By connecting buyers, rice mills, and exporters, we aim to create lasting commercial partnerships that deliver value to all parties involved.',
+      title: 'Responsive Trade Desk',
+      desc: 'Send us your variety, processing form, packaging and destination port. We reply within one business hour with a live price indication, container availability and loading timeline.',
       icon: HeartHandshake,
     },
   ];
@@ -79,11 +79,11 @@ export default function CoreValuesSection() {
             </div>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18] mb-2.5 sm:mb-3">
-              Our Values &mdash; The Foundation of Every Trade
+              Why International Buyers Work with Modular Traders
             </h2>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              Built on integrity, quality, reliability, and partnership for transparent rice trade coordination.
+              Four principles guide how we select Pakistani mills, verify rice quality and build long-term supply relationships with importers.
             </p>
           </div>
 
@@ -186,9 +186,9 @@ export default function CoreValuesSection() {
                     </span>
                   </div>
 
-                  <div className="font-sans text-base font-bold text-[#072B1F] mb-2">
-                    {val.title}
-                  </div>
+                  <h3 className="font-sans text-base font-bold text-[#072B1F] mb-2">
+                    {val.number} {val.title}
+                  </h3>
 
                   <p className="text-xs text-slate-600 leading-relaxed font-normal">
                     {val.desc}

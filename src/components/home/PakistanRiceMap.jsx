@@ -54,9 +54,9 @@ export default function PakistanRiceMap({ activeBeltId, onSelectBelt }) {
           <span className="text-[9px] xs:text-[10px] font-bold uppercase tracking-widest text-[#B8860B] block">
             GEOGRAPHIC PROVENANCE
           </span>
-          <h4 className="text-xs xs:text-sm font-extrabold text-[#072B1F]">
+          <div className="text-xs xs:text-sm font-extrabold text-[#072B1F]">
             Pakistan Rice Basins
-          </h4>
+          </div>
         </div>
         <span className="text-[9px] xs:text-[10px] font-bold text-[#155437] bg-[#EAF5EF] px-2.5 py-1 rounded-md border border-[#BDE3CF] transition-all">
           {activeBeltId === 'punjab-basmati' && '📍 Punjab Basmati Active'}

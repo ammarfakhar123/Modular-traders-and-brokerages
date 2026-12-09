@@ -19,7 +19,7 @@ export default function Footer({ onOpenQuote }) {
             </Link>
 
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-sm mx-auto md:mx-0">
-              &ldquo;{siteConfig.tagline}&rdquo; &mdash; {siteConfig.description}
+              Pakistan rice brokers and exporters connecting international importers with licensed Basmati and non-Basmati mills. Transparent brokerage, pre-shipment quality testing, dependable FOB and CIF logistics.
             </p>
 
             <div className="flex items-center justify-center md:justify-start gap-2 pt-1 text-xs text-[#072B1F] font-semibold">
@@ -142,7 +142,7 @@ export default function Footer({ onOpenQuote }) {
           {/* Product Categories */}
           <div className="text-center md:text-left">
             <h4 className="font-sans text-xs font-bold text-[#072B1F] tracking-wider uppercase mb-4 border-b border-[#D5E5DC] pb-2 text-center md:text-left">
-              Export Portfolios
+              Rice Varieties
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-600 font-medium">
               <li>

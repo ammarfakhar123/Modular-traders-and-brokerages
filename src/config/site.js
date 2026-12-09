@@ -15,7 +15,7 @@ export const siteConfig = {
   location: "Karachi, Pakistan",
   
   description:
-    "Karachi-based rice trading and brokerage desk connecting international buyers with established rice mills across Pakistan for Basmati and non-Basmati rice sourcing, specification clarity, and FOB/CFR/CIF trade coordination.",
+    "Pakistan rice brokers and exporters connecting international importers with licensed Basmati and non-Basmati mills. Transparent brokerage, pre-shipment quality testing, dependable FOB and CIF logistics.",
   
   mission:
     "To streamline global access to Pakistan's exceptional agricultural yield through transparent brokerage, seamless trade coordination, and trusted long-term partnerships.",

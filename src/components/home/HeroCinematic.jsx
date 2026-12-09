@@ -12,7 +12,7 @@ export default function HeroCinematic({ onOpenQuote }) {
         {/* Full-Bleed Rice Crop Field & Harvest Background Image */}
         <img
           src="/images/hero-banner.jpg"
-          alt="Rice brokerage desk in Karachi coordinating Basmati and non-Basmati shipments from Pakistani rice mills"
+          alt="Pakistan Basmati rice field and sacks of rice for export"
           className="absolute inset-0 w-full h-full object-cover object-right sm:object-center pointer-events-none"
         />
 
@@ -25,16 +25,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2.5">
             <span className="w-6 h-[2px] bg-[#B8860B]" />
             <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#072B1F]">
-              Pakistani Rice Brokerage | Basmati &amp; Non-Basmati Exporters | Modular Traders
+              Rice Brokers &amp; Exporters | Pakistan | Basmati &amp; Non-Basmati
             </span>
           </div>
 
           <h1 className="font-sans text-2xl sm:text-3xl lg:text-[2.35rem] font-extrabold tracking-normal text-[#072B1F] leading-[1.22]">
-            Pakistani Rice Brokerage &mdash; Basmati and Non-Basmati Rice from Pakistan
+            Pakistan Rice Brokers &amp; Exporters: Basmati and Non-Basmati Rice for Importers Worldwide
           </h1>
 
           <p className="text-sm sm:text-base text-slate-700 max-w-lg font-normal leading-relaxed">
-            Karachi-based rice brokerage connecting international buyers with Punjab and Sindh mills and exporters on FOB, CFR, and CIF terms.
+            Pakistan rice brokerage and export trading firm sourcing Basmati and non-Basmati rice from licensed Punjab and Sindh mills on FOB or CIF terms.
           </p>
 
           {/* Clean Action Buttons */}
@@ -43,7 +43,7 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/products"
               className="bg-[#072B1F] hover:bg-[#155437] text-white px-6 py-3 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-200 shadow-sm hover:shadow-md flex items-center gap-2"
             >
-              <span>See our rice varieties</span>
+              <span>View Rice Varieties</span>
               <ArrowRight className="w-4 h-4 text-[#CFA744]" />
             </Link>
 
@@ -51,19 +51,23 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/contact"
               className="bg-white/95 hover:bg-white text-[#072B1F] border border-[#D5E5DC] px-6 py-3 rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider transition shadow-2xs text-center"
             >
-              Start a Sourcing Enquiry
+              Request a Quote
             </Link>
           </div>
 
-          {/* Concise Rice-Focused Trust Line */}
-          <div className="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#072B1F] font-semibold">
+          {/* 4 Badges */}
+          <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[#072B1F] font-semibold">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#155437]" />
-              Karachi Brokerage Desk
+              Rice Brokers &amp; Exporters
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#155437]" />
-              Established Mill Network
+              Basmati &amp; Non-Basmati
+            </span>
+            <span className="flex items-center gap-1.5">
+              <CheckCircle2 className="w-4 h-4 text-[#155437]" />
+              Direct Mill Sourcing
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#072B1F] text-[#CFA744] font-bold text-xs border border-[#CFA744]/40 shadow-xs tracking-wide">
               <ShieldCheck className="w-3.5 h-3.5 text-[#CFA744]" />
@@ -76,7 +80,7 @@ export default function HeroCinematic({ onOpenQuote }) {
         <div className="relative z-10 bg-[#072B1F]/95 border-t border-[#155437] px-6 sm:px-8 py-3 flex items-center justify-between gap-4 text-white">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#CFA744] shrink-0">
             <span className="w-2 h-2 rounded-full bg-[#CFA744]" />
-            <span>RICE SOURCING CATEGORIES:</span>
+            <span>EXPORT RICE CATEGORIES:</span>
           </div>
 
           <div className="flex items-center gap-3">
@@ -131,16 +135,16 @@ export default function HeroCinematic({ onOpenQuote }) {
           <div className="flex items-center gap-2">
             <span className="w-5 h-[2px] bg-[#B8860B]" />
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#072B1F]">
-              Pakistani Rice Brokerage | Basmati &amp; Non-Basmati Exporters | Modular Traders
+              Rice Brokers &amp; Exporters | Pakistan | Basmati &amp; Non-Basmati
             </span>
           </div>
 
           <div className="font-sans text-xl font-extrabold text-[#072B1F] leading-[1.22]">
-            Pakistani Rice Brokerage &mdash; Basmati and Non-Basmati Rice from Pakistan
+            Pakistan Rice Brokers &amp; Exporters: Basmati and Non-Basmati Rice for Importers Worldwide
           </div>
 
           <p className="text-xs text-slate-700 leading-relaxed font-normal">
-            Karachi-based rice brokerage connecting international buyers with Punjab and Sindh mills and exporters on FOB, CFR, and CIF terms.
+            Pakistan rice brokerage and export trading firm sourcing Basmati and non-Basmati rice from licensed Punjab and Sindh mills on FOB or CIF terms.
           </p>
 
           {/* Mobile Action Buttons (Full-Width Clean Tap Targets) */}
@@ -149,7 +153,7 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/products"
               className="w-full bg-[#072B1F] active:bg-[#155437] text-white py-3 px-4 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-xs text-center"
             >
-              <span>See our rice varieties</span>
+              <span>View Rice Varieties</span>
               <ArrowRight className="w-4 h-4 text-[#CFA744]" />
             </Link>
 
@@ -157,15 +161,23 @@ export default function HeroCinematic({ onOpenQuote }) {
               to="/contact"
               className="w-full bg-white active:bg-slate-50 text-[#072B1F] border border-[#D5E5DC] py-3 px-4 rounded-xl text-xs font-bold uppercase tracking-wider shadow-2xs text-center"
             >
-              Start a Sourcing Enquiry
+              Request a Quote
             </Link>
           </div>
 
-          {/* Concise Mobile Trust Indicators */}
-          <div className="pt-2 flex items-center justify-between text-[11px] text-[#072B1F] font-semibold border-t border-slate-200/60">
-            <span className="flex items-center gap-1.5">
+          {/* 4 Mobile Badges */}
+          <div className="pt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#072B1F] font-semibold border-t border-slate-200/60">
+            <span className="flex items-center gap-1">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#155437]" />
-              Karachi Brokerage Desk
+              Rice Brokers &amp; Exporters
+            </span>
+            <span className="flex items-center gap-1">
+              <CheckCircle2 className="w-3.5 h-3.5 text-[#155437]" />
+              Basmati &amp; Non-Basmati
+            </span>
+            <span className="flex items-center gap-1">
+              <CheckCircle2 className="w-3.5 h-3.5 text-[#155437]" />
+              Direct Mill Sourcing
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#072B1F] text-[#CFA744] font-bold text-[11px] shadow-xs">
               <ShieldCheck className="w-3 h-3 text-[#CFA744]" />
@@ -178,7 +190,7 @@ export default function HeroCinematic({ onOpenQuote }) {
         <div className="relative z-10 bg-[#072B1F]/95 border-t border-[#155437] p-3 flex flex-col gap-2 text-white">
           <div className="text-[10px] font-bold uppercase tracking-wider text-[#CFA744] flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-[#CFA744]" />
-            <span>RICE SOURCING CATEGORIES:</span>
+            <span>EXPORT RICE CATEGORIES:</span>
           </div>
 
           <div className="grid grid-cols-2 gap-2 w-full">

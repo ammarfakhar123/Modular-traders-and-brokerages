@@ -26,9 +26,9 @@ export function getPrerenderRoutes() {
   const staticRoutes = [
     {
       path: '/',
-      title: 'Rice Brokers in Pakistan | Modular Traders',
+      title: 'Pakistan Rice Brokers & Exporters | Basmati & Non-Basmati Rice',
       description:
-        'Looking for rice brokers in Pakistan? Modular Traders connects international buyers with established mills for Basmati and non-Basmati rice sourcing and trade coordination.',
+        'Pakistan rice brokers and exporters for international importers. Modular Traders & Brokerage sources Basmati and non-Basmati rice from licensed mills, FOB and CIF. Quotes within one business hour.',
       canonical: 'https://www.modularagro.com/',
     },
     {

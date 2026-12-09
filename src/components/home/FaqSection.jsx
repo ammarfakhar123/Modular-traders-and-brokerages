@@ -3,28 +3,36 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'What types of rice does Modular Traders source and supply from Pakistan?',
-    a: 'Modular Traders sources and brokers 12 Pakistani rice varieties — 8 Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, Basmati 1718, and Basmati 1509) and 4 non-Basmati long grain varieties (IRRI-6, IRRI-9/C9, PK-386, and KS-282). All varieties are available in White (Raw), Parboiled (Sella), and Steamed forms. Each lot is pre-shipment tested and ships FOB Karachi or CIF to your destination port.',
+    q: 'What types of rice does Modular Traders supply from Pakistan?',
+    a: 'We broker 12 Pakistani rice varieties: 8 Basmati grades (1121, Super Kernel, Super Basmati, PK-385, PK-515, Basmati 1692, 1718 and 1509) and 4 non-Basmati long grain grades (IRRI-6, IRRI-9, PK-386 and KS-282). All are available as White (Raw), Parboiled (Sella) and Steamed rice.',
   },
   {
-    q: 'What is the minimum order quantity for Pakistani rice export?',
-    a: 'Modular Traders accepts orders from a single 20-foot container (approximately 24-26 metric tonnes for bagged rice). Larger orders of 40-foot containers or multi-container lots are welcomed and may qualify for more competitive FOB pricing.',
+    q: 'Are you a rice broker or an exporter?',
+    a: "Modular Traders and Brokerage is a rice brokerage and export trading firm. We work with Pakistan's licensed rice mills and exporters on your behalf, handling sourcing, price negotiation, quality verification and documentation, and earn a transparent commission rather than a hidden margin.",
   },
   {
-    q: 'Which countries does Modular Traders supply rice to?',
-    a: 'We supply international buyers in East Africa (Kenya, Tanzania, Mozambique, Somalia), the UAE, Saudi Arabia, the United Kingdom, European Union markets, the Philippines, Malaysia, and Haiti. Our export dispatch is through Karachi Port Trust (KPT) and Port Qasim on both FOB and CIF terms.',
+    q: 'What is the minimum order quantity?',
+    a: 'Orders start from one 20-foot container. We also support repeat and bulk programmes. Tell us your quantity and destination port for availability and loading timelines.',
   },
   {
-    q: 'What is the difference between IRRI-6 and Basmati rice from Pakistan?',
-    a: "IRRI-6 is Pakistan's most exported non-Basmati long grain rice — a sturdy, high-yield variety with a 6.0 mm average grain length, valued for its competitive pricing and transit durability, particularly across African markets. Basmati rice varieties, such as 1121 and Super Kernel, are aromatic long grain rice with finer flavour profiles, longer grains (7.2-8.4 mm), and higher price points, primarily supplying Gulf, UK, and EU retail markets.",
+    q: 'Which countries do you supply rice to?',
+    a: 'We serve importers and distributors across the Middle East, East Africa, Southeast Asia and Europe. If your market is not listed, send an inquiry and we will confirm.',
   },
   {
-    q: 'How do I get a rice export price quote from Pakistan?',
-    a: 'Contact our trade desk at info@modularagro.com or via WhatsApp at +92 3144447656. Provide your required variety, processing form (White/Sella/Steamed), quantity, and destination port — we will respond within 24 hours with a formal FOB or CIF price indication.',
+    q: 'What is the difference between Basmati and non-Basmati rice from Pakistan?',
+    a: 'Basmati is an aromatic, extra-long slender grain (roughly 6.8 to 8.4 mm raw) that elongates strongly when cooked and sells at a premium. Non-Basmati long grain rice such as IRRI-6 is shorter (around 6.0 to 6.8 mm), firm-milled, durable in transit and priced for volume markets.',
   },
   {
-    q: 'Does Modular Traders provide phytosanitary and halal certificates?',
-    a: "Yes. Every shipment from Modular Traders includes a Phytosanitary Certificate issued by Pakistan's Department of Plant Protection, a Certificate of Origin from the Trade Development Authority, and a Quality Certificate. Halal certification can be arranged upon buyer request.",
+    q: 'How do I get a rice price quote?',
+    a: 'Use the quote form or email info@modularagro.com with your variety, processing form, packaging, quantity and destination port. We respond within one business hour with an FOB or CIF indication.',
+  },
+  {
+    q: 'What trade terms do you offer, FOB or CIF?',
+    a: 'Both. FOB means you arrange freight and insurance from the Pakistani port of loading. CIF means freight and marine insurance are arranged to your destination port, giving you a landed price.',
+  },
+  {
+    q: 'Do you provide phytosanitary and halal certificates?',
+    a: 'Every shipment includes a Phytosanitary Certificate, Certificate of Origin, Quality Certificate, Bill of Lading and Packing List.',
   },
 ];
 
@@ -36,7 +44,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="faq-section" className="py-12 sm:py-20 lg:py-24 bg-white border-b border-[#D5E5DC]">
+    <section id="faq-section" className="py-12 sm:py-20 lg:py-24 bg-[#FAF8F3] border-b border-[#D5E5DC]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8 sm:mb-12">
           <div className="inline-flex items-center gap-2.5 mb-2.5">
@@ -48,7 +56,7 @@ export default function FaqSection() {
           </div>
 
           <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#072B1F] leading-[1.18]">
-            Frequently Asked Questions
+            Frequently Asked Questions About Buying Rice from Pakistan
           </h2>
         </div>
 
@@ -58,7 +66,7 @@ export default function FaqSection() {
             return (
               <div
                 key={idx}
-                className="bg-[#FAF8F3] rounded-2xl border border-[#D5E5DC] overflow-hidden transition-colors"
+                className="bg-white rounded-2xl border border-[#D5E5DC] overflow-hidden transition-colors"
               >
                 <button
                   type="button"
@@ -66,9 +74,9 @@ export default function FaqSection() {
                   aria-expanded={isOpen}
                   className="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
                 >
-                  <span className="font-sans text-sm sm:text-base font-bold text-[#072B1F] leading-snug">
+                  <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F] leading-snug m-0">
                     {item.q}
-                  </span>
+                  </h3>
                   <ChevronDown
                     className={`w-5 h-5 text-[#155437] shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''

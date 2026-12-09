@@ -4,7 +4,7 @@ import { MessageSquare, MapPin, ShieldCheck } from 'lucide-react';
 
 export default function CtaBandSection({ onOpenQuote }) {
   return (
-    <section className="py-12 sm:py-20 lg:py-24 bg-[#FAF8F3] border-b border-[#D5E5DC]">
+    <section className="py-12 sm:py-20 lg:py-24 bg-white border-b border-[#D5E5DC]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-14 bg-[#072B1F] text-white flex flex-col lg:flex-row items-center justify-between gap-8 sm:gap-10 shadow-xl border border-[#155437]">
           {/* Left Text */}
@@ -14,11 +14,11 @@ export default function CtaBandSection({ onOpenQuote }) {
             </span>
 
             <h2 className="font-sans text-2xl xs:text-3xl sm:text-4xl font-extrabold tracking-[-0.02em] text-white leading-tight">
-              Speak with Modular Traders About Rice Sourcing from Pakistan
+              Request a Pakistan Rice Quote: FOB or CIF to Your Port
             </h2>
 
             <p className="text-slate-300 text-xs sm:text-base font-normal leading-relaxed">
-              Looking for a rice brokerage desk in Pakistan? Share your required variety, processing form, specification, quantity, and destination port to start a sourcing discussion with our Karachi team.
+              Tell us the rice variety, processing form, packaging and destination port. Our trade desk replies within one business hour with pricing and availability, for orders from one 20-foot container upward.
             </p>
 
             <div className="pt-1 sm:pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 text-xs text-slate-300">
