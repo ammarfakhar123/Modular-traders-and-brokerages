@@ -50,6 +50,30 @@ function applyRouteMetadata(html, route) {
     /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i,
     `<meta name="twitter:description" content="${safeDesc}" />`
   );
+  if (route.ogType) {
+    updated = updated.replace(
+      /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i,
+      `<meta property="og:type" content="${escapeHtmlAttr(route.ogType)}" />`
+    );
+  }
+  if (route.ogImage) {
+    const safeImg = escapeHtmlAttr(route.ogImage);
+    updated = updated.replace(
+      /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i,
+      `<meta property="og:image" content="${safeImg}" />`
+    );
+    updated = updated.replace(
+      /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i,
+      `<meta name="twitter:image" content="${safeImg}" />`
+    );
+  }
+  if (route.schema) {
+    const jsonText = JSON.stringify(route.schema, null, 2);
+    updated = updated.replace(
+      /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/i,
+      `<script type="application/ld+json">\n${jsonText}\n    </script>`
+    );
+  }
   return updated;
 }
 

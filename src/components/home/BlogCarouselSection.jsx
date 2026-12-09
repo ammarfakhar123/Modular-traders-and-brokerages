@@ -89,7 +89,7 @@ export default function BlogCarouselSection() {
               className={`snap-center shrink-0 bg-[#FAF8F3] rounded-2xl sm:rounded-3xl border border-[#D5E5DC] hover:border-[#155437] overflow-hidden shadow-xs hover:shadow-md transition-all duration-200 group ${
                 blogPosts.length === 1
                   ? 'w-full grid grid-cols-1 lg:grid-cols-12'
-                  : 'w-[86vw] sm:w-[420px] lg:w-[460px] flex flex-col justify-between'
+                  : 'w-[86vw] sm:w-[420px] lg:w-[calc(50%-10px)] flex flex-col justify-between'
               }`}
             >
               <Link

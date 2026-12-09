@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { getBlogBySlug, blogPosts } from '@/data/blogs';
 import { siteConfig } from '@/config/site';
+import ImportGuideArticle from '@/pages/ImportGuideArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -41,6 +42,10 @@ export default function BlogPostPage({ onOpenQuote }) {
   const { slug } = useParams();
   const post = getBlogBySlug(slug) || blogPosts[0];
   const [openFaq, setOpenFaq] = useState(0);
+
+  if (post.slug === 'how-to-import-rice-from-pakistan') {
+    return <ImportGuideArticle post={post} />;
+  }
 
   return (
     <main className="w-full pt-[92px] sm:pt-[108px] pb-16 sm:pb-24 bg-[#FCFBF8] text-slate-800">
@@ -160,6 +165,16 @@ export default function BlogPostPage({ onOpenQuote }) {
                 {post.introParagraphs.map((para, idx) => (
                   <p key={idx}>{para}</p>
                 ))}
+                <p>
+                  For a full walkthrough of trade terms, inspection, and paperwork, read our step-by-step guide on{' '}
+                  <Link
+                    to="/blog/how-to-import-rice-from-pakistan"
+                    className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+                  >
+                    how to import rice from Pakistan
+                  </Link>
+                  .
+                </p>
               </div>
 
               {/* Visual 3-Model Distinction Card */}

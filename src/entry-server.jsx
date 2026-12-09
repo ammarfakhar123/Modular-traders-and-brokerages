@@ -75,12 +75,69 @@ export function getPrerenderRoutes() {
     },
   ];
 
-  const blogRoutes = blogPosts.map((post) => ({
-    path: post.url,
-    title: post.metaTitle,
-    description: post.metaDescription,
-    canonical: `https://www.modularagro.com${post.url}`,
-  }));
+  const blogRoutes = blogPosts.map((post) => {
+    const base = {
+      path: post.url,
+      title: post.metaTitle,
+      description: post.metaDescription,
+      canonical: `https://www.modularagro.com${post.url}`,
+      ogType: post.ogType || 'article',
+      ogImage: post.ogImage || `https://www.modularagro.com${post.coverImage}`,
+    };
+
+    if (post.slug === 'how-to-import-rice-from-pakistan') {
+      base.schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Article',
+            headline: post.title,
+            description: post.metaDescription,
+            image: base.ogImage,
+            datePublished: post.publishedAt,
+            dateModified: post.publishedAt,
+            mainEntityOfPage: {
+              '@type': 'WebPage',
+              '@id': base.canonical,
+            },
+            author: {
+              '@type': 'Organization',
+              '@id': 'https://www.modularagro.com/#org',
+              name: 'Modular Traders and Brokerage',
+            },
+            publisher: {
+              '@type': 'Organization',
+              '@id': 'https://www.modularagro.com/#org',
+              name: 'Modular Traders and Brokerage',
+            },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: [
+              ...post.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: f.a,
+                },
+              })),
+              {
+                '@type': 'Question',
+                name: 'How do I get a price quote for Pakistani rice?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Send the rice variety, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+                },
+              },
+            ],
+          },
+        ],
+      };
+    }
+
+    return base;
+  });
 
   const productRoutes = initialProducts
     .filter((p) => !p.isService && p.active !== false && p.slug)

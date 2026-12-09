@@ -243,7 +243,7 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                       <div className="relative h-48 w-full overflow-hidden bg-[#072B1F]">
                         <img
                           src={product.image}
-                          alt={product.name}
+                          alt={product.imageAlt || product.name}
                           className="w-full h-full object-cover"
                           loading={idx < 3 ? "eager" : "lazy"}
                           fetchPriority={idx === 0 ? "high" : "auto"}
@@ -352,7 +352,7 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                     <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-[#072B1F]">
                       <img
                         src={product.image}
-                        alt={product.name}
+                        alt={product.imageAlt || product.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100"
                         loading={idx < 4 ? "eager" : "lazy"}
                         fetchPriority={idx < 2 ? "high" : "auto"}
@@ -652,7 +652,14 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Contact Modular Traders and Brokerage in Karachi, Pakistan. Our team is ready to evaluate your rice
-                specifications, target markets, and commercial terms.
+                specifications, target markets, and commercial terms. First-time importers can also review our guide on{' '}
+                <Link
+                  to="/blog/how-to-import-rice-from-pakistan"
+                  className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+                >
+                  how to import rice from Pakistan
+                </Link>
+                .
               </p>
             </div>
 

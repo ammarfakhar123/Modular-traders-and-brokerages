@@ -90,7 +90,7 @@ export default function ProductDetailPage({ onOpenQuoteWithProduct }) {
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden bg-[#072B1F] border border-[#D5E5DC] shadow-md">
               <img
                 src={product.image}
-                alt={product.name}
+                alt={product.imageAlt || product.name}
                 className="w-full h-[260px] xs:h-[320px] sm:h-[380px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />

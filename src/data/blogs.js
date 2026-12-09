@@ -227,6 +227,61 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-2',
+    series: 'Blog Series 02',
+    slug: 'how-to-import-rice-from-pakistan',
+    url: '/blog/how-to-import-rice-from-pakistan',
+    title: "How to Import Rice from Pakistan: Step-by-Step Buyer's Guide",
+    subtitle:
+      'Choose Basmati or non-Basmati, agree FOB, CFR or CIF trade terms, inspect before loading, and clear export documents cleanly.',
+    metaTitle: "How to Import Rice from Pakistan: Step-by-Step Buyer's Guide",
+    metaDescription:
+      "Learn how to import rice from Pakistan: choose Basmati or non-Basmati, agree FOB or CIF terms, inspect, and clear documents. A buyer's guide from rice brokers.",
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/how-to-import-rice-from-pakistan.jpg',
+    primaryKeyword: 'import rice from Pakistan',
+    keywords: [
+      'import rice from Pakistan',
+      'rice brokers in Pakistan',
+      'Pakistani Basmati export',
+      'FOB Karachi',
+      'CIF rice shipment',
+      'Pakistan rice export documents',
+    ],
+    excerpt:
+      'Learn how to import rice from Pakistan: choose Basmati or non-Basmati, agree FOB or CIF terms, inspect, and clear documents.',
+    audience: 'First-time and repeat rice importers, wholesalers and food traders',
+    readTime: '8 min read',
+    publishedAt: '2026-12-09',
+    publishedDisplay: 'December 9, 2026',
+    updatedDisplay: 'December 9, 2026',
+    category: 'Import Guide',
+    coverImage: '/images/blog/how-to-import-rice-from-pakistan.jpg',
+    coverAlt: 'Containers of Pakistani Basmati rice being loaded for export',
+    faqs: [
+      {
+        q: 'What is the minimum order to import rice from Pakistan?',
+        a: 'One 20-foot container is the usual minimum. Buyers can start with a single container and scale to regular or bulk programmes.',
+      },
+      {
+        q: 'What documents are needed to import rice from Pakistan?',
+        a: 'A phytosanitary certificate, certificate of origin, quality certificate, bill of lading, commercial invoice and packing list. Confirm any extra requirements with your customs authority.',
+      },
+      {
+        q: 'Should I buy FOB or CIF?',
+        a: 'Choose FOB if you want to control freight and insurance yourself. Choose CIF if you want a landed price with freight and marine insurance arranged to your port. CFR sits in between: freight is included but insurance is yours.',
+      },
+      {
+        q: 'What is the difference between Basmati and non-Basmati rice from Pakistan?',
+        a: 'Basmati is an aromatic, extra-long slender grain that elongates when cooked and is priced at a premium. Non-Basmati long grain rice such as IRRI-6 is shorter, firm-milled, durable in transit and priced for volume markets.',
+      },
+      {
+        q: 'Do I need a rice broker to import from Pakistan?',
+        a: 'Not required, but a broker saves time and reduces risk on a first order by verifying mills, confirming specifications, coordinating inspection and managing documents through one contact.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

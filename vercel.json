@@ -1,6 +1,19 @@
 {
   "framework": "vite",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "modularagro.com"
+        }
+      ],
+      "destination": "https://www.modularagro.com/$1",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
