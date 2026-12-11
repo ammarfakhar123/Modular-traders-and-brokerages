@@ -88,10 +88,7 @@ export default function CoreValuesSection() {
           </div>
 
           {/* Mobile Carousel Controls Header */}
-          <div className="flex md:hidden items-center justify-between pt-1 border-t border-slate-100">
-            <span className="text-[11px] font-mono font-bold text-[#155437]">
-              Swipe Values &bull; {activeIdx + 1} of {coreValues.length}
-            </span>
+          <div className="flex md:hidden items-center justify-end pt-1 border-t border-slate-100">
             <div className="flex items-center gap-1.5">
               <button
                 onClick={() => scrollStep('prev')}

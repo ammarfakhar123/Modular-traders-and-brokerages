@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useRef } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { Link, useSearchParams, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -20,6 +20,271 @@ import {
 import { useProducts } from '@/repositories/productRepository';
 import { siteConfig } from '@/config/site';
 
+const PRODUCTS_PAGE_TITLE = 'Pakistan Rice Varieties: Basmati & Non-Basmati Export Grades';
+const PRODUCTS_PAGE_DESCRIPTION =
+  'Browse 12 verified Pakistani rice varieties: 1121, Super Kernel, Super Basmati, PK-385, PK-515, 1692, 1718, 1509, IRRI-6, IRRI-9, PK-386 and KS-282. Request a quote from Pakistan rice brokers.';
+const PRODUCTS_PAGE_CANONICAL = 'https://www.modularagro.com/products';
+
+const PRODUCTS_ALT_MAP = {
+  '1121-basmati-rice': '1121 Basmati Rice from Pakistan, extra-long grain, 8.35 to 8.4 mm average length',
+  'super-kernel-basmati-rice': 'Super Kernel Basmati Rice from Pakistan, slender grain, 7.2 to 7.4 mm average length',
+  'super-basmati-rice': 'Super Basmati Rice from Pakistan, traditional aromatic grain, 7.0 to 7.2 mm average length',
+  'pk-385-basmati-rice': 'PK-385 Basmati Rice from Pakistan, classic Punjab grain, 6.8 to 7.0 mm average length',
+  'pk-515-basmati-rice': 'PK-515 Basmati Rice from Pakistan, high-yield grain, 7.0 to 7.2 mm average length',
+  'basmati-1692-rice': 'Basmati 1692 Rice from Pakistan, extra slender grain, 7.3 to 7.5 mm average length',
+  'basmati-1718-rice': 'Basmati 1718 Rice from Pakistan, premium aromatic grain, 7.3 to 7.6 mm average length',
+  'basmati-1509-rice': 'Basmati 1509 Rice from Pakistan, extra-long kernel, 8.2 to 8.4 mm average length',
+  'irri-6-long-grain-white-rice': 'IRRI-6 Long Grain White Rice from Pakistan, long grain, 6.0 mm average length',
+  'irri-9-c9-long-grain-rice': 'IRRI-9 / C9 Long Grain Rice from Pakistan, slender long grain, 6.8 mm average length',
+  'pk-386-long-grain-white-rice': 'PK-386 Long Grain White Rice from Pakistan, long grain, 6.8 mm average length',
+  'ks-282-long-grain-rice': 'KS-282 Long Grain Rice from Pakistan, long grain, 6.3 mm average length',
+};
+
+function getProductsCardAlt(product) {
+  return PRODUCTS_ALT_MAP[product.slug] || product.imageAlt || product.name;
+}
+
+function getGrainLengthLabel(product) {
+  return product.slug === '1121-basmati-rice' ? '1121 Basmati grain length:' : 'Grain length:';
+}
+
+function ProductCatalogCard({ product, idx, variant = 'desktop', onNavigate }) {
+  const isMobile = variant === 'mobile';
+  const detailUrl = `/products/${product.slug}`;
+  const quoteUrl = `/contact?variety=${product.slug}`;
+  const quoteSrSuffix = product.slug === 'super-kernel-basmati-rice' ? ' price' : '';
+
+  const cardContent = (
+    <>
+      <div
+        className="relative h-48 sm:h-56 w-full overflow-hidden bg-[#072B1F]"
+      >
+        <Link
+          to={detailUrl}
+          onClick={(e) => e.stopPropagation()}
+          className="block w-full h-full"
+          aria-label={`View specifications for ${product.name}`}
+        >
+          <img
+            src={product.image}
+            alt={getProductsCardAlt(product)}
+            width={800}
+            height={597}
+            className={
+              isMobile
+                ? 'w-full h-full object-cover'
+                : 'w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100'
+            }
+            loading={idx < 3 ? 'eager' : 'lazy'}
+            fetchPriority={idx === 0 ? 'high' : 'auto'}
+            decoding="async"
+          />
+        </Link>
+        <div
+          className={
+            isMobile
+              ? 'pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10'
+              : 'pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20'
+          }
+        />
+
+        <div className={isMobile ? 'absolute top-3 left-3 flex gap-2' : 'absolute top-3 sm:top-4 left-3 sm:left-4 flex gap-2'}>
+          <span
+            className={
+              isMobile
+                ? 'px-2.5 py-0.5 rounded-md text-[10px] font-bold tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs'
+                : 'px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-xs font-bold tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs'
+            }
+          >
+            {product.category}
+          </span>
+        </div>
+
+        {product.badge && (
+          <div className={isMobile ? 'absolute top-3 right-3' : 'absolute top-3 sm:top-4 right-3 sm:right-4'}>
+            <span
+              className={
+                isMobile
+                  ? 'px-2 py-0.5 rounded-md text-[9px] uppercase tracking-wider bg-[#CFA744] text-[#072B1F] font-bold shadow-xs'
+                  : 'px-2 sm:px-2.5 py-1 rounded-md text-[9px] sm:text-[10px] uppercase tracking-wider bg-[#CFA744] text-[#072B1F] font-bold shadow-xs'
+              }
+            >
+              {product.badge}
+            </span>
+          </div>
+        )}
+
+        <div
+          className={
+            isMobile
+              ? 'absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] text-white'
+              : 'absolute bottom-2.5 sm:bottom-3 left-3 sm:left-4 right-3 sm:right-4 flex items-center justify-between text-[11px] sm:text-xs text-white'
+          }
+        >
+          <span
+            className={
+              isMobile
+                ? 'bg-[#072B1F]/90 px-2 py-0.5 rounded-md border border-[#155437] font-bold font-mono text-[10px]'
+                : 'bg-[#072B1F]/90 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md border border-[#155437] font-bold font-mono text-[10px] sm:text-xs'
+            }
+          >
+            {getGrainLengthLabel(product)} <strong className="text-[#CFA744]">{product.grainLength}</strong>
+          </span>
+          <span
+            className={
+              isMobile
+                ? 'text-[10px] text-slate-200 bg-[#072B1F]/90 px-2 py-0.5 rounded border border-[#155437]'
+                : 'text-[10px] sm:text-xs text-slate-200 bg-[#072B1F]/90 px-2 sm:px-2.5 py-0.5 rounded border border-[#155437]'
+            }
+          >
+            Pakistan Origin
+          </span>
+        </div>
+      </div>
+
+        <div
+          className={
+            isMobile
+              ? 'p-4 flex-1 flex flex-col justify-between space-y-3'
+              : 'p-4 xs:p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3.5 sm:space-y-4'
+          }
+        >
+        <div>
+          <h3
+            className={
+              isMobile
+                ? 'font-sans text-base font-bold text-[#072B1F] hover:text-[#155437] transition-colors mb-1'
+                : 'font-sans text-base sm:text-lg font-bold text-[#072B1F] group-hover:text-[#155437] transition mb-1.5 sm:mb-2'
+            }
+          >
+            <Link
+              to={detailUrl}
+              onClick={(e) => e.stopPropagation()}
+              className="hover:underline decoration-[#CFA744]/50 underline-offset-4"
+            >
+              {product.name}
+            </Link>
+          </h3>
+
+          <p
+            className={
+              isMobile
+                ? 'text-slate-600 text-xs line-clamp-2 leading-relaxed mb-2.5'
+                : 'text-slate-600 text-xs sm:text-sm line-clamp-3 leading-relaxed mb-3 sm:mb-4'
+            }
+          >
+            {product.shortDescription}
+          </p>
+
+          {isMobile ? (
+            <div className="mb-2.5 flex flex-wrap gap-1 text-[9px] font-bold">
+              <span className="px-1.5 py-0.5 rounded-md bg-[#FAF8F3] text-slate-700 border border-slate-200">
+                White (Raw)
+              </span>
+              <span className="px-1.5 py-0.5 rounded-md bg-[#EAF5EF] text-[#155437] border border-[#BDE3CF]">
+                Parboiled (Sella)
+              </span>
+              <span className="px-1.5 py-0.5 rounded-md bg-[#FAF0D9] text-[#8B6508] border border-[#EADBBD]">
+                Steamed
+              </span>
+            </div>
+          ) : (
+            <>
+              <div className="mb-3 flex flex-wrap gap-1 sm:gap-1.5 text-[9px] xs:text-[10px] font-bold">
+                <span className="px-2 py-0.5 rounded-md bg-[#FAF8F3] text-slate-700 border border-slate-200">
+                  White (Raw)
+                </span>
+                <span className="px-2 py-0.5 rounded-md bg-[#EAF5EF] text-[#155437] border border-[#BDE3CF]">
+                  Parboiled (Sella)
+                </span>
+                <span className="px-2 py-0.5 rounded-md bg-[#FAF0D9] text-[#8B6508] border border-[#EADBBD]">
+                  Steamed
+                </span>
+                <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  Pesticide-Washed
+                </span>
+              </div>
+
+              <div className="space-y-1 sm:space-y-1.5 p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[#FAF8F3] border border-[#EADBBD]">
+                <span className="text-[9px] sm:text-[10px] font-mono uppercase tracking-wider text-[#B8860B] font-bold block mb-1">
+                  Key Verified Characteristics:
+                </span>
+                {(product.characteristics || []).slice(0, 3).map((char, cIdx) => (
+                  <div key={cIdx} className="flex items-start gap-1.5 sm:gap-2 text-[11px] sm:text-xs text-slate-700">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#155437] flex-shrink-0 mt-0.5" />
+                    <span className="line-clamp-1">{char}</span>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+
+        <div
+          className={
+            isMobile
+              ? 'pt-3 border-t border-slate-100 flex items-center justify-between gap-2'
+              : 'pt-3.5 sm:pt-4 border-t border-slate-100 flex items-center justify-between gap-2 sm:gap-3'
+          }
+        >
+          <Link
+            to={detailUrl}
+            onClick={(e) => e.stopPropagation()}
+            className={
+              isMobile
+                ? 'text-[11px] font-bold text-[#155437] hover:text-[#072B1F] transition flex items-center gap-1 uppercase tracking-wider'
+                : 'text-[11px] sm:text-xs font-bold text-[#155437] group-hover:text-[#072B1F] transition flex items-center gap-1 uppercase tracking-wider'
+            }
+          >
+            <span>
+              Specifications<span className="sr-only"> for {product.name}</span>
+            </span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </Link>
+
+          <Link
+            to={quoteUrl}
+            onClick={(e) => e.stopPropagation()}
+            className={
+              isMobile
+                ? 'bg-[#072B1F] hover:bg-[#155437] text-white px-3.5 py-1.5 rounded-xl text-[11px] font-bold tracking-wider transition shadow-xs flex items-center gap-1'
+                : 'bg-[#072B1F] hover:bg-[#155437] text-white px-3 sm:px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold tracking-wider transition shadow-xs flex items-center gap-1.5'
+            }
+          >
+            <span>
+              Request Quote<span className="sr-only"> for {product.name}{quoteSrSuffix}</span>
+            </span>
+          </Link>
+        </div>
+      </div>
+    </>
+  );
+
+  if (isMobile) {
+    return (
+      <div
+        onClick={() => onNavigate(detailUrl)}
+        className="w-[85vw] max-w-[340px] shrink-0 snap-center bg-white rounded-2xl border border-[#D5E5DC] hover:border-[#155437] overflow-hidden shadow-sm flex flex-col justify-between cursor-pointer transition"
+      >
+        {cardContent}
+      </div>
+    );
+  }
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 15 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ delay: idx * 0.05 }}
+      onClick={() => onNavigate(detailUrl)}
+      className="group bg-white rounded-2xl sm:rounded-3xl border border-[#D5E5DC] hover:border-[#CFA744] overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between cursor-pointer"
+    >
+      {cardContent}
+    </motion.div>
+  );
+}
+
 export default function ProductsPage({ onOpenQuoteWithProduct }) {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -28,6 +293,14 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
   const [activeCategory, setActiveCategory] = useState(initialCategory);
   const [searchQuery, setSearchQuery] = useState('');
   const { products, loading } = useProducts(true);
+
+  useEffect(() => {
+    document.title = PRODUCTS_PAGE_TITLE;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute('content', PRODUCTS_PAGE_DESCRIPTION);
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.setAttribute('href', PRODUCTS_PAGE_CANONICAL);
+  }, []);
 
   // Mobile Carousel State & Ref
   const mobileProductScrollRef = useRef(null);
@@ -56,8 +329,7 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
       const matchesSearch =
         p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
         p.shortDescription.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (p.grainLength && p.grainLength.toLowerCase().includes(searchQuery.toLowerCase())) ||
-        (p.targetMarkets && p.targetMarkets.toLowerCase().includes(searchQuery.toLowerCase()));
+        (p.grainLength && p.grainLength.toLowerCase().includes(searchQuery.toLowerCase()));
       return matchesCategory && matchesSearch;
     });
   }, [riceProducts, activeCategory, searchQuery]);
@@ -101,16 +373,28 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
           </div>
 
           <h1 className="font-sans text-2xl xs:text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#072B1F] tracking-tight mb-3 sm:mb-4 leading-tight">
-            Pakistani Rice Export Portfolio &amp; <br />
+            Pakistani Basmati &amp; Non-Basmati Rice Export Portfolio &amp; <br />
             <span className="text-[#155437]">
               Commodity Brokerage
             </span>
           </h1>
 
           <p className="text-slate-600 text-xs sm:text-base max-w-3xl mx-auto leading-relaxed">
-            Headquartered in <strong>Karachi, Pakistan</strong>, Modular Traders and Brokerage connects international
-            rice buyers, wholesalers, and distributors with verified agricultural producers and licensed rice millers.
-            Explore our core collection of premium Pakistani rice varieties and global cross-border sourcing services.
+            Modular Traders and Brokerage connects international rice buyers, wholesalers, and distributors with
+            verified agricultural producers and licensed rice millers in Pakistan. Explore our core collection of 8
+            Basmati and 4 non-Basmati rice varieties and our global cross-border sourcing services, headquartered in{' '}
+            <strong>Karachi</strong>.
+          </p>
+
+          <p className="text-slate-600 text-xs sm:text-sm max-w-2xl mx-auto mt-3">
+            New to importing? Read our step-by-step{' '}
+            <Link
+              to="/blog/how-to-import-rice-from-pakistan"
+              className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+            >
+              guide to importing rice from Pakistan
+            </Link>
+            .
           </p>
         </div>
       </section>
@@ -127,7 +411,7 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                 Verified Varietal Collection
               </span>
               <h2 className="font-sans text-xl xs:text-2xl sm:text-3xl font-extrabold text-[#072B1F] mb-2">
-                Introduction to Our Rice Collection
+                Pakistani Basmati and Non-Basmati Rice Varieties
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Pakistan produces some of the world&apos;s most sought-after rice cultivars. Our portfolio encompasses
@@ -234,91 +518,13 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                   className="flex overflow-x-auto snap-x snap-mandatory gap-3.5 pb-2 -mx-4 px-4 scrollbar-none scroll-smooth"
                 >
                   {filteredRiceProducts.map((product, idx) => (
-                    <div
+                    <ProductCatalogCard
                       key={product.id}
-                      onClick={() => navigate(`/products/${product.slug}`)}
-                      className="w-[85vw] max-w-[340px] shrink-0 snap-center bg-white rounded-2xl border border-[#D5E5DC] hover:border-[#155437] overflow-hidden shadow-sm flex flex-col justify-between cursor-pointer transition"
-                    >
-                      {/* Image */}
-                      <div className="relative h-48 w-full overflow-hidden bg-[#072B1F]">
-                        <img
-                          src={product.image}
-                          alt={product.imageAlt || product.name}
-                          className="w-full h-full object-cover"
-                          loading={idx < 3 ? "eager" : "lazy"}
-                          fetchPriority={idx === 0 ? "high" : "auto"}
-                          decoding="async"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
-
-                        <div className="absolute top-3 left-3 flex gap-2">
-                          <span className="px-2.5 py-0.5 rounded-md text-[10px] font-bold tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs">
-                            {product.category}
-                          </span>
-                        </div>
-
-                        {product.badge && (
-                          <div className="absolute top-3 right-3">
-                            <span className="px-2 py-0.5 rounded-md text-[9px] uppercase tracking-wider bg-[#CFA744] text-[#072B1F] font-bold shadow-xs">
-                              {product.badge}
-                            </span>
-                          </div>
-                        )}
-
-                        <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] text-white">
-                          <span className="bg-[#072B1F]/90 px-2 py-0.5 rounded-md border border-[#155437] font-bold font-mono text-[10px]">
-                            Length: <strong className="text-[#CFA744]">{product.grainLength}</strong>
-                          </span>
-                          <span className="text-[10px] text-slate-200 bg-[#072B1F]/90 px-2 py-0.5 rounded border border-[#155437]">
-                            Pakistan Origin
-                          </span>
-                        </div>
-                      </div>
-
-                      {/* Content */}
-                      <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
-                        <div>
-                          <h3 className="font-sans text-base font-bold text-[#072B1F] hover:text-[#155437] transition-colors mb-1">
-                            {product.name}
-                          </h3>
-
-                          <p className="text-slate-600 text-xs line-clamp-2 leading-relaxed mb-2.5">
-                            {product.shortDescription}
-                          </p>
-
-                          <div className="mb-2.5 flex flex-wrap gap-1 text-[9px] font-bold">
-                            <span className="px-1.5 py-0.5 rounded-md bg-[#FAF8F3] text-slate-700 border border-slate-200">
-                              White (Raw)
-                            </span>
-                            <span className="px-1.5 py-0.5 rounded-md bg-[#EAF5EF] text-[#155437] border border-[#BDE3CF]">
-                              Parboiled (Sella)
-                            </span>
-                            <span className="px-1.5 py-0.5 rounded-md bg-[#FAF0D9] text-[#8B6508] border border-[#EADBBD]">
-                              Steamed
-                            </span>
-                          </div>
-                        </div>
-
-                        <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
-                          <span
-                            className="text-[11px] font-bold text-[#155437] hover:text-[#072B1F] transition flex items-center gap-1 uppercase tracking-wider"
-                          >
-                            <span>Specs</span>
-                            <ArrowUpRight className="w-3.5 h-3.5" />
-                          </span>
-
-                          <button
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              onOpenQuoteWithProduct(product);
-                            }}
-                            className="bg-[#072B1F] hover:bg-[#155437] text-white px-3.5 py-1.5 rounded-xl text-[11px] font-bold tracking-wider transition shadow-xs flex items-center gap-1 cursor-pointer"
-                          >
-                            <span>Request Quote</span>
-                          </button>
-                        </div>
-                      </div>
-                    </div>
+                      product={product}
+                      idx={idx}
+                      variant="mobile"
+                      onNavigate={navigate}
+                    />
                   ))}
                 </div>
 
@@ -336,127 +542,61 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                 </div>
               </div>
 
-              {/* 2. LAPTOP / DESKTOP PRODUCTS GRID (hidden md:grid) */}
-              <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                {filteredRiceProducts.map((product, idx) => (
-                  <motion.div
-                    key={product.id}
-                    initial={{ opacity: 0, y: 15 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: idx * 0.05 }}
-                    onClick={() => navigate(`/products/${product.slug}`)}
-                    className="group bg-white rounded-2xl sm:rounded-3xl border border-[#D5E5DC] hover:border-[#CFA744] overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between cursor-pointer"
-                  >
-                    {/* Image */}
-                    <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-[#072B1F]">
-                      <img
-                        src={product.image}
-                        alt={product.imageAlt || product.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100"
-                        loading={idx < 4 ? "eager" : "lazy"}
-                        fetchPriority={idx < 2 ? "high" : "auto"}
-                        decoding="async"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
-
-                      <div className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 flex gap-2">
-                        <span className="px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-bold tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs">
-                          {product.category}
-                        </span>
-                      </div>
-
-                      {product.badge && (
-                        <div className="absolute top-3.5 right-3.5 sm:top-4 sm:right-4">
-                          <span className="px-2 sm:px-2.5 py-1 rounded-md text-[9px] sm:text-[10px] uppercase tracking-wider bg-[#CFA744] text-[#072B1F] font-bold shadow-xs">
-                            {product.badge}
-                          </span>
-                        </div>
-                      )}
-
-                      <div className="absolute bottom-2.5 left-3 right-3 sm:bottom-3 sm:left-4 sm:right-4 flex items-center justify-between text-[11px] sm:text-xs text-white">
-                        <span className="bg-[#072B1F]/90 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md border border-[#155437] font-bold font-mono text-[10px] sm:text-xs">
-                          Length: <strong className="text-[#CFA744]">{product.grainLength}</strong>
-                        </span>
-                        <span className="text-[10px] sm:text-[11px] text-slate-200 bg-[#072B1F]/90 px-2 py-0.5 rounded border border-[#155437]">
-                          Pakistan Origin
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Content */}
-                    <div className="p-4 xs:p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3.5 sm:space-y-4">
-                      <div>
-                        <h3 className="font-sans text-base sm:text-lg font-bold text-[#072B1F] group-hover:text-[#155437] transition mb-1.5 sm:mb-2">
-                          {product.name}
-                        </h3>
-
-                        <p className="text-slate-600 text-xs sm:text-sm line-clamp-3 leading-relaxed mb-3 sm:mb-4">
-                          {product.shortDescription}
-                        </p>
-
-                        {/* Processing Types Available & Pesticide Wash */}
-                        <div className="mb-3 flex flex-wrap gap-1 sm:gap-1.5 text-[9px] xs:text-[10px] font-bold">
-                          <span className="px-2 py-0.5 rounded-md bg-[#FAF8F3] text-slate-700 border border-slate-200">
-                            White (Raw)
-                          </span>
-                          <span className="px-2 py-0.5 rounded-md bg-[#EAF5EF] text-[#155437] border border-[#BDE3CF]">
-                            Parboiled (Sella)
-                          </span>
-                          <span className="px-2 py-0.5 rounded-md bg-[#FAF0D9] text-[#8B6508] border border-[#EADBBD]">
-                            Steamed
-                          </span>
-                          <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">
-                            Pesticide-Washed
-                          </span>
-                        </div>
-
-                        {/* Verified Key Characteristics */}
-                        <div className="mb-3.5 sm:mb-4 space-y-1 sm:space-y-1.5 p-3 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[#FAF8F3] border border-[#EADBBD]">
-                          <span className="text-[9px] sm:text-[10px] font-mono uppercase tracking-wider text-[#B8860B] font-bold block mb-1">
-                            Key Verified Characteristics:
-                          </span>
-                          {(product.characteristics || []).slice(0, 3).map((char, cIdx) => (
-                            <div key={cIdx} className="flex items-start gap-1.5 sm:gap-2 text-[11px] sm:text-xs text-slate-700">
-                              <CheckCircle2 className="w-3.5 h-3.5 text-[#155437] flex-shrink-0 mt-0.5" />
-                              <span className="line-clamp-1">{char}</span>
-                            </div>
+              {/* 2. LAPTOP / DESKTOP PRODUCTS GRID (hidden md:block) */}
+              <div className="hidden md:block">
+                {activeCategory === 'All' && !searchQuery.trim() ? (
+                  <div className="space-y-12">
+                    <div>
+                      <h2 className="font-sans text-xl sm:text-2xl font-extrabold text-[#072B1F] mb-6">
+                        Basmati Rice from Pakistan: 8 Aromatic Varieties
+                      </h2>
+                      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        {filteredRiceProducts
+                          .filter((p) => p.category === 'Basmati Rice')
+                          .map((product, idx) => (
+                            <ProductCatalogCard
+                              key={product.id}
+                              product={product}
+                              idx={idx}
+                              variant="desktop"
+                              onNavigate={navigate}
+                            />
                           ))}
-                        </div>
-
-                        {/* Target Buyers / Markets */}
-                        <div className="text-xs text-slate-500">
-                          <strong className="text-slate-700 block text-[10px] sm:text-[11px] font-mono uppercase mb-0.5">
-                            Suitable Target Buyers &amp; Markets:
-                          </strong>
-                          <p className="line-clamp-2 text-slate-600 leading-relaxed text-[10px] sm:text-[11px]">
-                            {product.targetMarkets}
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Actions */}
-                      <div className="pt-3.5 sm:pt-4 border-t border-slate-100 flex items-center justify-between gap-2 sm:gap-3">
-                        <span
-                          className="text-[11px] sm:text-xs font-bold text-[#155437] group-hover:text-[#072B1F] transition flex items-center gap-1 uppercase tracking-wider"
-                        >
-                          <span>Specifications</span>
-                          <ArrowUpRight className="w-3.5 h-3.5" />
-                        </span>
-
-                        <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            onOpenQuoteWithProduct(product);
-                          }}
-                          className="bg-[#072B1F] hover:bg-[#155437] text-white px-3 sm:px-4 py-2 rounded-xl text-[11px] sm:text-xs font-bold tracking-wider transition shadow-xs flex items-center gap-1.5 cursor-pointer"
-                        >
-                          <span>Request Quote</span>
-                        </button>
                       </div>
                     </div>
-                  </motion.div>
-                ))}
+
+                    <div>
+                      <h2 className="font-sans text-xl sm:text-2xl font-extrabold text-[#072B1F] mb-6">
+                        Non-Basmati Long Grain Rice from Pakistan: 4 Varieties
+                      </h2>
+                      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        {filteredRiceProducts
+                          .filter((p) => p.category === 'Non-Basmati Rice')
+                          .map((product, idx) => (
+                            <ProductCatalogCard
+                              key={product.id}
+                              product={product}
+                              idx={idx + 8}
+                              variant="desktop"
+                              onNavigate={navigate}
+                            />
+                          ))}
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                    {filteredRiceProducts.map((product, idx) => (
+                      <ProductCatalogCard
+                        key={product.id}
+                        product={product}
+                        idx={idx}
+                        variant="desktop"
+                        onNavigate={navigate}
+                      />
+                    ))}
+                  </div>
+                )}
               </div>
             </>
           )}
@@ -475,7 +615,7 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
                 </div>
 
                 <h2 className="font-sans text-xl xs:text-2xl sm:text-4xl font-extrabold text-white leading-tight">
-                  Global Cross-Border Sourcing &amp; Brokerage
+                  Global Cross-Border Rice Sourcing &amp; Brokerage from Pakistan
                 </h2>
 
                 <p className="text-slate-200 text-xs sm:text-base leading-relaxed">
@@ -486,36 +626,36 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5 pt-2">
                   <div className="bg-white/10 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border border-white/15">
-                    <h4 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
+                    <h3 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
                       <CheckCircle2 className="w-4 h-4 text-[#CFA744]" /> Buyer-Supplier Alignment
-                    </h4>
+                    </h3>
                     <p className="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
                       Matching specific buyer varietal demands, target quality specs, and delivery schedules with verified Pakistani suppliers.
                     </p>
                   </div>
 
                   <div className="bg-white/10 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border border-white/15">
-                    <h4 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
+                    <h3 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
                       <CheckCircle2 className="w-4 h-4 text-[#CFA744]" /> Commercial Structuring
-                    </h4>
+                    </h3>
                     <p className="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
                       Coordinating transparent price negotiations, clear contractual discussions, and mutually agreed commercial terms.
                     </p>
                   </div>
 
                   <div className="bg-white/10 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border border-white/15">
-                    <h4 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
+                    <h3 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
                       <CheckCircle2 className="w-4 h-4 text-[#CFA744]" /> Trade &amp; Logistics Support
-                    </h4>
+                    </h3>
                     <p className="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
                       Assisting with export documentation, container stuffing, and maritime coordination through Karachi Port &amp; Port Qasim.
                     </p>
                   </div>
 
                   <div className="bg-white/10 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border border-white/15">
-                    <h4 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
+                    <h3 className="font-bold text-white text-xs sm:text-sm mb-1 flex items-center gap-1.5">
                       <CheckCircle2 className="w-4 h-4 text-[#CFA744]" /> Relationship Management
-                    </h4>
+                    </h3>
                     <p className="text-[11px] sm:text-xs text-slate-300 leading-relaxed">
                       Fostering professional, dependable communication between buyers and suppliers for sustainable ongoing trade.
                     </p>

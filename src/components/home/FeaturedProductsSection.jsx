@@ -120,6 +120,8 @@ function ProductGroupBlock({
                   <img
                     src={product.image || '/images/products/super-kernel.jpg'}
                     alt={getProductAlt(product)}
+                    width={800}
+                    height={597}
                     loading={idx < 3 ? 'eager' : 'lazy'}
                     fetchPriority={idx === 0 ? 'high' : 'auto'}
                     decoding="async"
@@ -172,21 +174,22 @@ function ProductGroupBlock({
               </div>
 
               <div className="px-4 pb-4 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
-                <span className="text-xs font-bold text-[#072B1F] hover:text-[#155437] flex items-center gap-1 transition">
-                  <span>Specifications</span>
+                <Link
+                  to={`/products/${product.slug}`}
+                  onClick={(e) => e.stopPropagation()}
+                  className="text-xs font-bold text-[#072B1F] hover:text-[#155437] flex items-center gap-1 transition"
+                >
+                  <span>Specifications<span className="sr-only"> for {product.name}</span></span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#B8860B]" />
-                </span>
+                </Link>
 
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onOpenQuoteWithProduct(product);
-                  }}
+                <Link
+                  to={`/contact?variety=${product.slug}`}
+                  onClick={(e) => e.stopPropagation()}
                   className="bg-[#072B1F] hover:bg-[#155437] text-white px-3.5 py-1.5 rounded-lg text-[11px] font-bold uppercase tracking-wider transition cursor-pointer"
                 >
-                  Request Quote
-                </button>
+                  Request Quote<span className="sr-only"> for {product.name}</span>
+                </Link>
               </div>
             </div>
           ))}
@@ -245,6 +248,8 @@ function ProductGroupBlock({
                   <img
                     src={product.image || '/images/products/super-kernel.jpg'}
                     alt={getProductAlt(product)}
+                    width={800}
+                    height={597}
                     loading={idx < 4 ? 'eager' : 'lazy'}
                     fetchPriority={idx < 2 ? 'high' : 'auto'}
                     decoding="async"
@@ -305,21 +310,22 @@ function ProductGroupBlock({
 
               {/* Action Buttons */}
               <div className="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
-                <span className="text-xs font-bold text-[#072B1F] group-hover:text-[#155437] flex items-center gap-1 transition">
-                  <span>Specifications</span>
+                <Link
+                  to={`/products/${product.slug}`}
+                  onClick={(e) => e.stopPropagation()}
+                  className="text-xs font-bold text-[#072B1F] group-hover:text-[#155437] flex items-center gap-1 transition"
+                >
+                  <span>Specifications<span className="sr-only"> for {product.name}</span></span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#B8860B]" />
-                </span>
+                </Link>
 
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onOpenQuoteWithProduct(product);
-                  }}
+                <Link
+                  to={`/contact?variety=${product.slug}`}
+                  onClick={(e) => e.stopPropagation()}
                   className="bg-[#072B1F] hover:bg-[#155437] text-white px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider transition cursor-pointer"
                 >
-                  Request Quote
-                </button>
+                  Request Quote<span className="sr-only"> for {product.name}</span>
+                </Link>
               </div>
             </div>
           ))}

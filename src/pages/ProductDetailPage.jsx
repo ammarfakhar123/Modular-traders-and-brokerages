@@ -11,7 +11,6 @@ import {
   MapPin,
   MessageSquare,
   Globe2,
-  Users,
   Compass,
   FileText,
   BadgeCheck,
@@ -347,20 +346,6 @@ export default function ProductDetailPage({ onOpenQuoteWithProduct }) {
                   </div>
                 ))}
               </div>
-            </div>
-
-            {/* Suitable Target Buyers / Markets */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#D5E5DC] shadow-sm">
-              <div className="flex items-center gap-2 mb-3 pb-3 border-b border-[#D5E5DC]">
-                <Users className="w-5 h-5 text-[#CFA744]" />
-                <h3 className="font-sans text-lg font-bold text-[#072B1F]">
-                  Suitable Target Buyers &amp; Supported Markets
-                </h3>
-              </div>
-
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                {product.targetMarkets}
-              </p>
             </div>
 
             {/* Packaging & Logistics Configurations */}

@@ -40,10 +40,47 @@ export function getPrerenderRoutes() {
     },
     {
       path: '/products',
-      title: 'Pakistani Rice Varieties | Basmati & Non-Basmati | Modular Traders',
+      title: 'Pakistan Rice Varieties: Basmati & Non-Basmati Export Grades',
       description:
-        'Browse 12 Pakistani Basmati and non-Basmati rice varieties coordinated by Modular Traders and Brokerage, including 1121, Super Kernel, IRRI-6, IRRI-9, and PK-348.',
+        'Browse 12 verified Pakistani rice varieties: 1121, Super Kernel, Super Basmati, PK-385, PK-515, 1692, 1718, 1509, IRRI-6, IRRI-9, PK-386 and KS-282. Request a quote from Pakistan rice brokers.',
       canonical: 'https://www.modularagro.com/products',
+      ogType: 'website',
+      schema: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              {
+                '@type': 'ListItem',
+                position: 1,
+                name: 'Home',
+                item: 'https://www.modularagro.com/',
+              },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: 'Rice Varieties',
+                item: 'https://www.modularagro.com/products',
+              },
+            ],
+          },
+          {
+            '@type': 'ItemList',
+            name: 'Pakistani Basmati and Non-Basmati Rice Varieties',
+            numberOfItems: 12,
+            itemListElement: initialProducts
+              .filter((p) => !p.isService && p.active !== false && p.slug)
+              .sort((a, b) => (a.order || 0) - (b.order || 0))
+              .map((p, index) => ({
+                '@type': 'ListItem',
+                position: index + 1,
+                name: p.name,
+                url: `https://www.modularagro.com/products/${p.slug}`,
+              })),
+          },
+        ],
+      },
     },
     {
       path: '/processing',

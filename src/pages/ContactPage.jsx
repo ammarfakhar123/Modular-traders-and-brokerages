@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Mail,
@@ -16,9 +17,16 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { siteConfig } from '@/config/site';
+import { initialProducts } from '@/data/products';
 import { inquiryRepository } from '@/repositories/inquiryRepository';
 
 export default function ContactPage() {
+  const [searchParams] = useSearchParams();
+  const varietyParam = searchParams.get('variety');
+  const matchedVariety = varietyParam
+    ? initialProducts.find((p) => !p.isService && (p.slug === varietyParam || p.name === varietyParam))
+    : null;
+
   const [formData, setFormData] = useState({
     fullName: '',
     companyName: '',
@@ -26,10 +34,20 @@ export default function ContactPage() {
     phone: '',
     country: '',
     inquiryType: 'Rice Purchase',
-    productOfInterest: 'Super Kernel Basmati Rice',
+    productOfInterest: matchedVariety ? matchedVariety.name : 'Super Kernel Basmati Rice',
     orderQuantity: '',
     message: '',
   });
+
+  useEffect(() => {
+    if (matchedVariety) {
+      setFormData((prev) =>
+        prev.productOfInterest === matchedVariety.name
+          ? prev
+          : { ...prev, productOfInterest: matchedVariety.name }
+      );
+    }
+  }, [matchedVariety]);
 
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
