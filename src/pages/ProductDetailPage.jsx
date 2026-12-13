@@ -380,6 +380,22 @@ export default function ProductDetailPage({ onOpenQuoteWithProduct }) {
               </div>
             </div>
 
+            {(product.slug === '1121-basmati-rice' || product.slug === 'super-kernel-basmati-rice') && (
+              <div className="bg-[#FAF8F3] rounded-3xl p-5 sm:p-6 border border-[#E5D3A8] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="text-xs sm:text-sm text-slate-700">
+                  <strong className="text-[#072B1F] block mb-0.5">Comparing Flagship Basmati Grades?</strong>
+                  <span>Compare raw length, aroma, cooked elongation, forms and export markets in our buyer guide.</span>
+                </div>
+                <Link
+                  to="/blog/super-kernel-vs-1121-basmati-rice"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#155437] hover:text-[#072B1F] underline decoration-[#CFA744] underline-offset-4 shrink-0"
+                >
+                  <span>Super Kernel vs 1121 Basmati</span>
+                  <ArrowUpRight className="w-4 h-4 text-[#B8860B]" />
+                </Link>
+              </div>
+            )}
+
             {/* Bottom Actions */}
             <div className="pt-2 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full">
               <button

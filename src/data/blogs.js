@@ -282,6 +282,60 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-3',
+    series: 'Blog Series 03',
+    slug: 'super-kernel-vs-1121-basmati-rice',
+    url: '/blog/super-kernel-vs-1121-basmati-rice',
+    title: 'Super Kernel vs 1121 Basmati: Which Grade Should You Buy?',
+    subtitle:
+      'Compare raw grain length, aroma, cooked elongation, processing forms and export markets so importers can pick the right Basmati grade.',
+    metaTitle: 'Super Kernel vs 1121 Basmati: Which Grade Should You Buy?',
+    metaDescription:
+      'Compare Super Kernel and 1121 Basmati rice from Pakistan: grain length, aroma, cooked elongation, forms and markets, so importers can pick the right grade.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/super-kernel-vs-1121-basmati.jpg',
+    primaryKeyword: 'Super Kernel vs 1121 Basmati',
+    keywords: [
+      'Super Kernel vs 1121 Basmati',
+      '1121 Basmati rice Pakistan',
+      'Super Kernel Basmati rice',
+      'Basmati grain length',
+      'White Sella Steamed Basmati',
+    ],
+    excerpt:
+      'Compare Super Kernel and 1121 Basmati rice from Pakistan: grain length, aroma, cooked elongation, forms and markets.',
+    audience: 'Rice importers, wholesalers, gourmet foodservice buyers and brand owners',
+    readTime: '6 min read',
+    publishedAt: '2026-12-13',
+    publishedDisplay: 'December 13, 2026',
+    updatedDisplay: 'December 13, 2026',
+    category: 'Grade Comparison',
+    coverImage: '/images/blog/super-kernel-vs-1121-basmati.jpg',
+    coverAlt: 'Super Kernel and 1121 Basmati rice from Pakistan compared',
+    faqs: [
+      {
+        q: 'Which is longer, 1121 or Super Kernel Basmati?',
+        a: '1121 is longer. It averages 8.35 to 8.4 mm raw and elongates to 20 to 22 mm when cooked. Super Kernel averages 7.2 to 7.4 mm raw.',
+      },
+      {
+        q: 'What is the difference between 1121 and Super Kernel Basmati?',
+        a: '1121 is chosen for extra-long grain and strong cooked elongation, with a delicate fragrance. Super Kernel is naturally aged and chosen for its sweet floral aroma and fluffy texture.',
+      },
+      {
+        q: 'Are both available as Sella and Steamed rice?',
+        a: 'Yes. Both come as White (Raw), Parboiled (Sella) and Steamed rice.',
+      },
+      {
+        q: 'What is the minimum order for Basmati rice from Pakistan?',
+        a: 'One 20-foot container is the usual minimum.',
+      },
+      {
+        q: 'How do I get a Super Kernel Basmati rice price from Pakistan?',
+        a: 'Send the grade, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

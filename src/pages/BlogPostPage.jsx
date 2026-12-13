@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
   Anchor,
@@ -24,6 +24,7 @@ import {
 import { getBlogBySlug, blogPosts } from '@/data/blogs';
 import { siteConfig } from '@/config/site';
 import ImportGuideArticle from '@/pages/ImportGuideArticle';
+import BasmatiComparisonArticle from '@/pages/BasmatiComparisonArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -43,8 +44,21 @@ export default function BlogPostPage({ onOpenQuote }) {
   const post = getBlogBySlug(slug) || blogPosts[0];
   const [openFaq, setOpenFaq] = useState(0);
 
+  useEffect(() => {
+    if (!post) return;
+    if (post.metaTitle) document.title = post.metaTitle;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl && post.metaDescription) descEl.setAttribute('content', post.metaDescription);
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl && post.url) canonicalEl.setAttribute('href', `https://www.modularagro.com${post.url}`);
+  }, [post]);
+
   if (post.slug === 'how-to-import-rice-from-pakistan') {
     return <ImportGuideArticle post={post} />;
+  }
+
+  if (post.slug === 'super-kernel-vs-1121-basmati-rice') {
+    return <BasmatiComparisonArticle post={post} />;
   }
 
   return (

@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   CheckCircle2,
@@ -8,8 +7,19 @@ import {
   Check,
 } from 'lucide-react';
 
-export default function ProcessingPage({ onOpenQuote }) {
-  const [activeSellaTab, setActiveSellaTab] = useState('golden');
+const PROCESSING_TITLE = 'Pakistan Rice Processing: Sella, Steam & White Rice';
+const PROCESSING_DESC =
+  'Pakistan rice processing for importers: White (raw milled), Steam and Golden or White Sella rice, polish levels and Sortex cleaning. Request a quote.';
+const PROCESSING_CANONICAL = 'https://www.modularagro.com/processing';
+
+export default function ProcessingPage() {
+  useEffect(() => {
+    document.title = PROCESSING_TITLE;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute('content', PROCESSING_DESC);
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.setAttribute('href', PROCESSING_CANONICAL);
+  }, []);
 
   // Same consistent uniform styling for all 4 process types as requested by user
   const comparisonData = [
@@ -58,26 +68,38 @@ export default function ProcessingPage({ onOpenQuote }) {
               </div>
 
               <h1 className="font-sans text-2xl xs:text-3xl sm:text-5xl font-extrabold text-[#072B1F] tracking-tight leading-[1.14]">
-                Export Rice Processing
+                Export Rice Processing from Pakistan: White, Steam &amp; Sella Rice
               </h1>
 
               <p className="text-slate-700 text-xs sm:text-sm md:text-base leading-relaxed font-normal">
-                At <strong>Modular Traders and Brokerage</strong>, every grain is processed to bring out its best. From fragrant white rice to robust parboiled sella, we offer a range of processing types to suit different cuisines, cooking styles and markets. Every lot is cleaned, graded and sorted to consistent export standards before it is packed.
+                At <strong>Modular Traders and Brokerage</strong>, every lot we source is processed to bring out its best. From fragrant white rice to robust parboiled sella, we offer a range of Pakistani rice processing types to suit different cuisines, cooking styles and markets. Every lot is cleaned, graded and sorted to consistent export standards before it is packed.
               </p>
 
               <div className="flex flex-wrap gap-1.5 xs:gap-2 pt-2 text-[11px] xs:text-xs font-semibold text-[#072B1F]">
-                <span className="bg-[#FAF8F3] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC]">
+                <a
+                  href="#white-rice"
+                  className="bg-[#FAF8F3] hover:bg-[#EAF5EF] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC] transition"
+                >
                   White Rice (Raw Milled)
-                </span>
-                <span className="bg-[#FAF8F3] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC]">
+                </a>
+                <a
+                  href="#steam-rice"
+                  className="bg-[#FAF8F3] hover:bg-[#EAF5EF] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC] transition"
+                >
                   Steam Rice
-                </span>
-                <span className="bg-[#FAF8F3] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC]">
+                </a>
+                <a
+                  href="#sella-rice"
+                  className="bg-[#FAF8F3] hover:bg-[#EAF5EF] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC] transition"
+                >
                   Golden &amp; White Sella
-                </span>
-                <span className="bg-[#FAF8F3] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC]">
+                </a>
+                <a
+                  href="#finishing"
+                  className="bg-[#FAF8F3] hover:bg-[#EAF5EF] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC] transition"
+                >
                   Sortex Optical Cleaning
-                </span>
+                </a>
                 <span className="bg-[#FAF8F3] px-2.5 xs:px-3 py-1.5 rounded-xl border border-[#D5E5DC]">
                   EU Compliant Pesticide Residue
                 </span>
@@ -89,7 +111,9 @@ export default function ProcessingPage({ onOpenQuote }) {
               <div className="relative w-full rounded-2xl sm:rounded-3xl overflow-hidden border border-[#D5E5DC] shadow-[0_10px_30px_rgba(7,43,31,0.08)] bg-[#072B1F]">
                 <img
                   src="/images/products/super-kernel.jpg"
-                  alt="Pakistani Rice Milling & Export Processing"
+                  alt="Pakistani rice milling and export processing: white, steam and sella rice lots"
+                  width={800}
+                  height={597}
                   className="w-full h-[200px] xs:h-[240px] sm:h-[280px] lg:h-[300px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent pointer-events-none" />
@@ -121,8 +145,8 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </span>
                 </div>
 
-                <h2 className="font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
-                  White Rice
+                <h2 id="white-rice" className="scroll-mt-28 font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
+                  White Rice (Raw Milled) from Pakistan
                 </h2>
 
                 <p className="text-xs sm:text-sm font-semibold text-[#B8860B]">
@@ -135,7 +159,7 @@ export default function ProcessingPage({ onOpenQuote }) {
 
                 <div className="pt-2">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-[#072B1F] mb-2.5">
-                    Key Characteristics:
+                    White Rice Key Characteristics
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
                     <div className="flex items-center gap-2">
@@ -169,13 +193,15 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </p>
                 </div>
 
-                <button
-                  onClick={onOpenQuote}
+                <Link
+                  to="/contact"
                   className="w-full mt-2 bg-[#072B1F] hover:bg-[#155437] text-white font-bold py-2.5 px-4 rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition cursor-pointer"
                 >
-                  <span>Inquire White Rice Lots</span>
+                  <span>
+                    Inquire White Rice Lots<span className="sr-only"> from Pakistan</span>
+                  </span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#CFA744]" />
-                </button>
+                </Link>
               </div>
             </div>
           </section>
@@ -193,8 +219,8 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </span>
                 </div>
 
-                <h2 className="font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
-                  Steam Rice
+                <h2 id="steam-rice" className="scroll-mt-28 font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
+                  Steam Rice from Pakistan
                 </h2>
 
                 <p className="text-xs sm:text-sm font-semibold text-[#B8860B]">
@@ -207,7 +233,7 @@ export default function ProcessingPage({ onOpenQuote }) {
 
                 <div className="pt-2">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-[#072B1F] mb-2.5">
-                    Key Characteristics:
+                    Steam Rice Key Characteristics
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
                     <div className="flex items-center gap-2">
@@ -241,20 +267,22 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </p>
                 </div>
 
-                <button
-                  onClick={onOpenQuote}
+                <Link
+                  to="/contact"
                   className="w-full mt-2 bg-[#072B1F] hover:bg-[#155437] text-white font-bold py-2.5 px-4 rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition cursor-pointer"
                 >
-                  <span>Inquire Steam Rice Lots</span>
+                  <span>
+                    Inquire Steam Rice Lots<span className="sr-only"> from Pakistan</span>
+                  </span>
                   <ArrowRight className="w-3.5 h-3.5 text-[#CFA744]" />
-                </button>
+                </Link>
               </div>
             </div>
           </section>
 
           {/* Module 3: Parboiled Sella Rice (With Golden Sella & White Sella Sub-cards) */}
           <section className="rounded-3xl bg-white border border-[#D5E5DC] p-6 sm:p-10 shadow-[0_10px_35px_rgba(7,43,31,0.05)] hover:border-[#155437]/50 transition-all">
-            <div className="space-y-4 mb-8">
+            <div className="space-y-4 mb-6">
               <div className="flex items-center gap-2">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#072B1F] bg-[#EAF5EF] px-3 py-1 rounded-full border border-[#BDE3CF]">
                   Processing Type 03
@@ -264,8 +292,8 @@ export default function ProcessingPage({ onOpenQuote }) {
                 </span>
               </div>
 
-              <h2 className="font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
-                Parboiled Sella Rice
+              <h2 id="sella-rice" className="scroll-mt-28 font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F]">
+                Parboiled Sella Rice from Pakistan: Golden and White Sella
               </h2>
 
               <p className="text-xs sm:text-sm font-semibold text-[#B8860B]">
@@ -281,37 +309,28 @@ export default function ProcessingPage({ onOpenQuote }) {
               </p>
             </div>
 
-            {/* Interactive Tab Switcher for Golden Sella vs White Sella */}
+            {/* Anchor Chips for Golden Sella vs White Sella */}
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-6 border-b border-[#D5E5DC] pb-4">
-              <button
-                onClick={() => setActiveSellaTab('golden')}
-                className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
-                  activeSellaTab === 'golden'
-                    ? 'bg-[#CFA744] text-[#072B1F] shadow-sm'
-                    : 'bg-[#FAF8F3] text-slate-600 hover:text-[#072B1F] border border-[#D5E5DC]'
-                }`}
+              <a
+                href="#golden-sella"
+                className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-[#CFA744] text-[#072B1F] shadow-sm hover:opacity-90"
               >
                 Golden Sella Rice
-              </button>
+              </a>
 
-              <button
-                onClick={() => setActiveSellaTab('white')}
-                className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer ${
-                  activeSellaTab === 'white'
-                    ? 'bg-[#072B1F] text-white shadow-sm'
-                    : 'bg-[#FAF8F3] text-slate-600 hover:text-[#072B1F] border border-[#D5E5DC]'
-                }`}
+              <a
+                href="#white-sella"
+                className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all bg-[#072B1F] text-white shadow-sm hover:bg-[#155437]"
               >
                 White Sella Rice (Creamy Sella)
-              </button>
+              </a>
             </div>
 
-            {/* Sub-Card Content (No bullet dots) */}
-            {activeSellaTab === 'golden' ? (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#FFFDF7] p-5 xs:p-6 sm:p-8 rounded-2xl border border-[#CFA744]/40"
+            {/* Both Sella Variants Visible in HTML */}
+            <div className="space-y-6">
+              <div
+                id="golden-sella"
+                className="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#FFFDF7] p-5 xs:p-6 sm:p-8 rounded-2xl border border-[#CFA744]/40"
               >
                 <div className="lg:col-span-7 space-y-3">
                   <h3 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
@@ -347,7 +366,7 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </div>
                 </div>
 
-                <div className="lg:col-span-5 bg-white p-5 rounded-xl border border-[#CFA744]/30 flex flex-col justify-center">
+                <div className="lg:col-span-5 bg-white p-5 rounded-xl border border-[#CFA744]/30 flex flex-col justify-between space-y-4">
                   <div>
                     <h4 className="text-xs font-bold uppercase tracking-wider text-[#072B1F] mb-1">
                       Ideal For
@@ -356,13 +375,21 @@ export default function ProcessingPage({ onOpenQuote }) {
                       Kabsa, mandi, biryani, hotels, catering and large-scale food service.
                     </p>
                   </div>
+                  <Link
+                    to="/contact"
+                    className="w-full bg-[#072B1F] hover:bg-[#155437] text-white font-bold py-2.5 px-4 rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition cursor-pointer"
+                  >
+                    <span>
+                      Inquire Sella Rice Lots<span className="sr-only"> from Pakistan</span>
+                    </span>
+                    <ArrowRight className="w-3.5 h-3.5 text-[#CFA744]" />
+                  </Link>
                 </div>
-              </motion.div>
-            ) : (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#F8FAF9] p-5 xs:p-6 sm:p-8 rounded-2xl border border-[#BDE3CF]"
+              </div>
+
+              <div
+                id="white-sella"
+                className="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#F8FAF9] p-5 xs:p-6 sm:p-8 rounded-2xl border border-[#BDE3CF]"
               >
                 <div className="lg:col-span-7 space-y-3">
                   <h3 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
@@ -370,7 +397,7 @@ export default function ProcessingPage({ onOpenQuote }) {
                   </h3>
 
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                    White Sella is parboiled with a lighter, controlled steaming. It keeps the strength and non-stick quality of sella and gives an off-white, creamy grain that looks closer to raw rice on the plate. It offers the best of both: sella's durability with a lighter appearance.
+                    White Sella is parboiled with a lighter, controlled steaming. It keeps the strength and non-stick quality of sella and gives an off-white, creamy grain that looks closer to raw rice on the plate. It offers the best of both: sella&apos;s durability with a lighter appearance.
                   </p>
 
                   <div className="pt-2">
@@ -408,8 +435,8 @@ export default function ProcessingPage({ onOpenQuote }) {
                     </p>
                   </div>
                 </div>
-              </motion.div>
-            )}
+              </div>
+            </div>
           </section>
         </div>
 
@@ -420,7 +447,7 @@ export default function ProcessingPage({ onOpenQuote }) {
               Technical Matrix
             </span>
             <h2 className="font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F] mt-1">
-              At a Glance Comparison
+              White vs Steam vs Sella Rice: At a Glance Comparison
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
               Quick visual comparison across raw colour and cooked texture.
@@ -471,8 +498,8 @@ export default function ProcessingPage({ onOpenQuote }) {
             <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#B8860B]">
               Custom Milling Specifications
             </span>
-            <h2 className="font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F] mt-1">
-              Quality &amp; Finishing Options
+            <h2 id="finishing" className="scroll-mt-28 font-sans text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#072B1F] mt-1">
+              Quality &amp; Finishing Options for Export Rice
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-3xl leading-relaxed">
               Beyond processing type, every order can be finished to the buyer&apos;s specification. These options apply across our White, Steam and Sella ranges.
@@ -487,7 +514,7 @@ export default function ProcessingPage({ onOpenQuote }) {
                   01
                 </div>
                 <h3 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
-                  Polish Level
+                  Polish Level: Single, Double and Silky Polished Rice
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Polishing removes the remaining bran layer and decides how the grain looks and feels. We offer several polish levels to match market preferences:
@@ -516,7 +543,7 @@ export default function ProcessingPage({ onOpenQuote }) {
                   02
                 </div>
                 <h3 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
-                  Sortex Cleaning
+                  Sortex Optical Cleaning for Export Rice
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Every lot is passed through advanced Sortex optical colour-sorting machines. High-speed cameras detect and remove discoloured, chalky, damaged and foreign grains, along with stones and other impurities, one grain at a time.
@@ -552,7 +579,7 @@ export default function ProcessingPage({ onOpenQuote }) {
                   03
                 </div>
                 <h3 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
-                  EU-Compliant &amp; Organic
+                  EU-Compliant and Organic Rice Lots
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   For buyers in markets with strict food safety rules, we offer specially managed lots grown and processed to meet demanding residue standards.
@@ -573,6 +600,30 @@ export default function ProcessingPage({ onOpenQuote }) {
           </div>
         </section>
 
+        {/* Internal Links Above CTA */}
+        <div className="mb-10 sm:mb-12 space-y-2 text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
+          <p>
+            See which of our 12 Pakistani rice varieties come in each processing form on our{' '}
+            <Link
+              to="/products"
+              className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+            >
+              rice varieties page
+            </Link>
+            .
+          </p>
+          <p>
+            Planning an order? Read our{' '}
+            <Link
+              to="/blog/how-to-import-rice-from-pakistan"
+              className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+            >
+              guide to importing rice from Pakistan
+            </Link>
+            .
+          </p>
+        </div>
+
         {/* Call to Action Band */}
         <div className="rounded-3xl bg-[#072B1F] text-white p-6 sm:p-10 lg:p-12 relative overflow-hidden border border-[#CFA744]/30 shadow-2xl">
           <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
@@ -589,13 +640,13 @@ export default function ProcessingPage({ onOpenQuote }) {
             </div>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
-              <button
-                onClick={onOpenQuote}
+              <Link
+                to="/contact"
                 className="bg-[#CFA744] hover:bg-[#B8860B] text-[#072B1F] font-bold px-6 py-3.5 rounded-full text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition shadow-md cursor-pointer active:scale-95"
               >
                 <span>Request a Quote</span>
                 <ArrowUpRight className="w-4 h-4 font-bold" />
-              </button>
+              </Link>
 
               <Link
                 to="/contact"

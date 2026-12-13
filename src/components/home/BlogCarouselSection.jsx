@@ -53,7 +53,7 @@ export default function BlogCarouselSection() {
             </Link>
 
             {blogPosts.length > 1 && (
-              <div className="flex items-center gap-1.5">
+              <div className={`flex items-center gap-1.5 ${blogPosts.length <= 3 ? 'lg:hidden' : ''}`}>
                 <button
                   type="button"
                   onClick={() => scrollToIndex(Math.max(activeIdx - 1, 0))}
@@ -86,16 +86,16 @@ export default function BlogCarouselSection() {
           {blogPosts.map((post) => (
             <article
               key={post.id}
-              className={`snap-center shrink-0 bg-[#FAF8F3] rounded-2xl sm:rounded-3xl border border-[#D5E5DC] hover:border-[#155437] overflow-hidden shadow-xs hover:shadow-md transition-all duration-200 group ${
+              className={`snap-center shrink-0 bg-[#FAF8F3] rounded-2xl border border-[#D5E5DC] hover:border-[#155437] overflow-hidden shadow-xs hover:shadow-md transition-all duration-200 group ${
                 blogPosts.length === 1
                   ? 'w-full grid grid-cols-1 lg:grid-cols-12'
-                  : 'w-[86vw] sm:w-[420px] lg:w-[calc(50%-10px)] flex flex-col justify-between'
+                  : 'w-[82vw] sm:w-[320px] lg:w-[calc(33.333%-13.5px)] flex flex-col justify-between'
               }`}
             >
               <Link
                 to={post.url}
                 className={`block relative overflow-hidden bg-slate-100 ${
-                  blogPosts.length === 1 ? 'lg:col-span-5 h-56 sm:h-64 lg:h-full min-h-[240px]' : 'h-52'
+                  blogPosts.length === 1 ? 'lg:col-span-5 h-56 sm:h-64 lg:h-full min-h-[240px]' : 'h-40 sm:h-44'
                 }`}
               >
                 <img
@@ -103,52 +103,52 @@ export default function BlogCarouselSection() {
                   alt={post.coverAlt}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute top-3.5 left-3.5 flex items-center gap-2">
-                  <span className="px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs">
+                <div className="absolute top-3 left-3 flex items-center gap-1.5">
+                  <span className="px-2 py-0.5 rounded-md text-[9px] font-bold uppercase tracking-wider bg-white/95 text-[#072B1F] border border-[#D5E5DC] shadow-xs">
                     {post.series}
                   </span>
-                  <span className="px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-[#072B1F] text-[#CFA744] shadow-xs">
+                  <span className="px-2 py-0.5 rounded-md text-[9px] font-bold uppercase tracking-wider bg-[#072B1F] text-[#CFA744] shadow-xs">
                     {post.category}
                   </span>
                 </div>
               </Link>
 
               <div
-                className={`p-5 sm:p-7 lg:p-8 flex flex-col justify-between space-y-4 ${
-                  blogPosts.length === 1 ? 'lg:col-span-7' : ''
+                className={`p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 ${
+                  blogPosts.length === 1 ? 'lg:col-span-7 lg:p-8' : ''
                 }`}
               >
-                <div className="space-y-3">
-                  <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold text-slate-500">
+                <div className="space-y-2">
+                  <div className="flex flex-wrap items-center gap-2.5 text-[10px] font-semibold text-slate-500">
                     <span className="inline-flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5 text-[#B8860B]" />
+                      <Clock className="w-3 h-3 text-[#B8860B]" />
                       {post.readTime}
                     </span>
-                    <span className="inline-flex items-center gap-1">
-                      <BookOpen className="w-3.5 h-3.5 text-[#155437]" />
-                      {post.primaryKeyword}
+                    <span className="inline-flex items-center gap-1 line-clamp-1">
+                      <BookOpen className="w-3 h-3 text-[#155437] shrink-0" />
+                      <span className="truncate">{post.primaryKeyword}</span>
                     </span>
                   </div>
 
-                  <h3 className="font-sans text-lg sm:text-2xl font-extrabold text-[#072B1F] leading-snug group-hover:text-[#155437] transition-colors">
+                  <h3 className="font-sans text-base sm:text-lg font-extrabold text-[#072B1F] leading-snug line-clamp-2 group-hover:text-[#155437] transition-colors">
                     <Link to={post.url}>{post.title}</Link>
                   </h3>
 
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
                     {post.excerpt}
                   </p>
                 </div>
 
-                <div className="pt-3 border-t border-[#D5E5DC] flex flex-wrap items-center justify-between gap-3">
+                <div className="pt-2.5 border-t border-[#D5E5DC] flex items-center justify-between gap-2">
                   <Link
                     to={post.url}
-                    className="inline-flex items-center gap-2 bg-[#072B1F] hover:bg-[#155437] text-white px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition shadow-xs"
+                    className="inline-flex items-center gap-1.5 bg-[#072B1F] hover:bg-[#155437] text-white px-3.5 py-2 rounded-xl text-[11px] font-bold uppercase tracking-wider transition shadow-xs shrink-0"
                   >
                     <span>Read Full Guide</span>
-                    <ArrowRight className="w-4 h-4 text-[#CFA744]" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#CFA744]" />
                   </Link>
 
-                  <span className="text-[11px] text-slate-500 font-medium">
+                  <span className="text-[10px] text-slate-500 font-medium truncate">
                     {post.audience}
                   </span>
                 </div>
@@ -159,7 +159,7 @@ export default function BlogCarouselSection() {
 
         {/* Carousel Dots when multiple posts exist */}
         {blogPosts.length > 1 && (
-          <div className="flex items-center justify-center gap-1.5 pt-4">
+          <div className={`flex items-center justify-center gap-1.5 pt-4 ${blogPosts.length <= 3 ? 'lg:hidden' : ''}`}>
             {blogPosts.map((post, idx) => (
               <button
                 key={post.id}

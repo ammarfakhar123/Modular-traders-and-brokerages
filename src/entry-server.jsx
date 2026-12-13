@@ -84,10 +84,45 @@ export function getPrerenderRoutes() {
     },
     {
       path: '/processing',
-      title: 'Rice Processing, Packaging & Shipment Coordination | Modular Traders',
+      title: 'Pakistan Rice Processing: Sella, Steam & White Rice',
       description:
-        'Explore White (Raw), Parboiled (Sella), and Steamed rice processing options, export packaging, and FOB Karachi, CFR, and CIF shipment coordination.',
+        'Pakistan rice processing for importers: White (raw milled), Steam and Golden or White Sella rice, polish levels and Sortex cleaning. Request a quote.',
       canonical: 'https://www.modularagro.com/processing',
+      ogType: 'website',
+      schema: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              {
+                '@type': 'ListItem',
+                position: 1,
+                name: 'Home',
+                item: 'https://www.modularagro.com/',
+              },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: 'Rice Processing Range',
+                item: 'https://www.modularagro.com/processing',
+              },
+            ],
+          },
+          {
+            '@type': 'WebPage',
+            name: 'Pakistan Rice Processing: Sella, Steam & White Rice',
+            description:
+              'Pakistan rice processing for importers: White (raw milled), Steam and Golden or White Sella rice, polish levels and Sortex cleaning. Request a quote.',
+            url: 'https://www.modularagro.com/processing',
+            isPartOf: {
+              '@type': 'WebSite',
+              name: 'Modular Traders and Brokerage',
+              url: 'https://www.modularagro.com/',
+            },
+          },
+        ],
+      },
     },
     {
       path: '/team',
@@ -122,52 +157,80 @@ export function getPrerenderRoutes() {
       ogImage: post.ogImage || `https://www.modularagro.com${post.coverImage}`,
     };
 
-    if (post.slug === 'how-to-import-rice-from-pakistan') {
+    if (post.slug === 'how-to-import-rice-from-pakistan' || post.slug === 'super-kernel-vs-1121-basmati-rice') {
+      const faqItems = (post.faqs || []).map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: f.a,
+        },
+      }));
+
+      if (post.slug === 'how-to-import-rice-from-pakistan') {
+        faqItems.push({
+          '@type': 'Question',
+          name: 'How do I get a price quote for Pakistani rice?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Send the rice variety, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+          },
+        });
+      }
+
+      const articleSchema =
+        post.slug === 'super-kernel-vs-1121-basmati-rice'
+          ? {
+              '@type': 'Article',
+              headline: post.title,
+              description: post.metaDescription,
+              mainEntityOfPage: base.canonical,
+              image: base.ogImage,
+              datePublished: post.publishedAt,
+              dateModified: post.publishedAt,
+              author: {
+                '@type': 'Organization',
+                name: 'Modular Traders and Brokerage',
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: 'Modular Traders and Brokerage',
+                logo: {
+                  '@type': 'ImageObject',
+                  url: 'https://www.modularagro.com/brand/logo-icon.png',
+                },
+              },
+            }
+          : {
+              '@type': 'Article',
+              headline: post.title,
+              description: post.metaDescription,
+              image: base.ogImage,
+              datePublished: post.publishedAt,
+              dateModified: post.publishedAt,
+              mainEntityOfPage: {
+                '@type': 'WebPage',
+                '@id': base.canonical,
+              },
+              author: {
+                '@type': 'Organization',
+                '@id': 'https://www.modularagro.com/#org',
+                name: 'Modular Traders and Brokerage',
+              },
+              publisher: {
+                '@type': 'Organization',
+                '@id': 'https://www.modularagro.com/#org',
+                name: 'Modular Traders and Brokerage',
+              },
+            };
+
       base.schema = {
         '@context': 'https://schema.org',
         '@graph': [
-          {
-            '@type': 'Article',
-            headline: post.title,
-            description: post.metaDescription,
-            image: base.ogImage,
-            datePublished: post.publishedAt,
-            dateModified: post.publishedAt,
-            mainEntityOfPage: {
-              '@type': 'WebPage',
-              '@id': base.canonical,
-            },
-            author: {
-              '@type': 'Organization',
-              '@id': 'https://www.modularagro.com/#org',
-              name: 'Modular Traders and Brokerage',
-            },
-            publisher: {
-              '@type': 'Organization',
-              '@id': 'https://www.modularagro.com/#org',
-              name: 'Modular Traders and Brokerage',
-            },
-          },
+          articleSchema,
           {
             '@type': 'FAQPage',
-            mainEntity: [
-              ...post.faqs.map((f) => ({
-                '@type': 'Question',
-                name: f.q,
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: f.a,
-                },
-              })),
-              {
-                '@type': 'Question',
-                name: 'How do I get a price quote for Pakistani rice?',
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: 'Send the rice variety, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
-                },
-              },
-            ],
+            mainEntity: faqItems,
           },
         ],
       };
