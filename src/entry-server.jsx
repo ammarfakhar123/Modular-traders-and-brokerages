@@ -157,7 +157,11 @@ export function getPrerenderRoutes() {
       ogImage: post.ogImage || `https://www.modularagro.com${post.coverImage}`,
     };
 
-    if (post.slug === 'how-to-import-rice-from-pakistan' || post.slug === 'super-kernel-vs-1121-basmati-rice') {
+    if (
+      post.slug === 'how-to-import-rice-from-pakistan' ||
+      post.slug === 'super-kernel-vs-1121-basmati-rice' ||
+      post.slug === 'basmati-vs-jasmine-rice'
+    ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',
         name: f.q,
@@ -179,29 +183,8 @@ export function getPrerenderRoutes() {
       }
 
       const articleSchema =
-        post.slug === 'super-kernel-vs-1121-basmati-rice'
+        post.slug === 'how-to-import-rice-from-pakistan'
           ? {
-              '@type': 'Article',
-              headline: post.title,
-              description: post.metaDescription,
-              mainEntityOfPage: base.canonical,
-              image: base.ogImage,
-              datePublished: post.publishedAt,
-              dateModified: post.publishedAt,
-              author: {
-                '@type': 'Organization',
-                name: 'Modular Traders and Brokerage',
-              },
-              publisher: {
-                '@type': 'Organization',
-                name: 'Modular Traders and Brokerage',
-                logo: {
-                  '@type': 'ImageObject',
-                  url: 'https://www.modularagro.com/brand/logo-icon.png',
-                },
-              },
-            }
-          : {
               '@type': 'Article',
               headline: post.title,
               description: post.metaDescription,
@@ -221,6 +204,27 @@ export function getPrerenderRoutes() {
                 '@type': 'Organization',
                 '@id': 'https://www.modularagro.com/#org',
                 name: 'Modular Traders and Brokerage',
+              },
+            }
+          : {
+              '@type': 'Article',
+              headline: post.title,
+              description: post.metaDescription,
+              mainEntityOfPage: base.canonical,
+              image: base.ogImage,
+              datePublished: post.publishedAt,
+              dateModified: post.publishedAt,
+              author: {
+                '@type': 'Organization',
+                name: 'Modular Traders and Brokerage',
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: 'Modular Traders and Brokerage',
+                logo: {
+                  '@type': 'ImageObject',
+                  url: 'https://www.modularagro.com/brand/logo-icon.png',
+                },
               },
             };
 

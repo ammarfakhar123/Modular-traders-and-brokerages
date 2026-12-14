@@ -301,7 +301,11 @@ export default function BasmatiComparisonArticle({ post }) {
             <Link to="/products" className={linkClass}>
               rice varieties page
             </Link>
-            .
+            . Comparing Pakistani Basmati against Southeast Asian aromatic rice? Read our{' '}
+            <Link to="/blog/basmati-vs-jasmine-rice" className={linkClass}>
+              Basmati vs jasmine rice
+            </Link>{' '}
+            guide.
           </p>
         </section>
 

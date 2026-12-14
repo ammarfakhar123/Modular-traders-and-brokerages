@@ -460,15 +460,27 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
             <span>Export Loading: Karachi Port (KPT) &amp; Port Qasim (PQ)</span>
           </div>
 
-          <div className="mb-6 px-1 sm:px-2 text-xs sm:text-sm text-slate-600">
-            Deciding between Pakistan&apos;s two flagship export grades? Read our side-by-side comparison:{' '}
-            <Link
-              to="/blog/super-kernel-vs-1121-basmati-rice"
-              className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
-            >
-              Super Kernel vs 1121 Basmati
-            </Link>
-            .
+          <div className="mb-6 px-1 sm:px-2 text-xs sm:text-sm text-slate-600 space-y-1">
+            <p>
+              Deciding between Pakistan&apos;s two flagship export grades? Read our side-by-side comparison:{' '}
+              <Link
+                to="/blog/super-kernel-vs-1121-basmati-rice"
+                className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+              >
+                Super Kernel vs 1121 Basmati
+              </Link>
+              .
+            </p>
+            <p>
+              Basmati or jasmine? Read our{' '}
+              <Link
+                to="/blog/basmati-vs-jasmine-rice"
+                className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+              >
+                Basmati vs jasmine rice comparison
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

@@ -25,6 +25,7 @@ import { getBlogBySlug, blogPosts } from '@/data/blogs';
 import { siteConfig } from '@/config/site';
 import ImportGuideArticle from '@/pages/ImportGuideArticle';
 import BasmatiComparisonArticle from '@/pages/BasmatiComparisonArticle';
+import BasmatiJasmineArticle from '@/pages/BasmatiJasmineArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -59,6 +60,10 @@ export default function BlogPostPage({ onOpenQuote }) {
 
   if (post.slug === 'super-kernel-vs-1121-basmati-rice') {
     return <BasmatiComparisonArticle post={post} />;
+  }
+
+  if (post.slug === 'basmati-vs-jasmine-rice') {
+    return <BasmatiJasmineArticle post={post} />;
   }
 
   return (
@@ -395,6 +400,17 @@ export default function BlogPostPage({ onOpenQuote }) {
 
               <p className="text-xs sm:text-sm text-slate-700 bg-[#FAF8F3] border-l-4 border-[#155437] rounded-r-xl p-4 leading-relaxed">
                 {post.comparison.note}
+              </p>
+
+              <p className="text-sm sm:text-[16px] text-slate-700 leading-[1.75]">
+                Comparing aromatic rice varieties across origins? Read our{' '}
+                <Link
+                  to="/blog/basmati-vs-jasmine-rice"
+                  className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+                >
+                  Basmati vs jasmine rice
+                </Link>{' '}
+                guide.
               </p>
             </section>
 

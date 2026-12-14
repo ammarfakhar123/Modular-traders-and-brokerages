@@ -336,6 +336,68 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-4',
+    series: 'Blog Series 04',
+    slug: 'basmati-vs-jasmine-rice',
+    url: '/blog/basmati-vs-jasmine-rice',
+    title: 'Basmati vs Jasmine Rice: Differences, Taste and Which to Buy',
+    subtitle:
+      'Compare origin, grain shape, aroma, cooked texture and culinary uses so you can choose between Basmati and Jasmine rice.',
+    metaTitle: 'Basmati vs Jasmine Rice: Differences, Taste and Which to Buy',
+    metaDescription:
+      'Basmati vs jasmine rice: compare origin, grain, aroma, texture and cooking, and which suits biryani, curry and stir-fry. By Pakistan rice brokers.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/basmati-vs-jasmine-rice.jpg',
+    primaryKeyword: 'Basmati vs Jasmine Rice',
+    keywords: [
+      'Basmati vs Jasmine rice',
+      'difference between basmati and jasmine rice',
+      'Pakistani Basmati rice',
+      'long grain aromatic rice',
+      'biryani rice vs jasmine rice',
+    ],
+    excerpt:
+      'Basmati vs jasmine rice: compare origin, grain, aroma, texture and cooking, and which suits biryani, curry and stir-fry.',
+    audience: 'Rice importers, foodservice buyers, retailers and culinary teams',
+    readTime: '6 min read',
+    publishedAt: '2026-12-14',
+    publishedDisplay: 'December 14, 2026',
+    updatedDisplay: 'December 14, 2026',
+    category: 'Variety Guide',
+    coverImage: '/images/blog/basmati-vs-jasmine-rice.jpg',
+    coverAlt: 'Basmati rice and jasmine rice compared side by side',
+    faqs: [
+      {
+        q: 'What is the difference between basmati and jasmine rice?',
+        a: 'Basmati is longer, thinner and drier, with a nutty floral aroma and grains that stay separate. Jasmine is slightly shorter and plumper, with a floral aroma, and it cooks soft, moist and a little sticky.',
+      },
+      {
+        q: 'Is basmati rice long grain?',
+        a: 'Yes. Basmati is a long-grain rice, and its grains are among the longest and thinnest of all rice, stretching further when cooked.',
+      },
+      {
+        q: 'Is basmati rice white rice?',
+        a: 'Basmati is sold as white (milled) and brown rice. White basmati has the bran removed and is polished. Basmati is also processed as Sella (parboiled) and Steamed rice.',
+      },
+      {
+        q: 'Where does basmati rice come from?',
+        a: 'Basmati comes mainly from India and Pakistan, where it is grown in the foothills of the Himalayas. In Pakistan it is grown across Punjab.',
+      },
+      {
+        q: 'Which is better for biryani, basmati or jasmine?',
+        a: 'Basmati, because the grains stay separate and fluffy. Jasmine cooks softer and stickier, which suits other dishes.',
+      },
+      {
+        q: 'Which rice needs more water, basmati or jasmine?',
+        a: 'Basmati needs more water because the grain is drier and denser than jasmine. Follow the water ratio on your pack.',
+      },
+      {
+        q: 'Where can I buy Pakistani basmati rice in bulk?',
+        a: 'Send the grade, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

@@ -119,7 +119,14 @@ export default function ImportGuideArticle({ post }) {
               >
                 Super Kernel vs 1121 Basmati
               </Link>
-              .
+              . Choosing between South Asian and Southeast Asian aromatic styles? See our{' '}
+              <Link
+                to="/blog/basmati-vs-jasmine-rice"
+                className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+              >
+                Basmati vs jasmine rice
+              </Link>{' '}
+              comparison.
             </p>
           </div>
 
