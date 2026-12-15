@@ -234,7 +234,14 @@ export default function ImportGuideArticle({ post }) {
             </li>
           </ul>
           <p className="text-sm sm:text-[16px] text-slate-700 leading-[1.75]">
-            Whichever route you choose, ask for the mill&apos;s name, a sample, and written specifications before you agree on price.
+            Whichever route you choose, ask for the mill&apos;s name, a sample, and written specifications before you agree on price. For wider market context, see our guide on the{' '}
+            <Link
+              to="/blog/top-rice-exporting-countries"
+              className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+            >
+              top rice exporting countries
+            </Link>
+            .
           </p>
         </section>
 

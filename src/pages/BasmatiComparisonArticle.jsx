@@ -305,7 +305,11 @@ export default function BasmatiComparisonArticle({ post }) {
             <Link to="/blog/basmati-vs-jasmine-rice" className={linkClass}>
               Basmati vs jasmine rice
             </Link>{' '}
-            guide.
+            guide, or see where Pakistan ranks among the{' '}
+            <Link to="/blog/top-rice-exporting-countries" className={linkClass}>
+              top rice exporting countries
+            </Link>
+            .
           </p>
         </section>
 

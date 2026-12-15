@@ -137,7 +137,15 @@ export default function AboutPage({ onOpenQuote }) {
                   <p className="text-slate-600 font-normal">
                     Our company connects local agricultural producers, rice millers, and domestic suppliers with international
                     buyers, wholesalers, and food distributors around the world. We operate with an uncompromising commitment to
-                    quality, transparency, reliability, and the development of long-term business relationships.
+                    quality, transparency, reliability, and the development of long-term business relationships. See where Pakistan
+                    stands among the{' '}
+                    <Link
+                      to="/blog/top-rice-exporting-countries"
+                      className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F]"
+                    >
+                      top rice exporting countries
+                    </Link>
+                    .
                   </p>
                 </div>
 

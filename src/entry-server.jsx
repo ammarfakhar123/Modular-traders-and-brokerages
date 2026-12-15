@@ -160,7 +160,8 @@ export function getPrerenderRoutes() {
     if (
       post.slug === 'how-to-import-rice-from-pakistan' ||
       post.slug === 'super-kernel-vs-1121-basmati-rice' ||
-      post.slug === 'basmati-vs-jasmine-rice'
+      post.slug === 'basmati-vs-jasmine-rice' ||
+      post.slug === 'top-rice-exporting-countries'
     ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',

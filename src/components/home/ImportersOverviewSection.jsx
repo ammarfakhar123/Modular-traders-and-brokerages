@@ -25,7 +25,14 @@ export default function ImportersOverviewSection() {
             </p>
 
             <p className="text-slate-600 text-xs sm:text-base leading-relaxed font-normal">
-              We supply buyers across the Middle East, East Africa, Southeast Asia and Europe, from a single 20-foot container up to regular bulk programmes.
+              We supply buyers across the Middle East, East Africa, Southeast Asia and Europe, from a single 20-foot container up to regular bulk programmes. See where Pakistan stands among the{' '}
+              <Link
+                to="/blog/top-rice-exporting-countries"
+                className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F]"
+              >
+                top rice exporting countries
+              </Link>
+              .
             </p>
 
             <div className="pt-1">

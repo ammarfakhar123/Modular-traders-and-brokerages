@@ -240,9 +240,13 @@ export default function BasmatiJasmineArticle({ post }) {
             <Link to="/blog/super-kernel-vs-1121-basmati-rice" className={linkClass}>
               comparison of Super Kernel and 1121 Basmati
             </Link>
-            , or our step-by-step{' '}
+            , our step-by-step{' '}
             <Link to="/blog/how-to-import-rice-from-pakistan" className={linkClass}>
               guide to importing rice from Pakistan
+            </Link>
+            , or see Pakistan&apos;s global ranking among the{' '}
+            <Link to="/blog/top-rice-exporting-countries" className={linkClass}>
+              top rice exporting countries
             </Link>
             .
           </p>

@@ -398,6 +398,64 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-5',
+    series: 'Blog Series 05',
+    slug: 'top-rice-exporting-countries',
+    url: '/blog/top-rice-exporting-countries',
+    title: 'Top Rice Exporting Countries: Where Pakistan Ranks (2027)',
+    subtitle:
+      'See the top 10 rice exporting countries by export value, where Pakistan ranks 4th globally, and the USDA 2026–2027 outlook.',
+    metaTitle: 'Top Rice Exporting Countries: Where Pakistan Ranks (2027)',
+    metaDescription:
+      'India leads rice exports with 35.9% of the world total and Pakistan ranks 4th. See the top 10 rice exporting countries and the 2027 outlook.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/top-rice-exporting-countries.jpg',
+    primaryKeyword: 'Top Rice Exporting Countries',
+    keywords: [
+      'top rice exporting countries',
+      'Pakistan rice exports rank',
+      'world rice trade 2027 outlook',
+      'largest rice exporter',
+      'Pakistani rice exports 2025',
+    ],
+    excerpt:
+      'India leads rice exports with 35.9% of the world total and Pakistan ranks 4th. See the top 10 rice exporting countries and the 2027 outlook.',
+    audience: 'International rice buyers, commodity traders, importers and wholesalers',
+    readTime: '6 min read',
+    publishedAt: '2026-12-15',
+    publishedDisplay: 'December 2026',
+    updatedDisplay: 'December 2026',
+    category: 'Market Data',
+    coverImage: '/images/blog/top-rice-exporting-countries.jpg',
+    coverAlt: 'Bar chart of the top 10 rice exporting countries by export value in 2025',
+    faqs: [
+      {
+        q: 'Which country is the largest exporter of rice?',
+        a: 'India. It exported US$12.0 billion of rice in 2025, about 35.9% of the world total.',
+      },
+      {
+        q: 'Who are the top 5 rice exporting countries?',
+        a: 'By export value in 2025: India, Thailand, Vietnam, Pakistan and the United States.',
+      },
+      {
+        q: 'Where does Pakistan rank among rice exporters?',
+        a: 'Pakistan ranks fourth by export value, with US$2.4 billion in 2025, about 7.2% of the world total.',
+      },
+      {
+        q: 'How much rice is traded globally?',
+        a: 'The US Department of Agriculture forecasts world rice trade at 59.0 million tons in 2026 and 60.3 million tons in 2027.',
+      },
+      {
+        q: 'Which countries export Basmati rice?',
+        a: 'Basmati comes mainly from India and Pakistan, where it is grown in the foothills of the Himalayas.',
+      },
+      {
+        q: 'How do I buy rice from Pakistan?',
+        a: 'Send the grade, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

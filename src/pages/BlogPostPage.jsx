@@ -26,6 +26,7 @@ import { siteConfig } from '@/config/site';
 import ImportGuideArticle from '@/pages/ImportGuideArticle';
 import BasmatiComparisonArticle from '@/pages/BasmatiComparisonArticle';
 import BasmatiJasmineArticle from '@/pages/BasmatiJasmineArticle';
+import TopExportersArticle from '@/pages/TopExportersArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -64,6 +65,10 @@ export default function BlogPostPage({ onOpenQuote }) {
 
   if (post.slug === 'basmati-vs-jasmine-rice') {
     return <BasmatiJasmineArticle post={post} />;
+  }
+
+  if (post.slug === 'top-rice-exporting-countries') {
+    return <TopExportersArticle post={post} />;
   }
 
   return (
@@ -410,7 +415,14 @@ export default function BlogPostPage({ onOpenQuote }) {
                 >
                   Basmati vs jasmine rice
                 </Link>{' '}
-                guide.
+                guide, or see where Pakistan ranks among the{' '}
+                <Link
+                  to="/blog/top-rice-exporting-countries"
+                  className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+                >
+                  top rice exporting countries
+                </Link>
+                .
               </p>
             </section>
 
