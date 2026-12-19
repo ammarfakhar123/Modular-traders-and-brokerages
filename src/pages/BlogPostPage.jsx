@@ -27,6 +27,8 @@ import ImportGuideArticle from '@/pages/ImportGuideArticle';
 import BasmatiComparisonArticle from '@/pages/BasmatiComparisonArticle';
 import BasmatiJasmineArticle from '@/pages/BasmatiJasmineArticle';
 import TopExportersArticle from '@/pages/TopExportersArticle';
+import BasmatiOriginArticle from '@/pages/BasmatiOriginArticle';
+import Basmati1121Article from '@/pages/Basmati1121Article';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -69,6 +71,14 @@ export default function BlogPostPage({ onOpenQuote }) {
 
   if (post.slug === 'top-rice-exporting-countries') {
     return <TopExportersArticle post={post} />;
+  }
+
+  if (post.slug === 'is-basmati-rice-indian-or-pakistani') {
+    return <BasmatiOriginArticle post={post} />;
+  }
+
+  if (post.slug === 'what-is-1121-basmati-rice') {
+    return <Basmati1121Article post={post} />;
   }
 
   return (

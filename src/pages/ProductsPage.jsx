@@ -479,6 +479,13 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
               >
                 Basmati vs jasmine rice comparison
               </Link>
+              . Curious about origin? Read our{' '}
+              <Link
+                to="/blog/is-basmati-rice-indian-or-pakistani"
+                className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+              >
+                Is Basmati Indian or Pakistani guide
+              </Link>
               .
             </p>
           </div>

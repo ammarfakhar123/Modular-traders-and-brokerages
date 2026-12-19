@@ -126,7 +126,14 @@ export default function ImportGuideArticle({ post }) {
               >
                 Basmati vs jasmine rice
               </Link>{' '}
-              comparison.
+              comparison, or read our neutral overview on{' '}
+              <Link
+                to="/blog/is-basmati-rice-indian-or-pakistani"
+                className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+              >
+                whether Basmati rice is Indian or Pakistani
+              </Link>
+              .
             </p>
           </div>
 

@@ -177,7 +177,11 @@ export default function BasmatiComparisonArticle({ post }) {
           </p>
           <p>
             Buyers we typically supply with 1121 are in the GCC (Saudi Arabia, UAE, Qatar, Kuwait and Oman), the
-            United Kingdom, the European Union and North America, as well as specialty banqueting.
+            United Kingdom, the European Union and North America, as well as specialty banqueting. Want to learn more
+            about the cultivar itself? Read{' '}
+            <Link to="/blog/what-is-1121-basmati-rice" className={linkClass}>
+              What is 1121 Basmati rice?
+            </Link>
           </p>
         </section>
 
@@ -308,6 +312,10 @@ export default function BasmatiComparisonArticle({ post }) {
             guide, or see where Pakistan ranks among the{' '}
             <Link to="/blog/top-rice-exporting-countries" className={linkClass}>
               top rice exporting countries
+            </Link>
+            , or learn{' '}
+            <Link to="/blog/is-basmati-rice-indian-or-pakistani" className={linkClass}>
+              whether Basmati rice is Indian or Pakistani
             </Link>
             .
           </p>

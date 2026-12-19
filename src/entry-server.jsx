@@ -161,7 +161,9 @@ export function getPrerenderRoutes() {
       post.slug === 'how-to-import-rice-from-pakistan' ||
       post.slug === 'super-kernel-vs-1121-basmati-rice' ||
       post.slug === 'basmati-vs-jasmine-rice' ||
-      post.slug === 'top-rice-exporting-countries'
+      post.slug === 'top-rice-exporting-countries' ||
+      post.slug === 'is-basmati-rice-indian-or-pakistani' ||
+      post.slug === 'what-is-1121-basmati-rice'
     ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',
@@ -246,12 +248,135 @@ export function getPrerenderRoutes() {
 
   const productRoutes = initialProducts
     .filter((p) => !p.isService && p.active !== false && p.slug)
-    .map((p) => ({
-      path: `/products/${p.slug}`,
-      title: `${p.name} | Rice Sourcing from Pakistan | Modular Traders`,
-      description: p.shortDescription || `${p.name} sourcing coordination via Modular Traders and Brokerage in Karachi, Pakistan.`,
-      canonical: `https://www.modularagro.com/products/${p.slug}`,
-    }));
+    .map((p) => {
+      if (p.slug === '1121-basmati-rice') {
+        const canonical = 'https://www.modularagro.com/products/1121-basmati-rice';
+        const title = '1121 Basmati Rice Price & Specification | Pakistan Export';
+        const description =
+          '1121 Basmati rice (Kainat) from Pakistan: 8.35 – 8.4 mm raw grain, 20 – 22 mm cooked. Specification, packaging and FOB or CIF quote.';
+        return {
+          path: `/products/${p.slug}`,
+          title,
+          description,
+          canonical,
+          ogType: 'website',
+          ogImage: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+          schema: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://www.modularagro.com/',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Products',
+                    item: 'https://www.modularagro.com/products',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: '1121 Basmati Rice',
+                    item: canonical,
+                  },
+                ],
+              },
+              {
+                '@type': 'Product',
+                '@id': `${canonical}#product`,
+                name: '1121 Basmati Rice',
+                url: canonical,
+                image: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+                category: 'Basmati Rice',
+                description:
+                  '1121 Basmati Rice (Kainat) is an extra-long grain aromatic Basmati from Pakistan. Raw grain 8.35 to 8.4 mm, elongating to 20 to 22 mm when cooked. Supplied as White (Raw), Parboiled (Sella) and Steamed rice, FOB or CIF.',
+                countryOfOrigin: {
+                  '@type': 'Country',
+                  name: 'Pakistan',
+                },
+                additionalProperty: [
+                  { '@type': 'PropertyValue', name: 'Average raw grain length', value: '8.35 - 8.4 mm' },
+                  { '@type': 'PropertyValue', name: 'Cooked grain length', value: '20 - 22 mm' },
+                  { '@type': 'PropertyValue', name: 'Moisture content', value: 'Max 12.5%' },
+                  { '@type': 'PropertyValue', name: 'Broken ratio', value: 'Max 1.0% - 2.0%' },
+                  {
+                    '@type': 'PropertyValue',
+                    name: 'Purity',
+                    value: '96% minimum, 100% optical Sortex clean',
+                  },
+                ],
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'What is 1121 basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: '1121 Basmati Rice (Kainat) is an extra-long grain aromatic Basmati grown in the fertile Himalayan-fed river basins of Punjab and upper Sindh. Each slender grain expands up to 2.5 times its raw length when cooked, without splitting or sticking.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the grain length of 1121 basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The raw grain averages 8.35 to 8.4 mm. After cooking it elongates to 20 to 22 mm.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What are the 1121 basmati rice specifications?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Average grain length 8.35 to 8.4 mm, moisture maximum 12.5%, broken ratio maximum 1.0% to 2.0%, purity 96% minimum, 100% optical Sortex clean, chalky grains under 2.0%, damaged or discoloured grains under 0.5% and no foreign matter.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is 1121 basmati rice available as sella and steamed rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Yes. It is supplied as White (Raw), Parboiled (Golden and White or Creamy Sella) and Steamed rice.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'How is 1121 basmati rice packed for export?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: "In 1 kg, 2 kg, 5 kg and 10 kg retail pouches or non-woven zipper bags, in 20 kg, 25 kg, 40 kg and 50 kg PP or cotton sacks, or in custom private label packaging with the buyer's branding.",
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the price of 1121 basmati rice in Pakistan?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The export price depends on the processing form, packaging, quantity and trade terms (FOB or CIF). Send your requirement through the quote form or WhatsApp and our trade desk will reply with a quote.',
+                    },
+                  },
+                ],
+              },
+            ],
+          },
+        };
+      }
+
+      return {
+        path: `/products/${p.slug}`,
+        title: `${p.name} | Rice Sourcing from Pakistan | Modular Traders`,
+        description: p.shortDescription || `${p.name} sourcing coordination via Modular Traders and Brokerage in Karachi, Pakistan.`,
+        canonical: `https://www.modularagro.com/products/${p.slug}`,
+      };
+    });
 
   return [...staticRoutes, ...blogRoutes, ...productRoutes];
 }

@@ -456,6 +456,122 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-6',
+    series: 'Blog Series 06',
+    slug: 'is-basmati-rice-indian-or-pakistani',
+    url: '/blog/is-basmati-rice-indian-or-pakistani',
+    title: 'Is Basmati Rice Indian or Pakistani? (2027 Guide)',
+    subtitle:
+      'Where Basmati is grown across the Punjab region shared by Pakistan and India, and where the EU GI name dispute stands.',
+    metaTitle: 'Is Basmati Rice Indian or Pakistani? (2027 Guide)',
+    metaDescription:
+      'Basmati rice is grown in both India and Pakistan, across the shared Punjab region. See where it comes from and where the GI name dispute stands in 2027.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/is-basmati-rice-indian-or-pakistani.jpg',
+    primaryKeyword: 'Is Basmati Rice Indian or Pakistani',
+    keywords: [
+      'is basmati rice Indian or Pakistani',
+      'Basmati origin Pakistan India',
+      'Basmati GI dispute EU',
+      'Punjab Kalar Belt basmati',
+      'Pakistani basmati grades',
+    ],
+    excerpt:
+      'Basmati rice is grown in both India and Pakistan, across the shared Punjab region. See where it comes from and where the GI name dispute stands in 2027.',
+    audience: 'International rice buyers, importers and compliance teams',
+    readTime: '6 min read',
+    publishedAt: '2026-12-19',
+    publishedDisplay: 'December 2026',
+    updatedDisplay: 'December 2026',
+    category: 'Origin & Trade',
+    coverImage: '/images/blog/is-basmati-rice-indian-or-pakistani.jpg',
+    coverAlt: 'Basmati rice grains from the Punjab region of Pakistan and India',
+    faqs: [
+      {
+        q: 'Is basmati rice Indian or Pakistani?',
+        a: 'Both. Basmati is grown in the plains and Himalayan foothills of northern India and Pakistan, and both countries grow and export it.',
+      },
+      {
+        q: 'Where is basmati rice grown in Pakistan?',
+        a: 'Mainly in Punjab, in districts such as Gujranwala, Hafizabad, Sheikhupura and Sialkot.',
+      },
+      {
+        q: 'Does basmati rice have a geographical indication (GI)?',
+        a: 'India applied for GI status for Basmati in the European Union in 2018, and Pakistan applied in 2023. In the latest reports we reviewed, from September 2026, the EU had not announced a final decision.',
+      },
+      {
+        q: 'Which country exports more rice, India or Pakistan?',
+        a: 'India. In 2025 India exported US$12.0 billion of rice and Pakistan US$2.4 billion, covering all rice, not only basmati.',
+      },
+      {
+        q: 'How do I check the origin of basmati rice I import?',
+        a: 'Ask for a certificate of origin, a quality certificate and the mill name, and agree the grade and specification in the contract.',
+      },
+      {
+        q: 'Where can I buy Pakistani basmati rice in bulk?',
+        a: 'Send the grade, processing form, packaging, quantity and destination port through our quote form or email info@modularagro.com. We respond within one business hour.',
+      },
+    ],
+  },
+  {
+    id: 'blog-7',
+    series: 'Blog Series 07',
+    slug: 'what-is-1121-basmati-rice',
+    url: '/blog/what-is-1121-basmati-rice',
+    title: 'What Is 1121 Basmati Rice? Meaning, Length & Types',
+    subtitle:
+      'What 1121 means, raw and cooked grain length, White, Sella and Steamed processing forms, and what to specify when ordering from Pakistan.',
+    metaTitle: 'What Is 1121 Basmati Rice? Meaning, Length & Types',
+    metaDescription:
+      'What is 1121 Basmati rice? Where it comes from, what 1121 means, grain length, cooked elongation and the White, Sella and Steamed types from Pakistan.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/what-is-1121-basmati-rice.jpg',
+    primaryKeyword: 'What Is 1121 Basmati Rice',
+    keywords: [
+      'what is 1121 basmati rice',
+      '1121 basmati rice length',
+      '1121 sella vs steamed',
+      'Kainat 1121 Pakistan',
+      'extra long grain basmati',
+    ],
+    excerpt:
+      'What is 1121 Basmati rice? Where it comes from, what 1121 means, grain length, cooked elongation and the White, Sella and Steamed types from Pakistan.',
+    audience: 'Rice importers, wholesalers, GCC & European foodservice buyers',
+    readTime: '6 min read',
+    publishedAt: '2026-12-19',
+    publishedDisplay: 'December 19, 2026',
+    updatedDisplay: 'December 19, 2026',
+    category: 'Grade Guide',
+    coverImage: '/images/blog/what-is-1121-basmati-rice.jpg',
+    coverAlt: 'What is 1121 Basmati rice: raw and cooked grains',
+    faqs: [
+      {
+        q: 'What is 1121 Basmati rice?',
+        a: '1121 Basmati is an extra-long grain Basmati variety known for slender grains, a delicate fragrance and very high cooked elongation. Our Pakistani 1121 averages 8.35 to 8.4 mm raw and cooks to 20 to 22 mm.',
+      },
+      {
+        q: 'What does 1121 mean?',
+        a: 'It is the name of the variety, which began as a breeding line number. It is not a length in millimetres and not a quality grade.',
+      },
+      {
+        q: 'How long is 1121 Basmati rice?',
+        a: 'The raw grain averages 8.35 to 8.4 mm. After cooking it elongates to 20 to 22 mm.',
+      },
+      {
+        q: 'Is 1121 Basmati a long grain rice?',
+        a: 'Yes. It is an extra-long grain Basmati, with slender grains that stay separate after cooking.',
+      },
+      {
+        q: 'Is 1121 available as Sella and Steamed rice?',
+        a: 'Yes. It comes as White (Raw), Parboiled (Sella) in golden and creamy colours, and Steamed rice.',
+      },
+      {
+        q: 'What is the minimum order for 1121 Basmati from Pakistan?',
+        a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

@@ -246,6 +246,10 @@ export default function TopExportersArticle({ post }) {
             <Link to="/blog/rice-brokers-in-pakistan" className={linkClass}>
               rice brokers in Pakistan
             </Link>
+            , or read our origin guide on{' '}
+            <Link to="/blog/is-basmati-rice-indian-or-pakistani" className={linkClass}>
+              whether Basmati rice is Indian or Pakistani
+            </Link>
             .
           </p>
           <p className="pt-1 flex flex-wrap items-center gap-3">

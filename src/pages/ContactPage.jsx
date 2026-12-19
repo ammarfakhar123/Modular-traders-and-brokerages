@@ -22,7 +22,7 @@ import { inquiryRepository } from '@/repositories/inquiryRepository';
 
 export default function ContactPage() {
   const [searchParams] = useSearchParams();
-  const varietyParam = searchParams.get('variety');
+  const varietyParam = searchParams.get('variety') || searchParams.get('product');
   const matchedVariety = varietyParam
     ? initialProducts.find((p) => !p.isService && (p.slug === varietyParam || p.name === varietyParam))
     : null;
