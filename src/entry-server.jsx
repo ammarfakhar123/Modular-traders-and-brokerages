@@ -163,7 +163,8 @@ export function getPrerenderRoutes() {
       post.slug === 'basmati-vs-jasmine-rice' ||
       post.slug === 'top-rice-exporting-countries' ||
       post.slug === 'is-basmati-rice-indian-or-pakistani' ||
-      post.slug === 'what-is-1121-basmati-rice'
+      post.slug === 'what-is-1121-basmati-rice' ||
+      post.slug === 'super-kernel-basmati-rice-price'
     ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',
@@ -361,6 +362,142 @@ export function getPrerenderRoutes() {
                     acceptedAnswer: {
                       '@type': 'Answer',
                       text: 'The export price depends on the processing form, packaging, quantity and trade terms (FOB or CIF). Send your requirement through the quote form or WhatsApp and our trade desk will reply with a quote.',
+                    },
+                  },
+                ],
+              },
+            ],
+          },
+        };
+      }
+
+      if (p.slug === 'super-kernel-basmati-rice') {
+        const canonical = 'https://www.modularagro.com/products/super-kernel-basmati-rice';
+        const title = 'Super Kernel Basmati Rice Price & Specs | Pakistan Export';
+        const description =
+          'Super Kernel Basmati rice from Pakistan: 7.2 – 7.4 mm slender, naturally aged grain. See specification, packaging and request an FOB or CIF export quote.';
+        return {
+          path: `/products/${p.slug}`,
+          title,
+          description,
+          canonical,
+          ogType: 'website',
+          ogImage: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+          schema: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://www.modularagro.com/',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Products',
+                    item: 'https://www.modularagro.com/products',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: 'Super Kernel Basmati Rice',
+                    item: canonical,
+                  },
+                ],
+              },
+              {
+                '@type': 'Product',
+                '@id': `${canonical}#product`,
+                name: 'Super Kernel Basmati Rice',
+                url: canonical,
+                image: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+                category: 'Basmati Rice',
+                description:
+                  'Super Kernel Basmati Rice from Pakistan: slender, needle-shaped grain averaging 7.2 to 7.4 mm, naturally aged. Supplied as White (Raw), Parboiled (Sella) and Steamed rice, FOB or CIF.',
+                countryOfOrigin: {
+                  '@type': 'Country',
+                  name: 'Pakistan',
+                },
+                additionalProperty: [
+                  { '@type': 'PropertyValue', name: 'Average raw grain length', value: '7.2 - 7.4 mm' },
+                  { '@type': 'PropertyValue', name: 'Moisture content', value: 'Max 12.0%' },
+                  { '@type': 'PropertyValue', name: 'Broken ratio', value: 'Max 1.5% - 2.0%' },
+                  {
+                    '@type': 'PropertyValue',
+                    name: 'Purity',
+                    value: '95% minimum, 100% optical Sortex clean',
+                  },
+                ],
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'What is Super Kernel basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Super Kernel Basmati Rice is a premium aromatic Basmati from Pakistan, grown in the Kalar basmati belt of Punjab and naturally cured and aged to lock in its sweet floral aroma and slender elongation when cooked.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the grain length of Super Kernel basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The uncooked kernel is slender and needle-shaped, averaging 7.2 to 7.4 mm.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What are the Super Kernel basmati rice specifications?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Average grain length 7.2 to 7.4 mm, moisture maximum 12.0%, broken ratio maximum 1.5% to 2.0%, purity 95% minimum, 100% optical Sortex clean, silky Sortex clean milling grade, naturally aged 12 to 24 months or fresh crop. Chalky grains are under 2.0%, damaged grains under 0.5% and foreign matter is nil.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is Super Kernel the same as 1121 basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'No. They are separate Basmati grades. Super Kernel averages 7.2 to 7.4 mm raw and is known for its sweet floral aroma. 1121 averages 8.35 to 8.4 mm raw and is chosen for its cooking elongation.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is Super Kernel basmati rice available as sella and steamed rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'How is Super Kernel basmati rice packed for export?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'In 1 kg, 2 kg, 5 kg and 10 kg retail packs, in 20 kg, 25 kg, 40 kg and 50 kg PP or cotton bags, or with private label branding, barcoding and multi-lingual prints.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the price of Super Kernel basmati rice from Pakistan?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The export price depends on the processing form, packaging, quantity and trade terms (FOB or CIF). Send your requirement through the quote form or WhatsApp and our trade desk will reply with a quote.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the minimum order for Super Kernel basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
                     },
                   },
                 ],

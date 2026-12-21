@@ -317,6 +317,10 @@ export default function BasmatiComparisonArticle({ post }) {
             <Link to="/blog/is-basmati-rice-indian-or-pakistani" className={linkClass}>
               whether Basmati rice is Indian or Pakistani
             </Link>
+            , or read our guide on{' '}
+            <Link to="/blog/super-kernel-basmati-rice-price" className={linkClass}>
+              Super Kernel basmati rice price
+            </Link>
             .
           </p>
         </section>

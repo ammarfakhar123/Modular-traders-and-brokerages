@@ -572,6 +572,59 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-8',
+    series: 'Blog Series 08',
+    slug: 'super-kernel-basmati-rice-price',
+    url: '/blog/super-kernel-basmati-rice-price',
+    title: 'Super Kernel Basmati Rice Price: What Sets the Export Price',
+    subtitle:
+      'Form, packing, container quantity, crop specification and FOB or CIF terms explained for international buyers.',
+    metaTitle: 'Super Kernel Basmati Rice Price: What Sets the Export Price',
+    metaDescription:
+      'What decides the export price of Super Kernel Basmati rice from Pakistan? Form, packing, quantity, spec and FOB or CIF terms explained for importers.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/super-kernel-basmati-rice-price.jpg',
+    primaryKeyword: 'Super Kernel Basmati Rice Price',
+    keywords: [
+      'Super Kernel basmati rice price',
+      'Super Kernel basmati price Pakistan',
+      'Super Kernel 25 kg 50 kg export',
+      'FOB CIF basmati rice quote',
+    ],
+    excerpt:
+      'What decides the export price of Super Kernel Basmati rice from Pakistan? Form, packing, quantity, spec and FOB or CIF terms explained.',
+    audience: 'Rice importers, wholesalers, gourmet foodservice buyers and private labels',
+    readTime: '6 min read',
+    publishedAt: '2026-12-21',
+    publishedDisplay: 'December 21, 2026',
+    updatedDisplay: 'December 21, 2026',
+    category: 'Pricing Guide',
+    coverImage: '/images/blog/super-kernel-basmati-rice-price.jpg',
+    coverAlt: 'Super Kernel Basmati rice from Pakistan, packed for export',
+    faqs: [
+      {
+        q: 'What is the price of Super Kernel basmati rice in Pakistan?',
+        a: 'There is no fixed price. The export price depends on the form, packaging, quantity, specification and trade terms (FOB or CIF). Send your requirement through the quote form and our trade desk will reply with a quote.',
+      },
+      {
+        q: 'Why do Super Kernel basmati rice prices per kg differ between suppliers?',
+        a: 'The usual reasons are a different form (White, Sella or Steamed), a different pack size, a different specification or crop, or a different trade term. Compare quotes only when all of these match.',
+      },
+      {
+        q: 'Is a 50 kg bag priced the same as a 25 kg bag?',
+        a: 'They are separate pack sizes, so each is quoted for its own packaging. Super Kernel is available in 20 kg, 25 kg, 40 kg and 50 kg bags as well as retail packs.',
+      },
+      {
+        q: 'What do FOB and CIF mean in a rice quote?',
+        a: 'FOB means the seller delivers the rice on board at the Pakistani port and the buyer pays the sea freight and insurance. CIF means the seller pays the sea freight and insurance to the destination port.',
+      },
+      {
+        q: 'What is the minimum order for Super Kernel basmati rice?',
+        a: 'One 20-foot container is the usual minimum.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

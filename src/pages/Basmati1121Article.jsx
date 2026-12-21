@@ -206,7 +206,11 @@ export default function Basmati1121Article({ post }) {
             1121 vs Other Basmati Grades
           </h2>
           <p>
-            If you are comparing 1121 with a more aromatic, shorter-grain option, see our comparison of{' '}
+            If you are comparing 1121 with a more aromatic, shorter-grain option,{' '}
+            <Link to="/products/super-kernel-basmati-rice" className={linkClass}>
+              Super Kernel Basmati
+            </Link>
+            , see our comparison of{' '}
             <Link to="/blog/super-kernel-vs-1121-basmati-rice" className={linkClass}>
               Super Kernel vs 1121 Basmati
             </Link>

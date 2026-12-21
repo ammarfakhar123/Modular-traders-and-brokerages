@@ -112,13 +112,28 @@ export default function ImportGuideArticle({ post }) {
               >
                 1121 Basmati
               </Link>{' '}
-              (one of the longest grains, around 8.35 mm raw), Super Kernel, Super Basmati, PK-385, PK-515, 1692, 1718 and 1509. If you are deciding between the two flagship export grades, read our comparison guide:{' '}
+              (one of the longest grains, around 8.35 mm raw),{' '}
+              <Link
+                to="/products/super-kernel-basmati-rice"
+                className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+              >
+                Super Kernel
+              </Link>
+              , Super Basmati, PK-385, PK-515, 1692, 1718 and 1509. If you are deciding between the two flagship export grades, read our comparison guide:{' '}
               <Link
                 to="/blog/super-kernel-vs-1121-basmati-rice"
                 className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
               >
                 Super Kernel vs 1121 Basmati
               </Link>
+              , or see what sets the{' '}
+              <Link
+                to="/blog/super-kernel-basmati-rice-price"
+                className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+              >
+                Super Kernel basmati rice price
+              </Link>
+              .
               . Choosing between South Asian and Southeast Asian aromatic styles? See our{' '}
               <Link
                 to="/blog/basmati-vs-jasmine-rice"

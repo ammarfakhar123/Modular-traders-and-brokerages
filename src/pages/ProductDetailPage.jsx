@@ -18,28 +18,162 @@ import {
 import { useProductBySlug } from '@/repositories/productRepository';
 import { siteConfig } from '@/config/site';
 
-const FAQS_1121 = [
-  {
-    q: 'What is 1121 basmati rice?',
-    a: '1121 Basmati Rice (Kainat) is an extra-long grain aromatic Basmati grown in the fertile Himalayan-fed river basins of Punjab and upper Sindh. Each slender grain expands up to 2.5 times its raw length when cooked, without splitting or sticking.',
+const VARIETY_ENHANCEMENTS = {
+  '1121-basmati-rice': {
+    metaTitle: '1121 Basmati Rice Price & Specification | Pakistan Export',
+    metaDescription:
+      '1121 Basmati rice (Kainat) from Pakistan: 8.35 – 8.4 mm raw grain, 20 – 22 mm cooked. Specification, packaging and FOB or CIF quote.',
+    canonicalUrl: 'https://www.modularagro.com/products/1121-basmati-rice',
+    whatsappText:
+      'Hello%2C%20I%20would%20like%20a%20price%20quote%20for%201121%20Basmati%20rice%20(FOB%20%2F%20CIF)',
+    mainImageAlt:
+      '1121 Basmati rice from Pakistan: extra-long grain, 8.35 to 8.4 mm average length',
+    h1: '1121 Basmati Rice from Pakistan',
+    lengthPrefix: '1121 basmati rice length:',
+    logisticsH2: '1121 Basmati Rice Sourcing & Export Logistics from Pakistan',
+    tradeDeskH2: 'Request 1121 Basmati Rice Price: Commercial Export Quote',
+    dossierH2: 'What Is 1121 Basmati Rice? Extra-Long Grain Kainat Basmati',
+    processingH2: '1121 Basmati Rice Types: White (Raw), Sella and Steamed',
+    processingCards: {
+      white: '1121 White (Raw) Basmati Rice',
+      sella: '1121 Parboiled (Sella) Basmati Rice',
+      steamed: '1121 Steamed Basmati Rice',
+    },
+    formChoicePrefix: 'Learn how White, Steam and Sella rice are processed on our ',
+    specH2: '1121 Basmati Rice Specification: Export Quality Parameters & Lab Standards',
+    tolerancesH4: '1121 Basmati Rice Quality Tolerances',
+    pesticideH3: 'Pesticide-Washed & Residue-Tested 1121 Basmati Rice',
+    characteristicsH2: '1121 Basmati Rice Key Characteristics (Verified)',
+    targetMarketsH3: 'Suitable Target Buyers & Markets for 1121 Basmati Rice',
+    targetMarketsBody:
+      'GCC (Saudi Arabia, UAE, Qatar, Kuwait, Oman), United Kingdom, European Union, North America, and Specialty Banqueting.',
+    packagingH2: '1121 Basmati Rice Export Packaging Options: 1 kg to 50 kg and Private Label',
+    dispatchH3: '1121 Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)',
+    guideLink: {
+      prefix: 'New to 1121? Read our full explainer on grain meaning, length and forms: ',
+      to: '/blog/what-is-1121-basmati-rice',
+      label: 'What is 1121 Basmati rice?',
+    },
+    siblings: [
+      { to: '/products/super-kernel-basmati-rice', label: 'Super Kernel Basmati Rice' },
+      { to: '/products/basmati-1509-rice', label: 'Basmati 1509 Rice' },
+    ],
+    faqHeading: 'Frequently Asked Questions About 1121 Basmati Rice',
+    priceFaqQ: 'What is the price of 1121 basmati rice in Pakistan?',
+    faqs: [
+      {
+        q: 'What is 1121 basmati rice?',
+        a: '1121 Basmati Rice (Kainat) is an extra-long grain aromatic Basmati grown in the fertile Himalayan-fed river basins of Punjab and upper Sindh. Each slender grain expands up to 2.5 times its raw length when cooked, without splitting or sticking.',
+      },
+      {
+        q: 'What is the grain length of 1121 basmati rice?',
+        a: 'The raw grain averages 8.35 to 8.4 mm. After cooking it elongates to 20 to 22 mm.',
+      },
+      {
+        q: 'What are the 1121 basmati rice specifications?',
+        a: 'Average grain length 8.35 to 8.4 mm, moisture maximum 12.5%, broken ratio maximum 1.0% to 2.0%, purity 96% minimum, 100% optical Sortex clean, chalky grains under 2.0%, damaged or discoloured grains under 0.5% and no foreign matter.',
+      },
+      {
+        q: 'Is 1121 basmati rice available as sella and steamed rice?',
+        a: 'Yes. It is supplied as White (Raw), Parboiled (Golden and White or Creamy Sella) and Steamed rice.',
+      },
+      {
+        q: 'How is 1121 basmati rice packed for export?',
+        a: "In 1 kg, 2 kg, 5 kg and 10 kg retail pouches or non-woven zipper bags, in 20 kg, 25 kg, 40 kg and 50 kg PP or cotton sacks, or in custom private label packaging with the buyer's branding.",
+      },
+    ],
   },
-  {
-    q: 'What is the grain length of 1121 basmati rice?',
-    a: 'The raw grain averages 8.35 to 8.4 mm. After cooking it elongates to 20 to 22 mm.',
+  'super-kernel-basmati-rice': {
+    metaTitle: 'Super Kernel Basmati Rice Price & Specs | Pakistan Export',
+    metaDescription:
+      'Super Kernel Basmati rice from Pakistan: 7.2 – 7.4 mm slender, naturally aged grain. See specification, packaging and request an FOB or CIF export quote.',
+    canonicalUrl: 'https://www.modularagro.com/products/super-kernel-basmati-rice',
+    whatsappText:
+      'Hello%2C%20I%20would%20like%20a%20price%20quote%20for%20Super%20Kernel%20Basmati%20rice%20(FOB%20%2F%20CIF)',
+    mainImageAlt:
+      'Super Kernel Basmati rice from Pakistan: slender extra-long grain, 7.2 to 7.4 mm average length',
+    h1: 'Super Kernel Basmati Rice from Pakistan',
+    lengthPrefix: 'Super Kernel basmati rice length:',
+    logisticsH2: 'Super Kernel Basmati Rice Sourcing & Export Logistics from Pakistan',
+    tradeDeskH2: 'Request Super Kernel Basmati Rice Price: Commercial Export Quote',
+    dossierH2: "What Is Super Kernel Basmati Rice? Pakistan's Flagship Aromatic Basmati",
+    briefParagraph:
+      'In brief: Super Kernel Basmati Rice has a slender, needle-shaped uncooked kernel averaging 7.2 – 7.4 mm. It is naturally aged, available as White (Raw), Parboiled (Sella) and Steamed rice, and shipped from Karachi Port (KPT) and Port Muhammad Bin Qasim (PQ) on FOB or CIF terms.',
+    processingH2: 'Super Kernel Basmati Rice Types: White (Raw), Sella and Steamed',
+    processingCards: {
+      white: 'Super Kernel White (Raw) Basmati Rice',
+      sella: 'Super Kernel Parboiled (Sella) Basmati Rice',
+      steamed: 'Super Kernel Steamed Basmati Rice',
+    },
+    formChoicePrefix:
+      'Which form to choose: White (Raw) suits buyers who want authentic fragrance and traditional fluffy tenderness. Sella, in Golden or White/Creamy colour, suits buyers who need ultra-hard kernels that resist breakage during heavy cooking. Steamed suits buyers who want maximum post-cooking length, because the high-pressure steam curing before milling locks in the starch structure. Learn how each form is made on our ',
+    specH2: 'Super Kernel Basmati Rice Specification: Export Quality Parameters & Lab Standards',
+    specSentence:
+      'Super Kernel Basmati Rice is supplied at an average grain length of 7.2 – 7.4 mm, moisture of 12.0% maximum, a broken ratio of 1.5% to 2.0% maximum, and purity of 95% minimum, 100% optical Sortex clean, in a silky Sortex clean milling grade. The crop is naturally aged for 12 to 24 months, and fresh crop is also available.',
+    tolerancesH4: 'Super Kernel Basmati Rice Quality Tolerances',
+    pesticideH3: 'Pesticide-Washed & Residue-Tested Super Kernel Basmati Rice',
+    pesticideSummary:
+      'Each lot is 100% optical Sortex cleaned and residue-tested, with pre-shipment inspection listed through SGS or Bureau Veritas, alongside the pre-shipment quality testing our brokerage arranges.',
+    characteristicsH2: 'Super Kernel Basmati Rice Key Characteristics (Verified)',
+    originH2: "Super Kernel Basmati Rice Origin: Punjab's Kalar Basmati Belt",
+    originParagraph:
+      'Super Kernel Basmati Rice is sourced from the Punjab Kalar Basmati Belt of Pakistan, the historic Kalar basmati bowl nourished by glacier meltwaters. The rice undergoes natural curing and aging to lock in its distinct sweet floral aroma and signature slender elongation. Traditional controlled aging, naturally aged for 12 to 24 months, gives maximum elongation and fluffiness, and fresh crop is also available.',
+    targetMarketsH3: 'Suitable Target Buyers & Markets for Super Kernel Basmati Rice',
+    targetMarketsBody:
+      'Middle East, United Kingdom, European Union, Australia, North America, and Gourmet Foodservice.',
+    packagingH2: 'Super Kernel Basmati Rice Export Packaging Options: 1 kg to 50 kg and Private Label',
+    dispatchH3:
+      'Super Kernel Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)',
+    guideLink: {
+      prefix: 'See full pricing drivers and pack-size cost factors in our ',
+      to: '/blog/super-kernel-basmati-rice-price',
+      label: 'Super Kernel basmati rice price',
+      suffix: ' guide.',
+    },
+    siblingLead:
+      'Super Kernel averages 7.2 – 7.4 mm raw, while 1121 Basmati averages 8.35 – 8.4 mm and Super Basmati 7.0 – 7.2 mm. ',
+    siblings: [
+      { to: '/products/1121-basmati-rice', label: '1121 Basmati Rice' },
+      { to: '/products/super-basmati-rice', label: 'Super Basmati Rice' },
+    ],
+    howToBuyH2: 'How to Buy Super Kernel Basmati Rice from Pakistan',
+    howToBuyPrefix:
+      'Modular Traders and Brokerage connects international importers with licensed Basmati mills in Pakistan, with pre-shipment quality testing and FOB or CIF logistics. Send us the form, packaging, quantity and destination port for the Super Kernel Basmati Rice you need, and our Karachi trade desk will coordinate volumes, Incoterms and the supplier. For the full process, read our ',
+    howToBuyLinkLabel: 'step-by-step guide to importing rice from Pakistan',
+    faqHeading: 'Frequently Asked Questions About Super Kernel Basmati Rice',
+    priceFaqQ: 'What is the price of Super Kernel basmati rice from Pakistan?',
+    faqs: [
+      {
+        q: 'What is Super Kernel basmati rice?',
+        a: 'Super Kernel Basmati Rice is a premium aromatic Basmati from Pakistan, grown in the Kalar basmati belt of Punjab and naturally cured and aged to lock in its sweet floral aroma and slender elongation when cooked.',
+      },
+      {
+        q: 'What is the grain length of Super Kernel basmati rice?',
+        a: 'The uncooked kernel is slender and needle-shaped, averaging 7.2 to 7.4 mm.',
+      },
+      {
+        q: 'What are the Super Kernel basmati rice specifications?',
+        a: 'Average grain length 7.2 to 7.4 mm, moisture maximum 12.0%, broken ratio maximum 1.5% to 2.0%, purity 95% minimum, 100% optical Sortex clean, silky Sortex clean milling grade, naturally aged 12 to 24 months or fresh crop. Chalky grains are under 2.0%, damaged grains under 0.5% and foreign matter is nil.',
+      },
+      {
+        q: 'Is Super Kernel the same as 1121 basmati rice?',
+        a: 'No. They are separate Basmati grades. Super Kernel averages 7.2 to 7.4 mm raw and is known for its sweet floral aroma. 1121 averages 8.35 to 8.4 mm raw and is chosen for its cooking elongation.',
+      },
+      {
+        q: 'Is Super Kernel basmati rice available as sella and steamed rice?',
+        a: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+      },
+      {
+        q: 'How is Super Kernel basmati rice packed for export?',
+        a: 'In 1 kg, 2 kg, 5 kg and 10 kg retail packs, in 20 kg, 25 kg, 40 kg and 50 kg PP or cotton bags, or with private label branding, barcoding and multi-lingual prints.',
+      },
+    ],
+    trailingFaq: {
+      q: 'What is the minimum order for Super Kernel basmati rice?',
+      a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+    },
   },
-  {
-    q: 'What are the 1121 basmati rice specifications?',
-    a: 'Average grain length 8.35 to 8.4 mm, moisture maximum 12.5%, broken ratio maximum 1.0% to 2.0%, purity 96% minimum, 100% optical Sortex clean, chalky grains under 2.0%, damaged or discoloured grains under 0.5% and no foreign matter.',
-  },
-  {
-    q: 'Is 1121 basmati rice available as sella and steamed rice?',
-    a: 'Yes. It is supplied as White (Raw), Parboiled (Golden and White or Creamy Sella) and Steamed rice.',
-  },
-  {
-    q: 'How is 1121 basmati rice packed for export?',
-    a: "In 1 kg, 2 kg, 5 kg and 10 kg retail pouches or non-woven zipper bags, in 20 kg, 25 kg, 40 kg and 50 kg PP or cotton sacks, or in custom private label packaging with the buyer's branding.",
-  },
-];
+};
 
 const linkClass =
   'text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]';
@@ -47,21 +181,16 @@ const linkClass =
 export default function ProductDetailPage() {
   const { slug } = useParams();
   const { product, loading } = useProductBySlug(slug);
-  const is1121 = product?.slug === '1121-basmati-rice';
+  const enhancement = product ? VARIETY_ENHANCEMENTS[product.slug] : null;
 
   useEffect(() => {
     if (!product) return;
-    if (is1121) {
-      document.title = '1121 Basmati Rice Price & Specification | Pakistan Export';
+    if (enhancement) {
+      document.title = enhancement.metaTitle;
       const descEl = document.querySelector('meta[name="description"]');
-      if (descEl) {
-        descEl.setAttribute(
-          'content',
-          '1121 Basmati rice (Kainat) from Pakistan: 8.35 – 8.4 mm raw grain, 20 – 22 mm cooked. Specification, packaging and FOB or CIF quote.'
-        );
-      }
+      if (descEl) descEl.setAttribute('content', enhancement.metaDescription);
       const canonicalEl = document.querySelector('link[rel="canonical"]');
-      if (canonicalEl) canonicalEl.setAttribute('href', 'https://www.modularagro.com/products/1121-basmati-rice');
+      if (canonicalEl) canonicalEl.setAttribute('href', enhancement.canonicalUrl);
     } else {
       document.title = `${product.name} | Rice Sourcing from Pakistan | Modular Traders`;
       const descEl = document.querySelector('meta[name="description"]');
@@ -71,7 +200,7 @@ export default function ProductDetailPage() {
         canonicalEl.setAttribute('href', `https://www.modularagro.com/products/${product.slug}`);
       }
     }
-  }, [product, is1121]);
+  }, [product, enhancement]);
 
   if (loading) {
     return (
@@ -99,14 +228,12 @@ export default function ProductDetailPage() {
   }
 
   const quotePath = `/contact?product=${product.slug}`;
-  const whatsappUrl = is1121
-    ? `https://wa.me/${siteConfig.contact.phones.whatsappClean}?text=Hello%2C%20I%20would%20like%20a%20price%20quote%20for%201121%20Basmati%20rice%20(FOB%20%2F%20CIF)`
+  const whatsappUrl = enhancement
+    ? `https://wa.me/${siteConfig.contact.phones.whatsappClean}?text=${enhancement.whatsappText}`
     : `https://wa.me/${siteConfig.contact.phones.whatsappClean}?text=${encodeURIComponent(
         `Hello Modular Traders and Brokerage, I would like a price quote for ${product.name} (FOB / CIF).`
       )}`;
-  const mainImageAlt = is1121
-    ? '1121 Basmati rice from Pakistan: extra-long grain, 8.35 to 8.4 mm average length'
-    : product.imageAlt || product.name;
+  const mainImageAlt = enhancement ? enhancement.mainImageAlt : product.imageAlt || product.name;
 
   return (
     <div className="pt-20 sm:pt-24 pb-16 sm:pb-24 bg-[#FAF8F3] min-h-screen text-slate-800">
@@ -135,9 +262,9 @@ export default function ProductDetailPage() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {is1121 && (
+        {enhancement && (
           <h1 className="font-sans text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#072B1F] tracking-tight mb-5 sm:mb-6">
-            1121 Basmati Rice from Pakistan
+            {enhancement.h1}
           </h1>
         )}
 
@@ -170,8 +297,8 @@ export default function ProductDetailPage() {
                   <span>
                     {product.isService
                       ? 'Brokerage Hub: Karachi'
-                      : is1121
-                      ? `1121 basmati rice length: ${product.grainLength}`
+                      : enhancement
+                      ? `${enhancement.lengthPrefix} ${product.grainLength}`
                       : `Avg Grain: ${product.grainLength}`}
                   </span>
                   <span className="text-[#EADBBD] font-bold">Cultivating Trust</span>
@@ -184,9 +311,7 @@ export default function ProductDetailPage() {
               <h2 className="font-sans text-sm font-bold text-[#072B1F] uppercase tracking-wider border-b border-[#D5E5DC] pb-3 flex items-center gap-2">
                 <Compass className="w-4 h-4 text-[#155437]" />
                 <span>
-                  {is1121
-                    ? '1121 Basmati Rice Sourcing & Export Logistics from Pakistan'
-                    : 'Trade & Sourcing Logistics'}
+                  {enhancement ? enhancement.logisticsH2 : 'Trade & Sourcing Logistics'}
                 </span>
               </h2>
 
@@ -225,8 +350,8 @@ export default function ProductDetailPage() {
               <h2 className="font-sans text-xl font-bold text-white">
                 {product.isService
                   ? 'Discuss Sourcing & Brokerage'
-                  : is1121
-                  ? 'Request 1121 Basmati Rice Price: Commercial Export Quote'
+                  : enhancement
+                  ? enhancement.tradeDeskH2
                   : 'Request Commercial Export Quote'}
               </h2>
               <p className="text-xs text-slate-300 leading-relaxed font-sans">
@@ -264,9 +389,9 @@ export default function ProductDetailPage() {
               <span className="text-xs font-bold uppercase tracking-widest text-[#155437] block mb-2">
                 {product.category} &bull; Product Dossier
               </span>
-              {is1121 ? (
+              {enhancement ? (
                 <h2 className="font-sans text-xl sm:text-3xl font-extrabold text-[#072B1F] mb-3">
-                  What Is 1121 Basmati Rice? Extra-Long Grain Kainat Basmati
+                  {enhancement.dossierH2}
                 </h2>
               ) : (
                 <h1 className="font-sans text-2xl sm:text-4xl font-extrabold text-[#072B1F] mb-3">
@@ -276,6 +401,11 @@ export default function ProductDetailPage() {
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 font-sans">
                 {product.fullDescription}
               </p>
+              {enhancement?.briefParagraph && (
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-6 font-sans bg-[#FAF8F3] border border-[#D5E5DC] rounded-2xl p-4">
+                  {enhancement.briefParagraph}
+                </p>
+              )}
 
               {/* Tagline highlight */}
               <div className="p-4 rounded-2xl bg-[#FAF8F3] border border-[#EADBBD] text-xs text-[#072B1F] flex items-center gap-3">
@@ -289,9 +419,7 @@ export default function ProductDetailPage() {
               <div className="flex items-center gap-2 mb-3 pb-3 border-b border-[#D5E5DC]">
                 <Wheat className="w-5 h-5 text-[#155437]" />
                 <h2 className="font-sans text-lg font-bold text-[#072B1F]">
-                  {is1121
-                    ? '1121 Basmati Rice Types: White (Raw), Sella and Steamed'
-                    : 'Available Processing Types'}
+                  {enhancement ? enhancement.processingH2 : 'Available Processing Types'}
                 </h2>
               </div>
               <p className="text-xs text-slate-500 mb-4">
@@ -305,7 +433,7 @@ export default function ProductDetailPage() {
                       Raw Milled
                     </span>
                     <h3 className="font-sans text-sm font-bold text-[#072B1F] mb-1">
-                      {is1121 ? '1121 White (Raw) Basmati Rice' : 'White (Raw)'}
+                      {enhancement ? enhancement.processingCards.white : 'White (Raw)'}
                     </h3>
                     <p className="text-[11px] text-slate-600 leading-relaxed">
                       Naturally milled, silky polished white rice preserving authentic fragrance and traditional fluffy tenderness.
@@ -319,7 +447,7 @@ export default function ProductDetailPage() {
                       Hydro-Cured
                     </span>
                     <h3 className="font-sans text-sm font-bold text-[#072B1F] mb-1">
-                      {is1121 ? '1121 Parboiled (Sella) Basmati Rice' : 'Parboiled (Sella)'}
+                      {enhancement ? enhancement.processingCards.sella : 'Parboiled (Sella)'}
                     </h3>
                     <p className="text-[11px] text-slate-600 leading-relaxed">
                       Hydro-thermally steam-cured (Golden &amp; White/Creamy Sella) with ultra-hard kernels that resist breakage during heavy cooking.
@@ -333,7 +461,7 @@ export default function ProductDetailPage() {
                       Steam Cured
                     </span>
                     <h3 className="font-sans text-sm font-bold text-[#072B1F] mb-1">
-                      {is1121 ? '1121 Steamed Basmati Rice' : 'Steamed'}
+                      {enhancement ? enhancement.processingCards.steamed : 'Steamed'}
                     </h3>
                     <p className="text-[11px] text-slate-600 leading-relaxed">
                       High-pressure steam-cured before milling to lock in starch structure and deliver maximum post-cooking length.
@@ -342,9 +470,9 @@ export default function ProductDetailPage() {
                 </div>
               </div>
 
-              {is1121 && (
-                <p className="text-xs text-slate-600 mt-4">
-                  Learn how White, Steam and Sella rice are processed on our{' '}
+              {enhancement?.formChoicePrefix && (
+                <p className="text-xs text-slate-600 leading-relaxed mt-4">
+                  {enhancement.formChoicePrefix}
                   <Link to="/processing" className={linkClass}>
                     processing range page
                   </Link>
@@ -358,9 +486,7 @@ export default function ProductDetailPage() {
               <div className="flex items-center gap-2 mb-3 sm:mb-4 pb-2.5 sm:pb-3 border-b border-[#D5E5DC]">
                 <FileText className="w-5 h-5 text-[#155437]" />
                 <h2 className="font-sans text-base sm:text-lg font-bold text-[#072B1F]">
-                  {is1121
-                    ? '1121 Basmati Rice Specification: Export Quality Parameters & Lab Standards'
-                    : 'Export Quality Parameters & Lab Standards'}
+                  {enhancement ? enhancement.specH2 : 'Export Quality Parameters & Lab Standards'}
                 </h2>
               </div>
 
@@ -415,10 +541,16 @@ export default function ProductDetailPage() {
                 </table>
               </div>
 
+              {enhancement?.specSentence && (
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3 sm:mb-4">
+                  {enhancement.specSentence}
+                </p>
+              )}
+
               {product.exportQuality && (
                 <div className="p-3 sm:p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700">
                   <h4 className="text-slate-900 font-bold mb-0.5 sm:mb-1">
-                    {is1121 ? '1121 Basmati Rice Quality Tolerances' : 'Quality Tolerances:'}
+                    {enhancement ? enhancement.tolerancesH4 : 'Quality Tolerances:'}
                   </h4>
                   <span className="text-[11px] sm:text-xs">{product.exportQuality}</span>
                 </div>
@@ -430,8 +562,8 @@ export default function ProductDetailPage() {
               <div className="flex items-center gap-2.5">
                 <ShieldCheck className="w-6 h-6 text-[#155437]" />
                 <h3 className="font-sans text-lg font-bold text-[#072B1F]">
-                  {is1121
-                    ? 'Pesticide-Washed & Residue-Tested 1121 Basmati Rice'
+                  {enhancement
+                    ? enhancement.pesticideH3
                     : 'Pesticide-Washed & Residue-Tested Processing'}
                 </h3>
               </div>
@@ -447,7 +579,7 @@ export default function ProductDetailPage() {
                 </span>
                 <span className="px-3 py-1 rounded-full bg-white border border-[#BDE3CF] shadow-2xs">
                   &bull; EU / GCC / FDA{' '}
-                  {is1121 ? (
+                  {enhancement ? (
                     <a
                       href="https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en"
                       target="_blank"
@@ -465,6 +597,12 @@ export default function ProductDetailPage() {
                   &bull; Pre-Shipment Inspection (SGS / Bureau Veritas)
                 </span>
               </div>
+
+              {enhancement?.pesticideSummary && (
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pt-1">
+                  {enhancement.pesticideSummary}
+                </p>
+              )}
             </div>
 
             {/* Key Verified Characteristics */}
@@ -473,9 +611,7 @@ export default function ProductDetailPage() {
                 <div className="flex items-center gap-2 mb-4 pb-3 border-b border-[#D5E5DC]">
                   <ShieldCheck className="w-5 h-5 text-[#155437]" />
                   <h2 className="font-sans text-lg font-bold text-[#072B1F]">
-                    {is1121
-                      ? '1121 Basmati Rice Key Characteristics (Verified)'
-                      : 'Key Characteristics (Verified)'}
+                    {enhancement ? enhancement.characteristicsH2 : 'Key Characteristics (Verified)'}
                   </h2>
                 </div>
 
@@ -489,13 +625,24 @@ export default function ProductDetailPage() {
                 </div>
               </div>
 
-              {is1121 && (
+              {enhancement?.originH2 && (
+                <div className="pt-4 border-t border-[#D5E5DC] space-y-1.5">
+                  <h2 className="font-sans text-base sm:text-lg font-bold text-[#072B1F]">
+                    {enhancement.originH2}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {enhancement.originParagraph}
+                  </p>
+                </div>
+              )}
+
+              {enhancement && (
                 <div className="pt-4 border-t border-[#D5E5DC] space-y-1.5">
                   <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F]">
-                    Suitable Target Buyers &amp; Markets for 1121 Basmati Rice
+                    {enhancement.targetMarketsH3}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    GCC (Saudi Arabia, UAE, Qatar, Kuwait, Oman), United Kingdom, European Union, North America, and Specialty Banqueting.
+                    {enhancement.targetMarketsBody}
                   </p>
                 </div>
               )}
@@ -508,8 +655,8 @@ export default function ProductDetailPage() {
                 <h2 className="font-sans text-lg font-bold text-[#072B1F]">
                   {product.isService
                     ? 'Trade Coordination Formats'
-                    : is1121
-                    ? '1121 Basmati Rice Export Packaging Options: 1 kg to 50 kg and Private Label'
+                    : enhancement
+                    ? enhancement.packagingH2
                     : 'Export Packaging Options'}
                 </h2>
               </div>
@@ -530,14 +677,12 @@ export default function ProductDetailPage() {
                 <Globe2 className="w-5 h-5 text-[#155437] flex-shrink-0 mt-0.5" />
                 <div>
                   <h3 className="font-bold block mb-0.5">
-                    {is1121
-                      ? '1121 Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)'
-                      : 'International Export Dispatch:'}
+                    {enhancement ? enhancement.dispatchH3 : 'International Export Dispatch:'}
                   </h3>
                   <p className="text-slate-700">
                     Shipments coordinated directly from Karachi Port (KPT) and Port Muhammad Bin Qasim (PQ) under
                     transparent commercial terms (
-                    {is1121 ? (
+                    {enhancement ? (
                       <a
                         href="https://iccwbo.org/business-solutions/incoterms-rules/"
                         target="_blank"
@@ -555,7 +700,7 @@ export default function ProductDetailPage() {
               </div>
             </div>
 
-            {(product.slug === '1121-basmati-rice' || product.slug === 'super-kernel-basmati-rice') && (
+            {enhancement && (
               <div className="bg-[#FAF8F3] rounded-3xl p-5 sm:p-6 border border-[#E5D3A8] space-y-3">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="text-xs sm:text-sm text-slate-700">
@@ -571,45 +716,61 @@ export default function ProductDetailPage() {
                   </Link>
                 </div>
 
-                {is1121 && (
-                  <div className="pt-3 border-t border-[#E5D3A8]/60 text-xs sm:text-sm text-slate-700 space-y-2">
+                <div className="pt-3 border-t border-[#E5D3A8]/60 text-xs sm:text-sm text-slate-700 space-y-2">
+                  {enhancement.guideLink && (
                     <p>
-                      New to 1121? Read our full explainer on grain meaning, length and forms:{' '}
+                      {enhancement.guideLink.prefix}
                       <Link
-                        to="/blog/what-is-1121-basmati-rice"
+                        to={enhancement.guideLink.to}
                         className="font-bold text-[#155437] hover:text-[#072B1F] underline decoration-[#CFA744] underline-offset-4"
                       >
-                        What is 1121 Basmati rice?
+                        {enhancement.guideLink.label}
                       </Link>
+                      {enhancement.guideLink.suffix || ''}
                     </p>
-                    <p>
-                      Also compare{' '}
-                      <Link to="/products/super-kernel-basmati-rice" className={linkClass}>
-                        Super Kernel Basmati Rice
-                      </Link>{' '}
-                      and{' '}
-                      <Link to="/products/basmati-1509-rice" className={linkClass}>
-                        Basmati 1509 Rice
-                      </Link>
-                      , or see all{' '}
-                      <Link to="/products" className={linkClass}>
-                        12 rice varieties
-                      </Link>
-                      .
-                    </p>
-                  </div>
-                )}
+                  )}
+                  <p>
+                    {enhancement.siblingLead || 'Also compare '}
+                    <Link to={enhancement.siblings[0].to} className={linkClass}>
+                      {enhancement.siblings[0].label}
+                    </Link>
+                    {enhancement.siblingLead ? ', ' : ' and '}
+                    <Link to={enhancement.siblings[1].to} className={linkClass}>
+                      {enhancement.siblings[1].label}
+                    </Link>
+                    {enhancement.siblingLead ? ' or all ' : ', or see all '}
+                    <Link to="/products" className={linkClass}>
+                      12 rice varieties
+                    </Link>
+                    .
+                  </p>
+                </div>
               </div>
             )}
 
-            {is1121 && (
+            {enhancement?.howToBuyH2 && (
+              <section className="bg-white rounded-3xl p-6 sm:p-8 border border-[#D5E5DC] shadow-sm space-y-3">
+                <h2 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
+                  {enhancement.howToBuyH2}
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  {enhancement.howToBuyPrefix}
+                  <Link to="/blog/how-to-import-rice-from-pakistan" className={linkClass}>
+                    {enhancement.howToBuyLinkLabel}
+                  </Link>
+                  .
+                </p>
+              </section>
+            )}
+
+            {enhancement && (
               <section className="bg-white rounded-3xl p-6 sm:p-8 border border-[#D5E5DC] shadow-sm space-y-5">
                 <h2 className="font-sans text-lg sm:text-xl font-bold text-[#072B1F]">
-                  Frequently Asked Questions About 1121 Basmati Rice
+                  {enhancement.faqHeading}
                 </h2>
 
                 <div className="space-y-4">
-                  {FAQS_1121.map((faq) => (
+                  {enhancement.faqs.map((faq) => (
                     <div
                       key={faq.q}
                       className="bg-[#FAF8F3] rounded-2xl border border-[#D5E5DC] p-4 sm:p-5 space-y-1.5"
@@ -623,7 +784,7 @@ export default function ProductDetailPage() {
 
                   <div className="bg-[#FAF8F3] rounded-2xl border border-[#D5E5DC] p-4 sm:p-5 space-y-1.5">
                     <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F]">
-                      What is the price of 1121 basmati rice in Pakistan?
+                      {enhancement.priceFaqQ}
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                       The export price depends on the processing form, packaging, quantity and trade terms (FOB or
@@ -643,6 +804,17 @@ export default function ProductDetailPage() {
                       and our trade desk will reply with a quote.
                     </p>
                   </div>
+
+                  {enhancement.trailingFaq && (
+                    <div className="bg-[#FAF8F3] rounded-2xl border border-[#D5E5DC] p-4 sm:p-5 space-y-1.5">
+                      <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F]">
+                        {enhancement.trailingFaq.q}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        {enhancement.trailingFaq.a}
+                      </p>
+                    </div>
+                  )}
                 </div>
               </section>
             )}
