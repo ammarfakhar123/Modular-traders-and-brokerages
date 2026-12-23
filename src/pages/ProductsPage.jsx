@@ -394,6 +394,13 @@ export default function ProductsPage({ onOpenQuoteWithProduct }) {
             >
               guide to importing rice from Pakistan
             </Link>
+            , or compare Pakistani grades in our guide on{' '}
+            <Link
+              to="/blog/which-basmati-rice-is-best"
+              className="text-[#155437] font-semibold underline decoration-[#CFA744]/60 underline-offset-4 hover:text-[#072B1F] transition-colors"
+            >
+              which Basmati rice is best
+            </Link>
             .
           </p>
         </div>

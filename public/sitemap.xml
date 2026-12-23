@@ -93,6 +93,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://www.modularagro.com/blog/which-basmati-rice-is-best</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 
   <!-- 12 Verified Pakistani Rice Products -->
   <url>
@@ -115,7 +121,7 @@
   </url>
   <url>
     <loc>https://www.modularagro.com/products/pk-385-basmati-rice</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

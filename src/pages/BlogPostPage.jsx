@@ -31,6 +31,7 @@ import BasmatiOriginArticle from '@/pages/BasmatiOriginArticle';
 import Basmati1121Article from '@/pages/Basmati1121Article';
 import SuperKernelPriceArticle from '@/pages/SuperKernelPriceArticle';
 import SuperBasmatiComparisonArticle from '@/pages/SuperBasmatiComparisonArticle';
+import WhichBasmatiRiceIsBestArticle from '@/pages/WhichBasmatiRiceIsBestArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -89,6 +90,10 @@ export default function BlogPostPage({ onOpenQuote }) {
 
   if (post.slug === 'super-basmati-rice-vs-basmati-rice') {
     return <SuperBasmatiComparisonArticle post={post} />;
+  }
+
+  if (post.slug === 'which-basmati-rice-is-best') {
+    return <WhichBasmatiRiceIsBestArticle post={post} />;
   }
 
   return (

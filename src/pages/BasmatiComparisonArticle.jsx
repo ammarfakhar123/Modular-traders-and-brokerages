@@ -296,6 +296,10 @@ export default function BasmatiComparisonArticle({ post }) {
                         <Link to="/products/super-basmati-rice" className={linkClass}>
                           {row.grade}
                         </Link>
+                      ) : row.grade === 'PK-385' ? (
+                        <Link to="/products/pk-385-basmati-rice" className={linkClass}>
+                          {row.grade}
+                        </Link>
                       ) : (
                         row.grade
                       )}
@@ -332,6 +336,10 @@ export default function BasmatiComparisonArticle({ post }) {
             or compare{' '}
             <Link to="/blog/super-basmati-rice-vs-basmati-rice" className={linkClass}>
               Super Basmati vs Basmati rice
+            </Link>
+            , or read our guide on{' '}
+            <Link to="/blog/which-basmati-rice-is-best" className={linkClass}>
+              which Basmati rice is best
             </Link>
             .
           </p>

@@ -57,6 +57,7 @@ const VARIETY_ENHANCEMENTS = {
     siblings: [
       { to: '/products/super-kernel-basmati-rice', label: 'Super Kernel Basmati Rice' },
       { to: '/products/super-basmati-rice', label: 'Super Basmati Rice' },
+      { to: '/products/pk-385-basmati-rice', label: 'PK-385 Basmati Rice' },
       { to: '/products/basmati-1509-rice', label: 'Basmati 1509 Rice' },
     ],
     faqHeading: 'Frequently Asked Questions About 1121 Basmati Rice',
@@ -144,6 +145,7 @@ const VARIETY_ENHANCEMENTS = {
     siblings: [
       { to: '/products/1121-basmati-rice', label: '1121 Basmati Rice' },
       { to: '/products/super-basmati-rice', label: 'Super Basmati Rice' },
+      { to: '/products/pk-385-basmati-rice', label: 'PK-385 Basmati Rice' },
     ],
     howToBuyH2: 'How to Buy Super Kernel Basmati Rice from Pakistan',
     howToBuyPrefix:
@@ -275,6 +277,112 @@ const VARIETY_ENHANCEMENTS = {
     ],
     trailingFaq: {
       q: 'What is the minimum order for Super Basmati rice?',
+      a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+    },
+  },
+  'pk-385-basmati-rice': {
+    metaTitle: 'PK-385 Basmati Rice Price & Specs | Pakistan Export',
+    metaDescription:
+      'PK-385 Basmati rice from Pakistan: 6.8 – 7.0 mm classic Punjab grain that resists breaking. See specification, packaging and request an FOB or CIF quote.',
+    canonicalUrl: 'https://www.modularagro.com/products/pk-385-basmati-rice',
+    whatsappText:
+      'Hello%2C%20I%20would%20like%20a%20price%20quote%20for%20PK-385%20Basmati%20rice%20(FOB%20%2F%20CIF)',
+    mainImageAlt:
+      'PK-385 Basmati rice from Pakistan: classic Punjab Basmati, 6.8 to 7.0 mm average length',
+    h1: 'PK-385 Basmati Rice from Pakistan',
+    lengthPrefix: 'PK-385 basmati rice length:',
+    logisticsH2: 'PK-385 Basmati Rice Sourcing & Export Logistics from Pakistan',
+    tradeDeskH2: 'Request PK-385 Basmati Rice Price: Commercial Export Quote',
+    dossierH2: 'What Is PK-385 Basmati Rice? Classic Punjab Basmati for Heavy Cooking',
+    briefParagraph:
+      'In brief: PK-385 Basmati Rice, also written PK 385 and known as Basmati 385, is a classic Punjab Basmati averaging 6.8 – 7.0 mm raw. It is supplied as White (Raw), Parboiled (Sella) and Steamed rice, and shipped from Karachi Port (KPT) and Port Muhammad Bin Qasim (PQ) on FOB or CIF terms.',
+    processingH2: 'PK-385 Basmati Rice Types: White (Raw), Sella and Steamed',
+    processingCards: {
+      white: 'PK-385 White (Raw) Basmati Rice',
+      sella: 'PK-385 Parboiled (Sella) Basmati Rice',
+      steamed: 'PK-385 Steamed Basmati Rice',
+    },
+    formChoicePrefix:
+      'Which form to choose: White (Raw) suits buyers who want authentic fragrance and traditional fluffy tenderness. Sella, in Golden or White/Creamy colour, suits buyers who need ultra-hard kernels that resist breakage during heavy cooking, which fits the hearty grain body of PK-385. Steamed suits buyers who want maximum post-cooking length, because the high-pressure steam curing before milling locks in the starch structure. Learn how each form is made on our ',
+    specH2: 'PK-385 Basmati Rice Specification: Export Quality Parameters & Lab Standards',
+    specSentence:
+      'PK-385 Basmati Rice is supplied at an average grain length of 6.8 – 7.0 mm, moisture of 12.5% maximum, a broken ratio of 2.0% maximum and purity of 95% minimum, in a silky Sortex clean milling grade, from the 2025 / 2026 harvest.',
+    tolerancesH4: 'PK-385 Basmati Rice Quality Tolerances',
+    pesticideH3: 'Pesticide-Washed & Residue-Tested PK-385 Basmati Rice',
+    pesticideSummary:
+      'Each lot is multi-stage Sortex cleaned and residue-tested, with pre-shipment inspection listed through SGS or Bureau Veritas, alongside the pre-shipment quality testing our brokerage arranges.',
+    characteristicsH2: 'PK-385 Basmati Rice Key Characteristics (Verified)',
+    whyBuyersH2: 'Why Buyers Choose PK-385 Basmati Rice',
+    whyBuyersParagraph:
+      'PK-385 Basmati Rice is widely favored by restaurant chains, caterers and bulk retail packers. Its hearty grain body maintains its structure under heavy steam cooking and resists breaking during prolonged cooking, and it offers cost-effective premium aromatic sourcing for buyers who need volume without giving up the Basmati fragrance.',
+    originH2: 'PK-385 Basmati Rice Origin: Punjab, Pakistan',
+    originBeforeTdap:
+      "PK-385 Basmati Rice is sourced from the Punjab agricultural belts of Pakistan, where it is cultivated in the fertile soils of Punjab. It is a historic Punjab aromatic strain and one of the foundational commercial Basmati strains of Pakistan. Pakistan's official Basmati variety list, published by ",
+    originAfterTdap:
+      ', records it as Basmati 385, approved in 1985 and developed by the Rice Research Institute, Kala Shah Kaku.',
+    packagingH2: 'PK-385 Basmati Rice Export Packaging Options: 10 kg to 50 kg Sacks and Private Label',
+    dispatchH3: 'PK-385 Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)',
+    compareHeadingH3: 'Comparing Basmati Grades?',
+    siblingLead: 'PK-385 averages 6.8 – 7.0 mm raw. Compare ',
+    siblings: [
+      { to: '/products/super-basmati-rice', label: 'Super Basmati Rice', note: ' (7.0 – 7.2 mm)' },
+      { to: '/products/super-kernel-basmati-rice', label: 'Super Kernel Basmati Rice', note: ' (7.2 – 7.4 mm)' },
+      { to: '/products/1121-basmati-rice', label: '1121 Basmati Rice', note: ' (8.35 – 8.4 mm)' },
+    ],
+    guideLinks: [
+      {
+        prefix: 'To see how Basmati compares with non-Basmati rice, read our guide to the ',
+        to: '/blog/super-basmati-rice-vs-basmati-rice',
+        label: 'difference between Super Basmati and Basmati rice',
+        suffix: ', or see ',
+      },
+      {
+        prefix: '',
+        to: '/blog/which-basmati-rice-is-best',
+        label: 'which Basmati rice is best',
+        suffix: '.',
+      },
+    ],
+    howToBuyH2: 'How to Buy PK-385 Basmati Rice from Pakistan',
+    howToBuyPrefix:
+      'Modular Traders and Brokerage connects international importers with licensed Basmati mills in Pakistan, with pre-shipment quality testing and FOB or CIF logistics. Send us the form, packaging, quantity and destination port for the PK-385 Basmati Rice you need, and our Karachi trade desk will coordinate volumes, Incoterms and the supplier. To understand what shapes a quote, read ',
+    howToBuyPriceLinkLabel: 'what sets the export price',
+    howToBuyMiddle: ', and for the full process read our step-by-step ',
+    howToBuyLinkLabel: 'guide to importing rice from Pakistan',
+    faqHeading: 'Frequently Asked Questions About PK-385 Basmati Rice',
+    priceFaqQ: 'What is the price of PK-385 basmati rice from Pakistan?',
+    faqs: [
+      {
+        q: 'What is PK-385 basmati rice?',
+        a: 'PK-385 Basmati Rice, also written PK 385 and known as Basmati 385, is a classic Punjab Basmati from Pakistan. It is one of the foundational commercial Basmati strains of Pakistan, with a pronounced aromatic profile and a hearty kernel that resists breaking during prolonged cooking.',
+      },
+      {
+        q: 'What is the grain length of PK-385 basmati rice?',
+        a: 'The raw grain averages 6.8 to 7.0 mm.',
+      },
+      {
+        q: 'What are the PK-385 basmati rice specifications?',
+        a: 'Average grain length 6.8 to 7.0 mm, moisture maximum 12.5%, broken ratio maximum 2.0%, purity 95% minimum, silky Sortex clean milling grade. Chalky grains are under 2.5% and damaged grains under 0.5%.',
+      },
+      {
+        q: 'Which basmati rice is best for heavy cooking?',
+        a: 'PK-385 is chosen for heavy cooking because its hearty grain body maintains its structure under heavy steam cooking. Sella (parboiled) adds ultra-hard kernels that resist breakage. For a longer grain, see Super Kernel (7.2 to 7.4 mm) or 1121 (8.35 to 8.4 mm).',
+      },
+      {
+        q: 'What is the difference between basmati rice and normal rice?',
+        a: 'On our list of Pakistani export varieties, Basmati varieties average 6.8 to 8.4 mm raw and are the aromatic range, while the non-Basmati long grain varieties average 6.0 to 6.8 mm. PK-385 is the shortest of our Basmati grades at 6.8 to 7.0 mm.',
+      },
+      {
+        q: 'Is PK-385 available as sella and steamed rice?',
+        a: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+      },
+      {
+        q: 'How is PK-385 basmati rice packed for export?',
+        a: 'In 10 kg, 20 kg, 25 kg and 50 kg PP or jute sacks, or with private label branding and bulk packaging.',
+      },
+    ],
+    trailingFaq: {
+      q: 'What is the minimum order for PK-385 basmati rice?',
       a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
     },
   },
@@ -730,13 +838,39 @@ export default function ProductDetailPage() {
                 </div>
               </div>
 
+              {enhancement?.whyBuyersH2 && (
+                <div className="pt-4 border-t border-[#D5E5DC] space-y-1.5">
+                  <h2 className="font-sans text-base sm:text-lg font-bold text-[#072B1F]">
+                    {enhancement.whyBuyersH2}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {enhancement.whyBuyersParagraph}
+                  </p>
+                </div>
+              )}
+
               {enhancement?.originH2 && (
                 <div className="pt-4 border-t border-[#D5E5DC] space-y-1.5">
                   <h2 className="font-sans text-base sm:text-lg font-bold text-[#072B1F]">
                     {enhancement.originH2}
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {enhancement.originParagraph}
+                    {enhancement.originBeforeTdap ? (
+                      <>
+                        {enhancement.originBeforeTdap}
+                        <a
+                          href="https://tdap.gov.pk/wp-content/uploads/2024/03/Final-Book-of-sepecification-of-Basmati-Rice.pdf"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          TDAP
+                        </a>
+                        {enhancement.originAfterTdap}
+                      </>
+                    ) : (
+                      enhancement.originParagraph
+                    )}
                   </p>
                 </div>
               )}
@@ -886,6 +1020,14 @@ export default function ProductDetailPage() {
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                   {enhancement.howToBuyPrefix}
+                  {enhancement.howToBuyPriceLinkLabel && (
+                    <>
+                      <Link to="/blog/super-kernel-basmati-rice-price" className={linkClass}>
+                        {enhancement.howToBuyPriceLinkLabel}
+                      </Link>
+                      {enhancement.howToBuyMiddle}
+                    </>
+                  )}
                   <Link to="/blog/how-to-import-rice-from-pakistan" className={linkClass}>
                     {enhancement.howToBuyLinkLabel}
                   </Link>

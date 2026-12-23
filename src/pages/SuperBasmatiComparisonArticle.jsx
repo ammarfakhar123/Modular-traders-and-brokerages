@@ -240,7 +240,11 @@ export default function SuperBasmatiComparisonArticle({ post }) {
             <Link to="/blog/super-kernel-vs-1121-basmati-rice" className={linkClass}>
               Super Kernel vs 1121 Basmati
             </Link>{' '}
-            compares the two longer grades in detail.
+            compares the two longer grades in detail, and our guide on{' '}
+            <Link to="/blog/which-basmati-rice-is-best" className={linkClass}>
+              which Basmati rice is best
+            </Link>{' '}
+            compares all eight Pakistani Basmati grades side by side.
           </p>
         </section>
 

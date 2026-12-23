@@ -165,7 +165,8 @@ export function getPrerenderRoutes() {
       post.slug === 'is-basmati-rice-indian-or-pakistani' ||
       post.slug === 'what-is-1121-basmati-rice' ||
       post.slug === 'super-kernel-basmati-rice-price' ||
-      post.slug === 'super-basmati-rice-vs-basmati-rice'
+      post.slug === 'super-basmati-rice-vs-basmati-rice' ||
+      post.slug === 'which-basmati-rice-is-best'
     ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',
@@ -628,6 +629,146 @@ export function getPrerenderRoutes() {
                   {
                     '@type': 'Question',
                     name: 'What is the minimum order for Super Basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+                    },
+                  },
+                ],
+              },
+            ],
+          },
+        };
+      }
+
+      if (p.slug === 'pk-385-basmati-rice') {
+        const canonical = 'https://www.modularagro.com/products/pk-385-basmati-rice';
+        const title = 'PK-385 Basmati Rice Price & Specs | Pakistan Export';
+        const description =
+          'PK-385 Basmati rice from Pakistan: 6.8 – 7.0 mm classic Punjab grain that resists breaking. See specification, packaging and request an FOB or CIF quote.';
+        return {
+          path: `/products/${p.slug}`,
+          title,
+          description,
+          canonical,
+          ogType: 'website',
+          ogImage: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+          schema: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://www.modularagro.com/',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Products',
+                    item: 'https://www.modularagro.com/products',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: 'PK-385 Basmati Rice',
+                    item: canonical,
+                  },
+                ],
+              },
+              {
+                '@type': 'Product',
+                '@id': `${canonical}#product`,
+                name: 'PK-385 Basmati Rice',
+                url: canonical,
+                image: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+                category: 'Basmati Rice',
+                description:
+                  'PK-385 Basmati Rice from Pakistan: classic Punjab Basmati averaging 6.8 to 7.0 mm, with a hearty kernel that resists breaking during prolonged cooking. Supplied as White (Raw), Parboiled (Sella) and Steamed rice, FOB or CIF.',
+                countryOfOrigin: {
+                  '@type': 'Country',
+                  name: 'Pakistan',
+                },
+                additionalProperty: [
+                  { '@type': 'PropertyValue', name: 'Average raw grain length', value: '6.8 - 7.0 mm' },
+                  { '@type': 'PropertyValue', name: 'Moisture content', value: 'Max 12.5%' },
+                  { '@type': 'PropertyValue', name: 'Broken ratio', value: 'Max 2.0%' },
+                  { '@type': 'PropertyValue', name: 'Purity', value: '95% minimum' },
+                ],
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'What is PK-385 basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'PK-385 Basmati Rice, also written PK 385 and known as Basmati 385, is a classic Punjab Basmati from Pakistan. It is one of the foundational commercial Basmati strains of Pakistan, with a pronounced aromatic profile and a hearty kernel that resists breaking during prolonged cooking.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the grain length of PK-385 basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The raw grain averages 6.8 to 7.0 mm.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What are the PK-385 basmati rice specifications?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Average grain length 6.8 to 7.0 mm, moisture maximum 12.5%, broken ratio maximum 2.0%, purity 95% minimum, silky Sortex clean milling grade. Chalky grains are under 2.5% and damaged grains under 0.5%.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Which basmati rice is best for heavy cooking?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'PK-385 is chosen for heavy cooking because its hearty grain body maintains its structure under heavy steam cooking. Sella (parboiled) adds ultra-hard kernels that resist breakage. For a longer grain, see Super Kernel (7.2 to 7.4 mm) or 1121 (8.35 to 8.4 mm).',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the difference between basmati rice and normal rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'On our list of Pakistani export varieties, Basmati varieties average 6.8 to 8.4 mm raw and are the aromatic range, while the non-Basmati long grain varieties average 6.0 to 6.8 mm. PK-385 is the shortest of our Basmati grades at 6.8 to 7.0 mm.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is PK-385 available as sella and steamed rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'How is PK-385 basmati rice packed for export?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'In 10 kg, 20 kg, 25 kg and 50 kg PP or jute sacks, or with private label branding and bulk packaging.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the price of PK-385 basmati rice from Pakistan?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The export price depends on the processing form, packaging, quantity and trade terms (FOB or CIF). Send your requirement through the quote form or WhatsApp and our trade desk will reply with a quote.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the minimum order for PK-385 basmati rice?',
                     acceptedAnswer: {
                       '@type': 'Answer',
                       text: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',

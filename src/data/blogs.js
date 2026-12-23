@@ -678,6 +678,64 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-10',
+    series: 'Blog Series 10',
+    slug: 'which-basmati-rice-is-best',
+    url: '/blog/which-basmati-rice-is-best',
+    title: 'Which Basmati Rice Is Best? Pakistani Grades Compared',
+    subtitle:
+      'Compare Pakistani Basmati grades by grain length, aroma, cooking resilience and form to choose the right grade for your market.',
+    metaTitle: 'Which Basmati Rice Is Best? Pakistani Grades Compared',
+    metaDescription:
+      'Which Basmati rice is best? Compare Pakistani grades by grain length, aroma, cooking resilience and form, and choose the right one for your market.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/which-basmati-rice-is-best.jpg',
+    primaryKeyword: 'Which Basmati Rice Is Best',
+    keywords: [
+      'which basmati rice is best',
+      'best basmati rice in Pakistan',
+      'Pakistani basmati grades compared',
+      'PK-385 vs Super Basmati vs Super Kernel vs 1121',
+      'White Sella Steamed basmati',
+    ],
+    excerpt:
+      'Which Basmati rice is best? Compare Pakistani grades by grain length, aroma, cooking resilience and form, and choose the right one for your market.',
+    audience: 'Rice importers, restaurant chains, caterers and bulk retail packers',
+    readTime: '6 min read',
+    publishedAt: '2026-12-23',
+    publishedDisplay: 'December 23, 2026',
+    updatedDisplay: 'December 23, 2026',
+    category: 'Buyer Guide',
+    coverImage: '/images/blog/which-basmati-rice-is-best.jpg',
+    coverAlt: 'Pakistani Basmati rice grades compared: PK-385, Super Basmati, Super Kernel and 1121',
+    faqs: [
+      {
+        q: 'Which type of Basmati rice is best?',
+        a: 'It depends on the use. PK-385 is chosen for heavy cooking and bulk catering, Super Basmati and Super Kernel for aroma and tenderness, and 1121 and 1509 for extra-long grain.',
+      },
+      {
+        q: 'Which is the best Basmati rice in Pakistan?',
+        a: 'Pakistan grows several Basmati grades, and the best one depends on your market and use. The grades on our export list range from PK-385 at 6.8 to 7.0 mm to 1121 at 8.35 to 8.4 mm raw.',
+      },
+      {
+        q: 'How do I choose Basmati rice?',
+        a: 'Choose the grade by use (resilience, aroma or length), choose the form (White, Sella or Steamed), then compare quotes on the same specification: grain length, moisture, broken ratio, purity and crop year.',
+      },
+      {
+        q: 'Which Basmati rice is best for restaurants and catering?',
+        a: 'PK-385 is widely favored by restaurant chains, caterers and bulk retail packers because its hearty grain body maintains its structure under heavy steam cooking. Sella adds ultra-hard kernels that resist breakage.',
+      },
+      {
+        q: 'Is a longer grain better?',
+        a: 'Not automatically. 1121 is chosen for elongation, Super Kernel and Super Basmati for aroma and tenderness, and PK-385 for resilience.',
+      },
+      {
+        q: 'What is the minimum order for Basmati rice from Pakistan?',
+        a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {
