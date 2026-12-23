@@ -119,7 +119,14 @@ export default function ImportGuideArticle({ post }) {
               >
                 Super Kernel
               </Link>
-              , Super Basmati, PK-385, PK-515, 1692, 1718 and 1509. If you are deciding between the two flagship export grades, read our comparison guide:{' '}
+              ,{' '}
+              <Link
+                to="/products/super-basmati-rice"
+                className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"
+              >
+                Super Basmati
+              </Link>
+              , PK-385, PK-515, 1692, 1718 and 1509. If you are deciding between the two flagship export grades, read our comparison guide:{' '}
               <Link
                 to="/blog/super-kernel-vs-1121-basmati-rice"
                 className="text-[#155437] font-semibold underline decoration-[#B8860B] underline-offset-4 hover:text-[#072B1F]"

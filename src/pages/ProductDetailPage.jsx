@@ -56,6 +56,7 @@ const VARIETY_ENHANCEMENTS = {
     },
     siblings: [
       { to: '/products/super-kernel-basmati-rice', label: 'Super Kernel Basmati Rice' },
+      { to: '/products/super-basmati-rice', label: 'Super Basmati Rice' },
       { to: '/products/basmati-1509-rice', label: 'Basmati 1509 Rice' },
     ],
     faqHeading: 'Frequently Asked Questions About 1121 Basmati Rice',
@@ -124,14 +125,22 @@ const VARIETY_ENHANCEMENTS = {
     packagingH2: 'Super Kernel Basmati Rice Export Packaging Options: 1 kg to 50 kg and Private Label',
     dispatchH3:
       'Super Kernel Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)',
-    guideLink: {
-      prefix: 'See full pricing drivers and pack-size cost factors in our ',
-      to: '/blog/super-kernel-basmati-rice-price',
-      label: 'Super Kernel basmati rice price',
-      suffix: ' guide.',
-    },
+    guideLinks: [
+      {
+        prefix: 'See full pricing drivers and pack-size cost factors in our ',
+        to: '/blog/super-kernel-basmati-rice-price',
+        label: 'Super Kernel basmati rice price',
+        suffix: ' guide, or read ',
+      },
+      {
+        prefix: '',
+        to: '/blog/super-basmati-rice-vs-basmati-rice',
+        label: 'Super Basmati vs Basmati rice',
+        suffix: '.',
+      },
+    ],
     siblingLead:
-      'Super Kernel averages 7.2 – 7.4 mm raw, while 1121 Basmati averages 8.35 – 8.4 mm and Super Basmati 7.0 – 7.2 mm. ',
+      'Super Kernel averages 7.2 – 7.4 mm raw, while 1121 Basmati averages 8.35 – 8.4 mm and Super Basmati 7.0 – 7.2 mm. Compare ',
     siblings: [
       { to: '/products/1121-basmati-rice', label: '1121 Basmati Rice' },
       { to: '/products/super-basmati-rice', label: 'Super Basmati Rice' },
@@ -170,6 +179,102 @@ const VARIETY_ENHANCEMENTS = {
     ],
     trailingFaq: {
       q: 'What is the minimum order for Super Kernel basmati rice?',
+      a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+    },
+  },
+  'super-basmati-rice': {
+    metaTitle: 'Super Basmati Rice Price & Specs | Pakistan Export',
+    metaDescription:
+      'Super Basmati Rice from Pakistan: 7.0 – 7.2 mm aromatic grain with a nutty fragrance. See specification, packaging and request an FOB or CIF export quote.',
+    canonicalUrl: 'https://www.modularagro.com/products/super-basmati-rice',
+    whatsappText:
+      'Hello%2C%20I%20would%20like%20a%20price%20quote%20for%20Super%20Basmati%20rice%20(FOB%20%2F%20CIF)',
+    mainImageAlt:
+      'Super Basmati rice from Pakistan: traditional aromatic grain, 7.0 to 7.2 mm average length',
+    h1: 'Super Basmati Rice from Pakistan',
+    lengthPrefix: 'Super Basmati rice length:',
+    logisticsH2: 'Super Basmati Rice Sourcing & Export Logistics from Pakistan',
+    tradeDeskH2: 'Request Super Basmati Rice Price: Commercial Export Quote',
+    dossierH2: 'What Is Super Basmati Rice? Traditional Aromatic Pakistani Basmati',
+    briefParagraph:
+      'In brief: Super Basmati Rice is a traditional aromatic Basmati averaging 7.0 – 7.2 mm raw, with a natural nutty fragrance. It is supplied as White (Raw), Parboiled (Sella) and Steamed rice, and shipped from Karachi Port (KPT) and Port Muhammad Bin Qasim (PQ) on FOB or CIF terms.',
+    processingH2: 'Super Basmati Rice Types: White (Raw), Sella and Steamed',
+    processingCards: {
+      white: 'Super Basmati White (Raw) Rice',
+      sella: 'Super Basmati Parboiled (Sella) Rice',
+      steamed: 'Super Basmati Steamed Rice',
+    },
+    formChoicePrefix:
+      'Which form to choose: White (Raw) suits buyers who want authentic fragrance and traditional fluffy tenderness. Sella, in Golden or White/Creamy colour, suits buyers who need ultra-hard kernels that resist breakage during heavy cooking. Steamed suits buyers who want maximum post-cooking length, because the high-pressure steam curing before milling locks in the starch structure. Learn how each form is made on our ',
+    specH2: 'Super Basmati Rice Specification: Export Quality Parameters & Lab Standards',
+    specSentence:
+      'Super Basmati Rice is supplied at an average grain length of 7.0 – 7.2 mm, moisture of 12.5% maximum, a broken ratio of 2.0% maximum and purity of 95% minimum, in a silky Sortex clean milling grade, from the 2025 / 2026 harvest.',
+    tolerancesH4: 'Super Basmati Rice Quality Tolerances',
+    pesticideH3: 'Pesticide-Washed & Residue-Tested Super Basmati Rice',
+    pesticideSummary:
+      'Each lot is 100% optical Sortex cleaned and residue-tested, with pre-shipment inspection listed through SGS or Bureau Veritas, alongside the pre-shipment quality testing our brokerage arranges.',
+    characteristicsH2: 'Super Basmati Rice Key Characteristics (Verified)',
+    originH2: 'Super Basmati Rice Origin: Punjab Basmati Bowl, Pakistan',
+    originParagraph:
+      'Super Basmati Rice is sourced from the Punjab Basmati Bowl of Pakistan. It is an authentic heritage Pakistani Basmati cultivar, a traditional aromatic with delicate grain texture. Its natural nutty fragrance and delicate palate feel, together with dependable elongation and a separate grain texture, are why it is a household favorite across international ethnic and culinary markets.',
+    packagingH2: 'Super Basmati Rice Export Packaging Options: 5 kg to 50 kg Export Bags',
+    dispatchH3:
+      'Super Basmati Rice Export Dispatch from Karachi Port and Port Qasim (FOB / CIF)',
+    compareHeadingH3: 'Comparing Basmati Grades?',
+    siblingLead: 'Super Basmati averages 7.0 – 7.2 mm raw. Compare ',
+    siblings: [
+      { to: '/products/super-kernel-basmati-rice', label: 'Super Kernel Basmati Rice', note: ' (7.2 – 7.4 mm)' },
+      { to: '/products/1121-basmati-rice', label: '1121 Basmati Rice', note: ' (8.35 – 8.4 mm)' },
+      { to: '/products/pk-385-basmati-rice', label: 'PK-385 Basmati Rice', note: ' (6.8 – 7.0 mm)' },
+    ],
+    guideLinks: [
+      {
+        prefix: 'For how export prices are set, read ',
+        to: '/blog/super-kernel-basmati-rice-price',
+        label: 'what sets the export price',
+        suffix: ', or compare varieties in ',
+      },
+      {
+        prefix: '',
+        to: '/blog/super-basmati-rice-vs-basmati-rice',
+        label: 'Super Basmati vs Basmati rice',
+        suffix: '.',
+      },
+    ],
+    howToBuyH2: 'How to Buy Super Basmati Rice from Pakistan',
+    howToBuyPrefix:
+      'Modular Traders and Brokerage connects international importers with licensed Basmati mills in Pakistan, with pre-shipment quality testing and FOB or CIF logistics. Send us the form, packaging, quantity and destination port for the Super Basmati Rice you need, and our Karachi trade desk will coordinate volumes, Incoterms and the supplier. For the full process, read our ',
+    howToBuyLinkLabel: 'step-by-step guide to importing rice from Pakistan',
+    faqHeading: 'Frequently Asked Questions About Super Basmati Rice',
+    priceFaqQ: 'What is the price of Super Basmati rice from Pakistan?',
+    faqs: [
+      {
+        q: 'What is Super Basmati rice?',
+        a: 'Super Basmati Rice is a traditional heritage aromatic Basmati cultivar from the Punjab Basmati Bowl of Pakistan, known for its natural nutty fragrance, delicate grain tenderness and dependable elongation.',
+      },
+      {
+        q: 'What is the grain length of Super Basmati rice?',
+        a: 'The raw grain averages 7.0 to 7.2 mm.',
+      },
+      {
+        q: 'What are the Super Basmati rice specifications?',
+        a: 'Average grain length 7.0 to 7.2 mm, moisture maximum 12.5%, broken ratio maximum 2.0%, purity 95% minimum, silky Sortex clean milling grade. Chalky grains are under 2.5% and damaged grains under 0.5%.',
+      },
+      {
+        q: 'Is Super Basmati the same as Super Kernel basmati rice?',
+        a: 'No. They are separate Basmati grades. Super Basmati averages 7.0 to 7.2 mm raw and has a natural nutty fragrance with delicate tenderness. Super Kernel averages 7.2 to 7.4 mm raw and is known for its sweet floral aroma.',
+      },
+      {
+        q: 'Is Super Basmati rice available as sella and steamed rice?',
+        a: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+      },
+      {
+        q: 'How is Super Basmati rice packed for export?',
+        a: "In 5 kg, 10 kg, 20 kg, 25 kg and 50 kg export bags, or in custom packaging made to the buyer's specifications.",
+      },
+    ],
+    trailingFaq: {
+      q: 'What is the minimum order for Super Basmati rice?',
       a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
     },
   },
@@ -636,7 +741,7 @@ export default function ProductDetailPage() {
                 </div>
               )}
 
-              {enhancement && (
+              {enhancement?.targetMarketsH3 && (
                 <div className="pt-4 border-t border-[#D5E5DC] space-y-1.5">
                   <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F]">
                     {enhancement.targetMarketsH3}
@@ -702,21 +807,46 @@ export default function ProductDetailPage() {
 
             {enhancement && (
               <div className="bg-[#FAF8F3] rounded-3xl p-5 sm:p-6 border border-[#E5D3A8] space-y-3">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <div className="text-xs sm:text-sm text-slate-700">
-                    <strong className="text-[#072B1F] block mb-0.5">Comparing Flagship Basmati Grades?</strong>
-                    <span>Compare raw length, aroma, cooked elongation, forms and export markets in our buyer guide.</span>
+                {enhancement.compareHeadingH3 ? (
+                  <h3 className="font-sans text-sm sm:text-base font-bold text-[#072B1F]">
+                    {enhancement.compareHeadingH3}
+                  </h3>
+                ) : (
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="text-xs sm:text-sm text-slate-700">
+                      <strong className="text-[#072B1F] block mb-0.5">Comparing Flagship Basmati Grades?</strong>
+                      <span>Compare raw length, aroma, cooked elongation, forms and export markets in our buyer guide.</span>
+                    </div>
+                    <Link
+                      to="/blog/super-kernel-vs-1121-basmati-rice"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#155437] hover:text-[#072B1F] underline decoration-[#CFA744] underline-offset-4 shrink-0"
+                    >
+                      <span>Super Kernel vs 1121 Basmati</span>
+                      <ArrowUpRight className="w-4 h-4 text-[#B8860B]" />
+                    </Link>
                   </div>
-                  <Link
-                    to="/blog/super-kernel-vs-1121-basmati-rice"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#155437] hover:text-[#072B1F] underline decoration-[#CFA744] underline-offset-4 shrink-0"
-                  >
-                    <span>Super Kernel vs 1121 Basmati</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#B8860B]" />
-                  </Link>
-                </div>
+                )}
 
-                <div className="pt-3 border-t border-[#E5D3A8]/60 text-xs sm:text-sm text-slate-700 space-y-2">
+                <div
+                  className={`${enhancement.compareHeadingH3 ? '' : 'pt-3 border-t border-[#E5D3A8]/60 '}text-xs sm:text-sm text-slate-700 space-y-2`}
+                >
+                  <p>
+                    {enhancement.siblingLead || 'Also compare '}
+                    {enhancement.siblings.map((sib, sIdx) => (
+                      <React.Fragment key={sib.to}>
+                        {sIdx > 0 && (sIdx === enhancement.siblings.length - 1 ? (enhancement.compareHeadingH3 ? ' or ' : ' and ') : ', ')}
+                        <Link to={sib.to} className={linkClass}>
+                          {sib.label}
+                        </Link>
+                        {sib.note || ''}
+                      </React.Fragment>
+                    ))}
+                    {enhancement.siblingLead ? ', or see all ' : ', or see all '}
+                    <Link to="/products" className={linkClass}>
+                      12 rice varieties
+                    </Link>
+                    .
+                  </p>
                   {enhancement.guideLink && (
                     <p>
                       {enhancement.guideLink.prefix}
@@ -729,21 +859,22 @@ export default function ProductDetailPage() {
                       {enhancement.guideLink.suffix || ''}
                     </p>
                   )}
-                  <p>
-                    {enhancement.siblingLead || 'Also compare '}
-                    <Link to={enhancement.siblings[0].to} className={linkClass}>
-                      {enhancement.siblings[0].label}
-                    </Link>
-                    {enhancement.siblingLead ? ', ' : ' and '}
-                    <Link to={enhancement.siblings[1].to} className={linkClass}>
-                      {enhancement.siblings[1].label}
-                    </Link>
-                    {enhancement.siblingLead ? ' or all ' : ', or see all '}
-                    <Link to="/products" className={linkClass}>
-                      12 rice varieties
-                    </Link>
-                    .
-                  </p>
+                  {enhancement.guideLinks && (
+                    <p>
+                      {enhancement.guideLinks.map((gl) => (
+                        <React.Fragment key={gl.to}>
+                          {gl.prefix}
+                          <Link
+                            to={gl.to}
+                            className="font-bold text-[#155437] hover:text-[#072B1F] underline decoration-[#CFA744] underline-offset-4"
+                          >
+                            {gl.label}
+                          </Link>
+                          {gl.suffix || ''}
+                        </React.Fragment>
+                      ))}
+                    </p>
+                  )}
                 </div>
               </div>
             )}

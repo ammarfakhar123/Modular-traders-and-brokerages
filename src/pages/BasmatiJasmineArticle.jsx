@@ -248,6 +248,10 @@ export default function BasmatiJasmineArticle({ post }) {
             <Link to="/blog/top-rice-exporting-countries" className={linkClass}>
               top rice exporting countries
             </Link>
+            , or read{' '}
+            <Link to="/blog/super-basmati-rice-vs-basmati-rice" className={linkClass}>
+              Super Basmati vs Basmati rice
+            </Link>
             .
           </p>
           <p className="pt-1 flex flex-wrap items-center gap-3">

@@ -30,6 +30,7 @@ import TopExportersArticle from '@/pages/TopExportersArticle';
 import BasmatiOriginArticle from '@/pages/BasmatiOriginArticle';
 import Basmati1121Article from '@/pages/Basmati1121Article';
 import SuperKernelPriceArticle from '@/pages/SuperKernelPriceArticle';
+import SuperBasmatiComparisonArticle from '@/pages/SuperBasmatiComparisonArticle';
 
 const tocSections = [
   { id: 'overview', label: 'Overview & Role Distinction' },
@@ -84,6 +85,10 @@ export default function BlogPostPage({ onOpenQuote }) {
 
   if (post.slug === 'super-kernel-basmati-rice-price') {
     return <SuperKernelPriceArticle post={post} />;
+  }
+
+  if (post.slug === 'super-basmati-rice-vs-basmati-rice') {
+    return <SuperBasmatiComparisonArticle post={post} />;
   }
 
   return (

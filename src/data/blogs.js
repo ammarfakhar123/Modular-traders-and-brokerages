@@ -625,6 +625,59 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'blog-9',
+    series: 'Blog Series 09',
+    slug: 'super-basmati-rice-vs-basmati-rice',
+    url: '/blog/super-basmati-rice-vs-basmati-rice',
+    title: 'Super Basmati Rice vs Basmati Rice: What Is the Difference?',
+    subtitle:
+      'Compare Super Basmati with other Pakistani Basmati grades and non-Basmati long grain rice across length, aroma and forms.',
+    metaTitle: 'Super Basmati Rice vs Basmati Rice: What Is the Difference?',
+    metaDescription:
+      'Is Super Basmati the same as Basmati rice? See what Super Basmati is and how its grain compares with other Pakistani Basmati and non-Basmati rice.',
+    ogType: 'article',
+    ogImage: 'https://www.modularagro.com/images/blog/super-basmati-rice-vs-basmati-rice.jpg',
+    primaryKeyword: 'Super Basmati Rice vs Basmati Rice',
+    keywords: [
+      'Super Basmati rice vs Basmati rice',
+      'difference between Super Basmati and Basmati rice',
+      'Super Basmati Pakistan',
+      'Basmati vs non-Basmati rice',
+    ],
+    excerpt:
+      'Is Super Basmati the same as Basmati rice? See what Super Basmati is and how its grain compares with other Pakistani Basmati and non-Basmati rice.',
+    audience: 'Rice importers, wholesalers, ethnic retail packers and catering buyers',
+    readTime: '6 min read',
+    publishedAt: '2026-12-22',
+    publishedDisplay: 'December 22, 2026',
+    updatedDisplay: 'December 22, 2026',
+    category: 'Comparison Guide',
+    coverImage: '/images/blog/super-basmati-rice-vs-basmati-rice.jpg',
+    coverAlt: 'Super Basmati rice from Pakistan compared with other Basmati rice',
+    faqs: [
+      {
+        q: 'Is Super Basmati real Basmati rice?',
+        a: 'Yes. Super Basmati is a Basmati variety from Pakistan, released in 1996 by the Rice Research Institute, Kala Shah Kaku.',
+      },
+      {
+        q: 'What is the difference between Super Basmati and Basmati rice?',
+        a: 'Basmati is the whole family of aromatic long-grain rice. Super Basmati is one Basmati variety, averaging 7.0 to 7.2 mm raw, with a natural nutty fragrance and delicate tenderness.',
+      },
+      {
+        q: 'What is the difference between Basmati and regular rice?',
+        a: 'On our list of Pakistani export varieties, Basmati varieties average 6.8 to 8.4 mm raw and are the aromatic range, while the non-Basmati long grain varieties average 6.0 to 6.8 mm.',
+      },
+      {
+        q: 'Is Super Basmati the same as Super Kernel Basmati?',
+        a: 'No. They are separate grades. Super Basmati averages 7.0 to 7.2 mm raw, while Super Kernel averages 7.2 to 7.4 mm and is known for its sweet floral aroma.',
+      },
+      {
+        q: 'What is the minimum order for Super Basmati rice?',
+        a: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+      },
+    ],
+  },
 ];
 
 export function getBlogBySlug(slug) {

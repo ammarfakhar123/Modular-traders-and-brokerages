@@ -164,7 +164,8 @@ export function getPrerenderRoutes() {
       post.slug === 'top-rice-exporting-countries' ||
       post.slug === 'is-basmati-rice-indian-or-pakistani' ||
       post.slug === 'what-is-1121-basmati-rice' ||
-      post.slug === 'super-kernel-basmati-rice-price'
+      post.slug === 'super-kernel-basmati-rice-price' ||
+      post.slug === 'super-basmati-rice-vs-basmati-rice'
     ) {
       const faqItems = (post.faqs || []).map((f) => ({
         '@type': 'Question',
@@ -495,6 +496,138 @@ export function getPrerenderRoutes() {
                   {
                     '@type': 'Question',
                     name: 'What is the minimum order for Super Kernel basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',
+                    },
+                  },
+                ],
+              },
+            ],
+          },
+        };
+      }
+
+      if (p.slug === 'super-basmati-rice') {
+        const canonical = 'https://www.modularagro.com/products/super-basmati-rice';
+        const title = 'Super Basmati Rice Price & Specs | Pakistan Export';
+        const description =
+          'Super Basmati Rice from Pakistan: 7.0 – 7.2 mm aromatic grain with a nutty fragrance. See specification, packaging and request an FOB or CIF export quote.';
+        return {
+          path: `/products/${p.slug}`,
+          title,
+          description,
+          canonical,
+          ogType: 'website',
+          ogImage: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+          schema: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://www.modularagro.com/',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Products',
+                    item: 'https://www.modularagro.com/products',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: 'Super Basmati Rice',
+                    item: canonical,
+                  },
+                ],
+              },
+              {
+                '@type': 'Product',
+                '@id': `${canonical}#product`,
+                name: 'Super Basmati Rice',
+                url: canonical,
+                image: 'https://www.modularagro.com/images/products/super-kernel.jpg',
+                category: 'Basmati Rice',
+                description:
+                  'Super Basmati Rice from Pakistan: traditional heritage aromatic Basmati averaging 7.0 to 7.2 mm, with a natural nutty fragrance. Supplied as White (Raw), Parboiled (Sella) and Steamed rice, FOB or CIF.',
+                countryOfOrigin: {
+                  '@type': 'Country',
+                  name: 'Pakistan',
+                },
+                additionalProperty: [
+                  { '@type': 'PropertyValue', name: 'Average raw grain length', value: '7.0 - 7.2 mm' },
+                  { '@type': 'PropertyValue', name: 'Moisture content', value: 'Max 12.5%' },
+                  { '@type': 'PropertyValue', name: 'Broken ratio', value: 'Max 2.0%' },
+                  { '@type': 'PropertyValue', name: 'Purity', value: '95% minimum' },
+                ],
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: [
+                  {
+                    '@type': 'Question',
+                    name: 'What is Super Basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Super Basmati Rice is a traditional heritage aromatic Basmati cultivar from the Punjab Basmati Bowl of Pakistan, known for its natural nutty fragrance, delicate grain tenderness and dependable elongation.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the grain length of Super Basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The raw grain averages 7.0 to 7.2 mm.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What are the Super Basmati rice specifications?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Average grain length 7.0 to 7.2 mm, moisture maximum 12.5%, broken ratio maximum 2.0%, purity 95% minimum, silky Sortex clean milling grade. Chalky grains are under 2.5% and damaged grains under 0.5%.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is Super Basmati the same as Super Kernel basmati rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'No. They are separate Basmati grades. Super Basmati averages 7.0 to 7.2 mm raw and has a natural nutty fragrance with delicate tenderness. Super Kernel averages 7.2 to 7.4 mm raw and is known for its sweet floral aroma.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'Is Super Basmati rice available as sella and steamed rice?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'Yes. It is supplied as White (Raw), Parboiled (Sella, in Golden and White or Creamy colours) and Steamed rice.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'How is Super Basmati rice packed for export?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: "In 5 kg, 10 kg, 20 kg, 25 kg and 50 kg export bags, or in custom packaging made to the buyer's specifications.",
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the price of Super Basmati rice from Pakistan?',
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: 'The export price depends on the processing form, packaging, quantity and trade terms (FOB or CIF). Send your requirement through the quote form or WhatsApp and our trade desk will reply with a quote.',
+                    },
+                  },
+                  {
+                    '@type': 'Question',
+                    name: 'What is the minimum order for Super Basmati rice?',
                     acceptedAnswer: {
                       '@type': 'Answer',
                       text: 'One 20-foot container is the usual minimum, on FOB or CIF terms.',

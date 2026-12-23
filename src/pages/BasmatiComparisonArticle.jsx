@@ -291,7 +291,15 @@ export default function BasmatiComparisonArticle({ post }) {
               <tbody className="divide-y divide-[#D5E5DC]">
                 {otherBasmatiGrades.map((row) => (
                   <tr key={row.grade} className="align-top">
-                    <td className="py-3 px-4 font-bold text-[#072B1F] bg-[#FAF8F3]">{row.grade}</td>
+                    <td className="py-3 px-4 font-bold text-[#072B1F] bg-[#FAF8F3]">
+                      {row.grade === 'Super Basmati' ? (
+                        <Link to="/products/super-basmati-rice" className={linkClass}>
+                          {row.grade}
+                        </Link>
+                      ) : (
+                        row.grade
+                      )}
+                    </td>
                     <td className="py-3 px-4 text-slate-700 whitespace-nowrap">{row.length}</td>
                     <td className="py-3 px-4 text-slate-700">{row.character}</td>
                   </tr>
@@ -320,6 +328,10 @@ export default function BasmatiComparisonArticle({ post }) {
             , or read our guide on{' '}
             <Link to="/blog/super-kernel-basmati-rice-price" className={linkClass}>
               Super Kernel basmati rice price
+            </Link>{' '}
+            or compare{' '}
+            <Link to="/blog/super-basmati-rice-vs-basmati-rice" className={linkClass}>
+              Super Basmati vs Basmati rice
             </Link>
             .
           </p>
